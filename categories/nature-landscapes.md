@@ -5,6 +5,8 @@
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
 - [Nano Banana 2](#nano-banana-2)
+- [Nano Banana 2.1](#nano-banana-21)
+- [GPT Image 2.6](#gpt-image-26)
 
 ---
 
@@ -87,3 +89,87 @@ Aerial view of mist-wrapped highland valley. Rolling emerald hills, dark winding
 [Technical]: 4k resolution, ultra-realistic texture mapping, National Geographic style photography, pristine clarity.
 ```
 **Source:** [Imagine Art](https://www.imagine.art/blogs/nano-banana-2-prompt-guide)
+
+---
+
+## Nano Banana 2.1
+
+### Terraced green hills at golden hour
+**Prompt:**
+```
+A wide landscape of terraced green hills at golden hour, long shadows, thin mist in the valley, one small stone farmhouse in the middle distance, realistic colours, shot from a low hill.
+```
+**Source:** [Glidezo tested Nano Banana 2.1 prompts](https://glidezo.com/prompts/nano-banana-2-1)
+
+---
+
+## GPT Image 2.6
+
+### Watercolor fox puddle-jump GIF storyboard
+**Prompt:**
+```
+Create a seamless 16-frame animated picture-book GIF in bright hand-painted gouache and watercolor: one small red fox with a cream muzzle, white tail tip, teal scarf and yellow rain boots walks toward a puddle under a leaf umbrella, crouches, jumps, lands with a sparkling splash, then recovers smiling. Keep the character design, side-view camera, forest layout and palette identical in every frame; use one continuous loop with no text, duplicate fox, cuts or extra limbs.
+```
+**Source:** [synth_wizard on Reddit](https://www.reddit.com/r/aifilmmaking/comments/1xruxvp/using_a_gpt_image_26_gif_as_a_storyboard_the_gif/)
+
+### Minimal cinemagraph landscape GIF
+**Prompt:**
+```
+Turn this landscape photo into a cinemagraph-style looping GIF: only small natural elements move, such as rising steam, flowing water, falling rain or leaves swaying in the wind. Keep the landscape, camera, composition and all other objects perfectly still, and make the last frame flow smoothly back into the first.
+```
+**Source:** [No-Intention3844 on Reddit](https://www.reddit.com/r/ChatGPT/comments/1xu03hs/7_gif_prompts_i_tested_on_gpt_image_26_the_model/)
+
+---
+
+## Nano Banana 2
+
+### Majestic hiker at golden mountain sunset
+**Prompt:**
+```
+Wide cinematic landscape of a lone adult hiker standing on a rocky ridge at golden sunset, immense layered mountains fading into atmospheric haze, wind moving the jacket, warm sun low on the horizon, long shadows and a clear trail leading through the foreground. Photorealistic outdoor adventure photography, natural colors, believable scale, no text.
+```
+**Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2083826687448334667)
+
+### Colored-pencil poppy field and sunrise ocean
+**Prompt:**
+```
+Colored-pencil and watercolor illustration of a couple walking through a field of red poppies toward a sunrise ocean. Use visible pencil grain, layered warm strokes, distant blue water, soft peach sky, loose grass movement and a gentle storybook atmosphere. Keep the figures small within the broad landscape and preserve airy negative space.
+```
+**Source:** [churvikv](https://x.com/churvikv/status/2083905097944215773)
+
+### Dreamlike red sun and solitary figure
+**Prompt:**
+```
+Dreamlike minimalist landscape with a solitary red-clad figure standing in a vast pale field beneath a glowing red sun. Use soft haze, distant low hills, restrained cream, rose and charcoal palette, subtle painterly texture, quiet symmetry and strong negative space. The figure should remain small and grounded, with no text or extra objects.
+```
+**Source:** [churvikv](https://x.com/churvikv/status/2084673238492188866)
+
+### Stormy sea fishing boat
+**Prompt:**
+```
+Moody photorealistic seascape of a small fishing boat crossing dark stormy water beneath towering slate clouds. Wind-driven spray, realistic waves, a narrow break in the clouds, cool blue-grey palette and a warm cabin light create a cinematic focal point. Wide composition, believable weather, no text or watermark.
+```
+**Source:** [churvikv](https://x.com/churvikv/status/2086029084472009068)
+
+### Colossal human figure hidden in a city
+**Prompt:**
+```
+Street-level photorealistic city at blue hour with pedestrians, taxis, wet asphalt, glowing office windows and realistic storefronts. Hidden between skyscrapers, a colossal human-like figure is partially occluded by buildings and clouds; one enormous hand rests naturally against a tower. Match city haze, reflections, lighting and scale so the discovery feels like an accidental documentary photograph, not fantasy art.
+```
+**Source:** [Madhuribhai](https://x.com/Madhuribhai/status/2088122559258873997)
+
+## GPT Image 2.6
+
+### Impressionist couple in a sunflower field
+**Prompt:**
+```
+Impressionist painting of an adult couple walking hand in hand along a winding dirt path through a vibrant sunflower field at sunset. Use expressive fluid brushstrokes, warm golden backlight, lush foreground sunflowers, misty trees and distant hills, soft atmospheric perspective and a dreamy nostalgic mood.
+```
+**Source:** [churvikv](https://x.com/churvikv/status/2083113151365550462)
+
+### Glowing sunflower at sunrise
+**Prompt:**
+```
+Painterly nature scene centered on one detailed sunflower in a field at sunrise, its petals and leaves illuminated by tiny magical lights. Add misty silhouettes of distant flowers and trees, a pastel sky, warm luminous color, realistic botanical detail and a whimsical dreamlike atmosphere without text or logos.
+```
+**Source:** [churvikv](https://x.com/churvikv/status/2083113151365550462)

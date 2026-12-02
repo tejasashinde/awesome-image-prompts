@@ -5,6 +5,8 @@
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
 - [Nano Banana 2](#nano-banana-2)
+- [Qwen-Image-3.0 / 3.0-Pro](#qwen-image-30--30-pro)
+- [GPT Image 2.5 (Flare and Sunburst)](#gpt-image-25-flare-and-sunburst)
 
 ---
 
@@ -364,6 +366,58 @@ Create a Japanese infographic poster that explains how to identify fever symptom
 
 ---
 
+
+## GPT Image 2.5 (Flare and Sunburst)
+
+### 3D character editorial quartet
+**Prompt:**
+```
+Create an editorial typography layout with the same character in four portrait panels: front, profile, three-quarter and rear. Use cream background, bold black title, red rules, small identity labels, consistent wardrobe and studio light. Premium fashion character study, sharp readable type, balanced whitespace, no duplicate faces or unrelated text.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2061590939140010068)
+
+### Artistic sketch portrait young man
+**Prompt:**
+```
+Create a vertical editorial sketch portrait of a young adult man on textured ivory paper. Combine graphite contour, loose charcoal, limited cobalt wash and handwritten annotations for face, light and gesture. Coherent proportions, expressive eyes, one elegant title, clean page and no illegible filler text.
+```
+**Source:** [@iamsofiaijaz on X](https://x.com/iamsofiaijaz/status/2057440838033252767)
+
+### Brand identity oil-painting board
+**Prompt:**
+```
+Create a brand-identity presentation board as refined oil painting. Show a central still life in the supplied brand colors, three palette studies, material swatches, a logo lockup and short readable labels on cream paper. Warm gallery light, visible brush texture, precise alignment, generous whitespace, no random logos.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2062249710489067957)
+
+### Coffee girl by the river poster
+**Prompt:**
+```
+Create a vertical illustrated travel poster titled “COFFEE GIRL BY THE RIVER”. Show an adult woman with coffee on a riverside promenade with bicycles, willows, bridge and morning haze. Muted cream, moss, terracotta and blue palette, hand-painted texture, large readable title, small location line and clean hierarchy.
+```
+**Source:** [@MrGafish on X](https://x.com/MrGafish/status/2055912487493726603)
+
+### Embossed metal logo bas-relief
+**Prompt:**
+```
+Render the supplied logo as an embossed metal bas-relief plaque. Preserve geometry exactly, with raised brushed-steel letters on oxidized metal, crisp bevels, grazing light, subtle scratches and soft studio shadow. Centered premium industrial-design composition, no altered logo, extra lettering or watermark.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2063065673740497022)
+
+### FIFA country emblem badge
+**Prompt:**
+```
+Design a premium football country-emblem badge for [COUNTRY]. Combine national colors, a symbolic animal or landmark, central shield, metallic edging and readable country name. Front-facing collectible badge on neutral background, soft reflections, precise symmetry and embossed detail, no unrelated logos or watermark.
+```
+**Source:** [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2065121892550558018)
+
+### Fluorescent foam logo hero
+**Prompt:**
+```
+Render the supplied logo as a sculptural fluorescent-foam object floating in a dark studio. Preserve silhouette and letterforms, use porous foam texture, lime-cyan glow, dust particles and violet gradient. Three-quarter hero view, realistic bounce light, sharp shape, no extra lettering or watermark.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2069135898265125326)
+
 ## GPT Image 1.5
 
 ### AI Content Workflow Infographic
@@ -409,3 +463,76 @@ The figures appearing should be dressed as 18th-century European nobility.
 Mayer Amschel Rothschild was not born into a privileged class, but a turning point arrived. He gained the opportunity to provide antique coins to Wilhelm IX, the Elector of Hesse, the regional ruler. However, that alone would make him just another antique coin dealer. What made him unusual was that he continued to provide rare antique coins to Wilhelm IX "at prices significantly lower than the market rate, disregarding profit." Normally, one would try to overcharge a person in power. But he prioritized gaining favor over picking up immediate small change.
 ```
 **Source:** [nanobanana.org](https://nanobanana.org/banana-prompts)
+
+---
+
+## Qwen-Image-3.0 / 3.0-Pro
+
+### Vintage editorial collage poster
+**Prompt:**
+```
+Vertical 4:5 editorial collage poster featuring [CHARACTER] in [CLOTHING], with a full-body cutout crossing a sharply divided background using [PALETTE]. Place oversized condensed typography reading "[TITLE]" behind the character, partially obscured by the body, plus small editorial microtext reading "[MICROTEXT]" near the outer margin. Add [FORM] as bold abstract graphic elements around the typography. Use halftone dots, rough ink erosion, photocopy grain, screen-print imperfections, layered paper textures, strong asymmetry, high contrast, controlled negative space, flat color fields, and a vintage modernist print aesthetic. No additional characters or glossy 3D rendering.
+```
+**Source:** [Tricky_Algae2625 on Reddit](https://www.reddit.com/r/aiArt/comments/1vznfrn/making_a_vintage_editorial_collage_poster_with/)
+
+### Colored Japanese manga panel poster from two references
+**Prompt:**
+```
+Create a fully colored Japanese manga panel poster using two uploaded references: use the black-and-white manga page for panel arrangement, character placement, camera angles, action poses, speed lines, and storytelling composition; use the colored manga image for palette, anime coloring, dramatic lighting, cel shading, contrast, textures, and polished comic-book finish. Create one cohesive vertical page with approximately five original panels, consistent characters and clothing, crisp outlines, detailed cel shading, dynamic foreshortening, clean white gutters, and only a few short legible English action sound effects. Avoid random text, misspellings, watermarks, and logos.
+```
+**Source:** [Imaginary_Rabbit3220 on Reddit](https://www.reddit.com/r/Akool_Official/comments/1x5qi5y/one_prompt_four_ai_models_gpt_image_2_vs_qwen/)
+
+### Reference-style transfer with preserved composition
+**Prompt:**
+```
+Apply the visual style of reference image 2 to reference image 1 while preserving the original composition, subject placement, camera angle, and overall layout. Transfer only the palette, lighting, rendering treatment, texture and artistic finish from image 2; do not replace the scene or rearrange its elements.
+```
+**Source:** [Imaginary_Rabbit3220 on Reddit](https://www.reddit.com/r/Akool_Official/comments/1x17eit/same-prompt-four-different-models/)
+
+---
+
+## GPT Image 2.5 (Flare and Sunburst)
+
+### Handwritten history-of-money essay phone photo
+**Prompt:**
+```
+a photorealistic, taken by phone photo of a handwritten essay in pencil, albert einstein handwriting, on an 8.5x11 piece of lined paper, about the history of money in world. make sure there is variance in the writing in a very einstein way. give it a slight coffee stain on the top right corner
+```
+**Source:** [@chetaslua on X](https://x.com/chetaslua/status/2095556181012128005)
+
+## GPT Image 2.6
+
+### Japanese bento annotated food post
+**Prompt:**
+```
+Top-down Japanese bento on a wooden table: black lacquer box with red compartments holding karaage, dumplings, white rice with furikake, tamagoyaki and pickles. Use warm natural light, detailed food texture and a playful scrapbook layout with white hand-drawn arrows, hearts, sparkles and short handwritten labels. Include gentle steam lines, cozy lifestyle photography and balanced negative space.
+```
+**Source:** [iamsofiaijaz](https://x.com/iamsofiaijaz/status/2081228498082083323)
+
+### Taiwanese meal annotated food illustration
+**Prompt:**
+```
+Create a warm lifestyle food infographic showing a Taiwanese meal on a wooden restaurant table: braised beef noodle soup, rice with egg yolk and vegetables, fried chicken, tofu, garlic water spinach and small pickles. Add ceramic bowls, a teapot, soft natural light and handwritten Chinese annotations with playful doodles around each dish. Keep the composition cozy, legible and photorealistic.
+```
+**Source:** [iamsofiaijaz](https://x.com/iamsofiaijaz/status/2081228498082083323)
+
+### Cookies and milk storyboard infographic
+**Prompt:**
+```
+Create a polished 16:9 storyboard infographic on a clean white background for a cookies-and-milk ASMR commercial. Arrange six numbered panels in a 3x2 grid: introduce the cookie box, open the wrapper, pour milk, dip a cookie, break it to reveal crumbs and finish with a hero shot. Add timestamps, VISUAL/ACTION/AUDIO labels, rounded borders, warm wood tones, realistic food photography and small animated-style doodle words such as "CRINKLE", "POUR" and "CRUNCH".
+```
+**Source:** [AIwithSynthia](https://x.com/AIwithSynthia/status/2081581375790948730)
+
+### Instant-ramen ASMR storyboard
+**Prompt:**
+```
+Design a premium 16:9 storyboard infographic for an instant-ramen ASMR commercial. Use six clean panels with numbered timestamps showing package introduction, seasoning, boiling noodles, topping the bowl, a chopstick lift and the final steaming hero shot. Include short action and sound labels, warm tabletop photography, soft natural light, rounded agency-style layout, hand-drawn arrows and generous white space.
+```
+**Source:** [AIwithSynthia](https://x.com/AIwithSynthia/status/2082312181274849490)
+
+### Minimal Tokyo travel poster
+**Prompt:**
+```
+Create a minimalist Tokyo travel poster with a bold simplified skyline, one recognizable landmark silhouette, geometric sun and water shapes, a limited indigo, cream and vermilion palette, crisp vector edges and subtle screen-print grain. Use generous negative space and one large readable "TOKYO" title; remove stray text, logos and watermarks.
+```
+**Source:** [Ciri_ai](https://x.com/Ciri_ai/status/2082323788969255156)

@@ -5,6 +5,11 @@
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
 - [Nano Banana 2](#nano-banana-2)
+- [GPT Image 2.5 (Flare and Sunburst)](#gpt-image-25-flare-and-sunburst)
+- [GPT Image 2.6](#gpt-image-26)
+- [Qwen Image 2.1](#qwen-image-21)
+- [FLUX 3](#flux-3)
+- [Grok Imagine Image 2.0](#grok-imagine-image-20)
 
 ---
 
@@ -206,3 +211,334 @@ Prompt 4: 3D floating cosmetic bottle, gradient from deep cherry red to grape pu
 Prompt 5: 3D floating cosmetic bottle, gradient from cherry blossom pink to lychee white, modern white typography, background with cherry blossoms and lychee fruits, soft airy lighting --ar 2:3 --stylize 400
 ```
 **Source:** [nanobanana.org](https://nanobanana.org/banana-prompts)
+
+---
+
+## GPT Image 2.5 (Flare and Sunburst)
+
+### 1980s retro-vintage portrait campaign
+**Prompt:**
+```
+Create an authentic 1980s retro-vintage portrait in a 4:5 vertical aspect ratio, using the provided person as the exact facial reference. Preserve their identity, facial structure, recognizable features, skin tone, and natural expression with high accuracy—do not alter or beautify the face.
+Give the subject a classic 1980s hairstyle and stylish period-accurate fashion with bold silhouettes, authentic textures, and effortless vintage attitude. Compose the portrait naturally with a strong editorial feel, keeping the subject as the clear focal point.
+Capture the image as if shot on a 35mm analog film camera, with realistic film grain, subtle dust and texture, gentle softness, natural skin detail, slight color fading, and authentic analog imperfections. Use warm nostalgic color grading, soft neon highlights, subtle ambient glow, and direct on-camera flash to create the distinctive look of an iconic 1980s photograph.
+Keep the lighting cinematic yet believable, with soft shadows, realistic highlights, natural contrast, and a slightly imperfect film exposure. The final image should feel genuinely photographed in the 1980s—not digitally recreated, with a timeless, nostalgic, fashionable, and effortlessly cool atmosphere.
+```
+**Source:** [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2097954772586557873)
+
+### 3D miniature country landmark diorama
+**Prompt:**
+```
+Create a unique 3D miniature [COUNTRY] where the entire national border is formed from its most iconic landmarks and cultural symbols. Arrange famous buildings, monuments, bridges, mountains, temples, towers, traditional architecture, trees, and other recognizable elements so their silhouettes collectively create the accurate outline of the country. Keep the interior mostly clean and minimal, with [CITY] represented by its signature landmark at the correct location.
+Use layered sculpted forms, tiny architectural details, soft shadows, handcrafted textures, warm ivory background, and elegant studio lighting. Premium collectible travel-diorama aesthetic, playful but sophisticated, highly recognizable. Add small refined typography: “[COUNTRY]” and “[CITY] • [FAMOUS FOR]”.
+```
+**Source:** [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2097996229582147939)
+
+### Miniature destination travel campaign
+**Prompt:**
+```
+[LOCATION] =
+
+Create a premium, scroll-stopping Instagram travel campaign for [LOCATION] in a 4:5 vertical portrait format.
+
+A large modern smartphone stands vertically near the upper center, acting as the main visual anchor. A single elegant map-navigation notification card overlaps the upper-middle of the phone, integrated naturally with realistic depth, soft shadows, and subtle reflections.
+
+The notification should feature a warm-white, lightly frosted rounded rectangle with a refined mobile UI aesthetic and perfectly legible typography:
+
+[map icon] MAPS — now
+You keep searching.
+Come visit [LOCATION] instead.
+
+Keep the notification within the upper 25–40% of the composition. It should feel physically connected to the phone and must not cover the miniature destination scene.
+Below the smartphone, a folded papercraft map labeled “[LOCATION]” unfolds into a handcrafted miniature world. Include only 4–6 highly recognizable elements that naturally represent the destination—such as iconic architecture, landscapes, nature, food, culture, or atmosphere.
+
+Visual Materials
+
+- Phone & distant background: realistic photography
+- Buildings & landmarks: handcrafted painted 3D clay
+- Map, terrain, roads & water: layered hand-cut paper
+- Vegetation & small details: miniature clay and paper
+
+Make the physical materials clearly visible through paper fibers, cut edges, layered surfaces, subtle clay texture, tiny imperfections, and soft dimensional shadows.
+
+Add one large location pin and a tiny backpacked traveler standing on the map, looking toward the miniature world. Keep the traveler small and secondary, like a hidden discovery detail.
+Use only 2–3 subtle travel doodles, such as a paper airplane with a dotted path, a tiny heart, and a simple hand-drawn route arrow. Keep them thin, imperfect, and journal-like.
+
+Visual Hierarchy
+
+1. Notification
+2. Miniature [LOCATION] world
+3. Location pin
+4. Tiny traveler
+5. Folded map
+
+Maintain generous negative space and avoid clutter, excessive landmarks, unnecessary text, icons, props, or competing focal points.
+Use a refined 3–5 color palette inspired by [LOCATION], warm cinematic or golden-hour lighting, shallow depth of field, realistic miniature photography, tactile materials, and sophisticated editorial advertising composition.
+
+The final image should feel like a world-class handcrafted travel campaign—instantly recognizable, destination-specific, clean, emotionally inviting, and rich with subtle details worth discovering.
+```
+**Source:** [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2097890291860865291)
+
+### Autumn fashion e-commerce lookbook poster
+**Prompt:**
+```
+Create a clean fashion e-commerce lookbook poster featuring a young female model in a cute, simple autumn outfit.
+Use a soft pastel pink, blue and lavender gradient background. Keep the overall design minimal, clean and slightly playful, like a modern Korean/Japanese fashion catalog.
+Show the full-body model as the main focus, with realistic skin, natural proportions and clear clothing details. The outfit should be simple and wearable: cardigan or hoodie, fitted top, shorts or pleated skirt, socks and sneakers/Mary Jane shoes.
+Add handwritten English annotations with thin arrows pointing to individual clothing pieces, such as “Cardigan”, “Polo Shirt”, “Shorts”, “Sneakers” and “Bag”.
+Add a bold English fashion headline at the top: “AUTUMN DAILY OUTFIT”, plus a few small decorative English phrases such as “NEW SEASON 2026”, “SIMPLE · COMFY · BETTER ME” and “OUTFIT IDEAS FOR A BRIGHTER YOU”.
+Use a structured rectangular frame around the main content, subtle rounded corners, plenty of negative space, and only a few minimal heart/star doodles.
+The final image should feel like a polished fashion e-commerce campaign poster — minimal, youthful, realistic, highly readable typography, clean product presentation, not cluttered, with the outfit as the visual focus.
+Vertical 3:4 composition, high-resolution commercial fashion photography.
+```
+**Source:** [@LiEvanna85716 on X](https://x.com/LiEvanna85716/status/2097663816339427547)
+
+### Porsche 911 GT3 RS precision performance poster
+**Prompt:**
+```
+4:5 vertical social poster, ultra high resolution, 8K
+
+SCENE / BACKGROUND:
+Flat racing yellow with subtle gradient (light → deep amber)
+Grain texture 2–3%
+Soft rectangular overlays at 3% opacity
+
+PRODUCT:
+Porsche 911 GT3 RS
+Gloss yellow with carbon details
+Rear 3/4 angle, slightly elevated
+Wing dominant
+
+Position:
+Right of center
+
+TYPOGRAPHY:
+“PORSCHE”
+Ultra tall, condensed, stretched
+Deep charcoal
+Secondary:
+“PORSCHE 911 GT3 RS”
+
+EDITORIAL:
+“Porsche — Where Precision Meets Passion”
+
+Focus:
+engineering, obsession, track DNA
+
+FADED TEXT:
+“GT3 RS” at 3–5%
+
+SPECS:
+386 kW / 525 PS
+3.2 s
+296 km/h
+
+LIGHTING:
+Clean studio, sharp highlights
+
+MOOD:
+Precision.
+Iconic.
+Timeless performance.
+```
+**Source:** [@Diplomeme on X](https://x.com/Diplomeme/status/2097641872068063436)
+
+---
+
+
+### Architectural product catalog page
+**Prompt:**
+```
+Create a vertical 3:4 product-design catalog page using the uploaded product as an exact reference. Show a warm neutral architectural interior hero shot with textured plaster, concrete floor and angled sunlight; below it add orthographic front, side and cutaway drawings, material swatches and minimal technical captions. Premium calm design-journal aesthetic, realistic materials, no clutter.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2066447564132745574)
+
+### 3D footstool mesh comparison
+**Prompt:**
+```
+Create a realistic 16:9 showroom visualization comparing exactly two Barcelona-style footstools on charcoal tile before a glossy veined stone wall. Left stool: white 4-by-4 tufted cushion and polished X legs. Right stool: smooth white cushion, underside straps and gray X legs. Add thin 3D viewport guide lines, realistic indoor light, no people, labels or watermark.
+```
+**Source:** [@shion_takk on X](https://x.com/shion_takk/status/2094087618858549647)
+
+### Alabaster miniature city sculpture
+**Prompt:**
+```
+Create a macro product shot of a miniature Baroque Mediterranean city carved into one continuous translucent white alabaster ribbon shaped like an open shell. Include terraces, arcades, bridges, warm windows, brass inlays, exactly five landmarks, three pools and three waterfalls on a dark teal studio surface. Museum lighting, three-quarter view, shallow depth of field, no people or text.
+```
+**Source:** [@hiapi_ai on X](https://x.com/hiapi_ai/status/2094783564248449456)
+
+### AR grocery overlay POV
+**Prompt:**
+```
+Create a first-person supermarket POV with both hands holding a strawberry-blueberry-orange jam jar. Add translucent AR overlays for Flavor Mix, Nutrition Info, a Freshness Meter reading 9/10, a checked bread-and-butter list and recipe suggestions. Blurred shelves and shoppers, clean retail lighting, photorealistic cinematic AR-glasses perspective, vertical composition.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2067987931651068364)
+
+### Cinematic city explosion chase
+**Prompt:**
+```
+Create a photorealistic rainy downtown action scene with a dark-haired man sprinting toward camera while a high-rise explosion throws smoke, fire, glass and debris behind him. Show exactly three damaged vehicles, wet reflections, blue-gray storm light with orange fire accents, sharp runner, motion-blurred debris, low-angle wide lens and blockbuster realism.
+```
+**Source:** [@Gugombly on X](https://x.com/Gugombly/status/2047310862428303636)
+
+### Cinematic contact sheet generator
+**Prompt:**
+```
+Analyze the input image and create a consistent 3x3 cinematic contact sheet of its subjects: extreme long, long, medium-long, medium, medium close-up, close-up, extreme detail, low-angle and high-angle shots. Preserve the same people or objects, clothing, environment and lighting across all nine panels with realistic depth of field.
+```
+**Source:** [@KingNyalTut on X](https://x.com/KingNyalTut/status/2062330612279611656)
+
+### Dark mode marketing case-study UI
+**Prompt:**
+```
+Create a dark-mode glassmorphism landing-page mockup for a viral campaign case study. Include a hero headline, four stats, a three-day timeline, growth charts, three success-key cards, creator logos, testimonials and a glowing CTA. Use neon purple-blue accents, a cinematic hoodie-and-screens hero image and a rocket visual, with crisp readable typography and no extra sections.
+```
+**Source:** [@IndieDevHailey on X](https://x.com/IndieDevHailey/status/2044974254769463312)
+
+### Pastel blue Crocs fashion advertisement
+**Prompt:**
+```
+Create a polished e-commerce hero image for pastel-blue clogs. Show one pair with accurate perforations and molded details on a bright sky-blue studio background, gentle grounding shadow, three-quarter angle, restrained catalog typography and generous negative space. Soft diffused commercial light, realistic foam texture, no people or watermark.
+```
+**Source:** [@SPEEDAI07 on X](https://x.com/SPEEDAI07/status/2047907058079650035)
+
+### Premium ASICS sportswear advertisement
+**Prompt:**
+```
+Create a premium running-shoe sportswear campaign with a dynamic adult athlete, crisp mesh and rubber texture, energetic diagonal composition, charcoal-red-white palette, bold readable performance headline, small callouts, dramatic stadium rim light and clean commercial hierarchy. No distorted anatomy, clutter or illegible text.
+```
+**Source:** [@AiwithBloodline on X](https://x.com/AiwithBloodline/status/2096577958542794921)
+
+### World Cup hero poster
+**Prompt:**
+```
+Create a cinematic vertical football World Cup hero poster with an adult footballer running with the ball in a misty stadium. Use national colors, realistic kit and grass texture, dramatic rim light, confetti, a large tournament headline and compact date line. Premium sports advertising, sharp type, no extra logos or watermark.
+```
+**Source:** [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2063677927057981650)
+
+### Desert ring-of-fire album cover
+**Prompt:**
+```
+Create a square cinematic album cover of a lone figure in a vast desert at blue hour, encircled by a perfect ring of fire hovering over the sand. Deep indigo sky, ember particles, centered symmetry, realistic flames, atmospheric haze and one small readable album title. Dark premium music-art direction, no extra text.
+```
+**Source:** [@meAsifAi on X](https://x.com/meAsifAi/status/2096866056342225198)
+
+### Miami night dance cover
+**Prompt:**
+```
+Create a vertical 4:5 music thumbnail in neon Miami at night. Show a confident adult dancer in vivid streetwear beneath pink and cyan lights, palms, wet pavement and motion energy. Add one bold readable title and a small artist line, with sharp face and clothing, cinematic lens flare, clean hierarchy and no watermark.
+```
+**Source:** [@ellewayAI on X](https://x.com/ellewayAI/status/2091492145685205064)
+
+## FLUX 3
+
+### Black Forest Lager beer can on mossy stone
+**Prompt:**
+```
+A craft beer can on a mossy stone with a hand-lettered label reading "BLACK FOREST LAGER", "Brewed with three hops" and "4.8% ABV" in small print, condensation droplets, forest bokeh background
+```
+**Source:** [Community FLUX 3 prompt collection](https://apimodels.app/flux-3-prompts)
+
+---
+
+## Grok Imagine Image 2.0
+
+### Butter-yellow transistor radio e-commerce photograph
+**Prompt:**
+```
+E-commerce product photograph on seamless pale-grey paper: an unbranded compact transistor radio in butter-yellow plastic with a perforated brushed-aluminium speaker grille, one round cream tuning dial and a short leather carry strap. Three-quarter view, centred, soft north-window light from the left, a gentle soft shadow falling to the right. Medium-format film look, calm and plain. No logos, no text.
+```
+**Source:** [Fuser tested Grok Imagine Image 2.0 prompt guide](https://fuser.studio/articles/grok-imagine-image-guide)
+
+---
+
+## GPT Image 2.6
+
+### Product turntable spin GIF
+**Prompt:**
+```
+Turn this product photo into a looping animated GIF of the product on a turntable against a plain light-grey background, completing one full circle in the same direction. Each frame should turn it about 40 degrees farther than the previous frame for one smooth spin. Keep the shape, colors, materials, label text, lighting and camera unchanged; no extra objects, cuts, or reframing.
+```
+**Source:** [No-Intention3844 on Reddit](https://www.reddit.com/r/ChatGPT/comments/1xu03hs/7_gif_prompts_i_tested_on_gpt_image_26_the_model/)
+
+### Seamless shimmer product GIF
+**Prompt:**
+```
+Turn this product photo into a looping animated GIF: a soft band of light sweeps across the product from left to right and a few small sparkles twinkle around it. Keep the product, label, materials, lighting and background perfectly still and unchanged, with the light returning to its starting state for a seamless loop.
+```
+**Source:** [No-Intention3844 on Reddit](https://www.reddit.com/r/ChatGPT/comments/1xu03hs/7_gif_prompts_i_tested_on_gpt_image_26_the_model/)
+
+### Flat red-circle logo SVG
+**Prompt:**
+```
+Create a simple editable SVG: one solid red circle centered on a clean white background, with smooth geometric edges, no texture, no gradients, no shadow, no text, and no extra shapes.
+```
+**Source:** [_j on OpenAI Developer Community](https://community.openai.com/t/gpt-image-2-6-svg-generation-returns-500-502-for-a-poster-prompt-while-simple-svgs-succeed/1413821)
+
+---
+
+## Qwen Image 2.1
+
+### Transfer a product between reference images
+**Prompt:**
+```
+Replace every can in image 1 with the can from image 2. Keep the cans crushed and in the exact positions and perspective of image 1, preserve the original surface reflections and lighting, and transfer only the product design and colors from image 2.
+```
+**Source:** [Qwen Image 2.1 editing test on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1wokni7/qwen_image_21_is_an_editing_beast/)
+
+---
+
+## Midjourney V8.2
+
+### Minimal marker-pen New York travel poster
+**Prompt:**
+```
+Minimalist hand-drawn travel poster for NEW YORK in marker-pen style: a simplified skyline and landmark silhouettes, bold black contour lines, one bright yellow sun, cream paper, red and blue accent blocks, imperfect ink texture and a large readable city title. Flat graphic composition, clean negative space, no extra words or logos --v 8.2 --ar 2:3
+```
+**Source:** [Goodmanprotocol](https://x.com/Goodmanprotocol/status/2083774102079467716)
+
+### Cinematic jungle chase on a giant blue lynx
+**Prompt:**
+```
+Dynamic cinematic fantasy illustration of an adult explorer racing through a dense jungle on the back of a giant blue lynx. Broad leaves whip past the camera, shafts of sun cut through mist, wet fur catches turquoise highlights and the path curves into deep green distance. Strong motion, readable silhouettes, painterly detail and adventurous poster composition --v 8.2 --ar 16:9
+```
+**Source:** [hedo_ist](https://x.com/hedo_ist/status/2084298829336051811)
+
+---
+
+## Seedream 5.0 Pro
+
+### Travel postcard diorama
+**Prompt:**
+```
+Highly detailed photorealistic travel-postcard diorama of [DESTINATION], viewed from a slightly elevated angle. Build the landmark, surrounding landscape and tiny travelers as a miniature scene on a vintage postcard with rounded corners, paper grain, postal marks and a clean readable destination label. Warm natural light, believable miniature materials and Instagram-ready composition.
+```
+**Source:** [Naiknelofar788](https://x.com/Naiknelofar788/status/2082066797449322575)
+
+### Night portrait on Yaowarat Road
+**Prompt:**
+```
+Photorealistic half-body night portrait of an adult woman on Yaowarat Road in Bangkok holding a cup of Thai tea. Preserve the reference face, show the full outfit, neon signs and food-stall glow in the background, wet pavement reflections, warm red and amber light against cool night shadows, realistic skin and fabric texture, vertical editorial composition.
+```
+**Source:** [Naiknelofar788](https://x.com/Naiknelofar788/status/2082294950461624691)
+
+### Japanese woman outside a minimalist café
+**Prompt:**
+```
+Photorealistic lifestyle portrait of an adult Japanese woman playfully leaning outside a minimalist café on a bright sunny day, making a small peace sign near her face. Use clean architecture, pale concrete, restrained greenery, natural skin texture, soft shadows, realistic fabric folds, shallow depth of field and a fresh editorial color palette.
+```
+**Source:** [saniaspeaks_](https://x.com/saniaspeaks_/status/2082675918565495235)
+
+### Premium monument showcase
+**Prompt:**
+```
+Create a minimal luxury product-style showcase for a monumental sculptural object. Place the object centered on a pale stone plinth in a vast quiet gallery, with soft directional daylight, precise contact shadows, subtle material reflections, a restrained cream-and-charcoal palette and generous negative space. No people, logos or stray text.
+```
+**Source:** [Naiknelofar788](https://x.com/Naiknelofar788/status/2085185852138025145)
+
+### Giant matcha pancake skyscraper
+**Prompt:**
+```
+Surreal but photorealistic food architecture: a colossal stack of fluffy matcha pancakes rises like a skyscraper above a modern city, with visible layers, syrup highlights, tiny balconies and miniature pedestrians for scale. Golden-hour haze, realistic food texture, cinematic low angle, playful advertising-art direction, no brand logos or text.
+```
+**Source:** [wiliam_web3](https://x.com/wiliam_web3/status/2084951678726341076)

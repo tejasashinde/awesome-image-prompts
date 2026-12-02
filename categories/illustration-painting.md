@@ -5,6 +5,11 @@
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
 - [Nano Banana 2](#nano-banana-2)
+- [Qwen-Image-3.0 / 3.0-Pro](#qwen-image-30--30-pro)
+- [Qwen Image 2.1](#qwen-image-21)
+- [Midjourney V8.1](#midjourney-v81)
+- [Midjourney V8.2](#midjourney-v82)
+- [Seedream 5.0 Pro](#seedream-50-pro)
 
 ---
 
@@ -210,6 +215,92 @@ Create an epic fantasy city floating high above the clouds at dusk. Show glowing
 ```
 **Source:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2043098871962964397)
 
+## GPT Image 2.5 (Flare and Sunburst)
+
+### Alan and T-Rex cinematic character bible sheet
+**Prompt:**
+```
+Create a premium cinematic character bible sheet for ALAN & T-REX. Use uploaded character sheets as strict visual reference for both characters. Do not change either's appearance.
+LAYOUT: Split screen partner format. Two halves divided by a bold dramatic dividing element in the center.
+LEFT SIDE — ALAN: Red watercolor splash behind him fading into center. Large bold brushstroke text ALAN top left in deep red. Below small text: PALEONTOLOGIST / ISLA NUBLAR. One massive dramatic cropped hero image of Alan from mid-thigh up — full sprint stance, light blue denim shirt, bold red bandana catching the light, wide eyes locked forward in pure survival mode, red watercolor splash radiating behind him.
+CENTER: Bold dramatic JURASSIC PARK in deep olive green, slightly worn. Below it small text: ISLA NUBLAR. RUN. OR BE EATEN.
+RIGHT SIDE — T-REX: Green watercolor splash behind him fading into center. Large bold brushstroke text T-REX top right in deep olive green. Below small text: PREDATOR / APEX. One massive dramatic cropped hero image of the T-Rex from mid-body up — jaw wide open, rows of teeth visible, fierce amber eye locked toward the center, dark olive green watercolor splash radiating behind him.
+BOTTOM CENTER: Color palette — light blue, bold red, tan khaki, dark olive green, amber, deep black. Tagline centered: LIFE FINDS A WAY.
+OVERALL: Clean white background, bold red watercolor left side, green watercolor right side, dramatic deep red center divider, bold flat color blocking, chunky simplified forms, hard edge shadows, thick black outlines, vibrant saturated colors, minimal clean typography, cinematic cel-shaded 3D anime, hand-painted textures, not cartoon not Disney not Pixar, print ready.
+```
+**Source:** [@TechieBySA on X](https://x.com/TechieBySA/status/2097738632941461886)
+
+
+### 16-panel female dance pose sheet
+**Prompt:**
+```
+Create a 4x4 pose sheet of the same athletic young adult female dancer on a white studio background. Keep dark ponytail, charcoal crop top, oversized dark cargo pants and white sneakers consistent. Show numbered full-body poses including contrapposto, squat, floorwork, balance, lunge and pointing poses, with thin dividers, soft even light and realistic anatomy.
+```
+**Source:** [@ExquisitMe on X](https://x.com/ExquisitMe/status/2048143577264402629)
+
+### Anime fantasy travel movie poster
+**Prompt:**
+```
+Create a cinematic vertical anime poster titled “EL VIAJE DE LA LUNA DE PLATA”. Center a silver-haired girl in a navy hoodie in a twilight coastal city with a train platform, ferris wheel, mountains, valley road, sunset sea, crescent moon and three-sign signpost. Rich blue-violet-orange palette, elegant Spanish typography, romantic adventure key art.
+```
+**Source:** [@Design4p0 on X](https://x.com/Design4p0/status/2047531978346398002)
+
+### Anime music bootcamp promo poster
+**Prompt:**
+```
+Create a vertical Japanese anime promotional poster for an AI music bootcamp. Center an adult blue-haired woman with star pins, hoodie and headphones against a sunset-to-night city. Use electric blue, violet, magenta, gold and orange, music particles, a four-panel music filmstrip and crisp readable Japanese event typography. Luminous, celebratory, futuristic.
+```
+**Source:** [@sorane_aimusic on X](https://x.com/sorane_aimusic/status/2047507066697507134)
+
+### Forbidden City winter editorial portrait
+**Prompt:**
+```
+Create a 9:16 editorial photograph of an adult woman matching the supplied face reference in Beijing’s red-walled Forbidden City during winter. Dress her in gold-heavy Ming ceremonial Hanfu with phoenix crown and woven embroidery. Vermilion pillars, carved windows, winter light, red-gold palette, negative space for type, no tourists, signs or watermark.
+```
+**Source:** [@GeekCatX on X](https://x.com/GeekCatX/status/2047220831491858766)
+
+### Graffiti breakthrough poster
+**Prompt:**
+```
+Create a vertical urban poster of an adult subject breaking through a layered graffiti wall toward camera. Preserve identity, combine spray paint, torn paper, cyan-orange-magenta colors, concrete dust, rim light and central perspective. Add one short readable headline integrated into the wall, with energetic but uncluttered street-art composition.
+```
+**Source:** [@Sheldon056 on X](https://x.com/Sheldon056/status/2071082708512465062)
+
+### Japanese graffiti portrait
+**Prompt:**
+```
+Transform the supplied portrait into a Japanese graffiti editorial illustration while preserving identity and expression. Use thick black ink contours, kana-inspired marks, halftone spray, red and cobalt paint blocks, torn poster edges and off-white paper. Keep the face legible, add one restrained title and avoid random letters, logos and watermarks.
+```
+**Source:** [@iamaiistudio on X](https://x.com/iamaiistudio/status/2054714863885394325)
+
+### Japanese graffiti portrait poster
+**Prompt:**
+```
+Create a 4:5 graffiti portrait poster from the uploaded face reference, preserving exact identity and skin texture. Use black brush contours, vermilion and ultramarine spray paint, layered paper scraps, small Japanese typography and one bold vertical title. Dynamic shoulders-up pose, street-art editorial energy, controlled negative space, no extra text.
+```
+**Source:** [@ZaraIrahh on X](https://x.com/ZaraIrahh/status/2052041111586402673)
+
+### Neon doodle gallery snapshot
+**Prompt:**
+```
+Create a candid vertical smartphone portrait of the supplied subject surrounded by hand-drawn neon doodles. Keep the person photorealistic and recognizable, use a dark neutral background, electric yellow-pink-cyan marker lines, arrows and stars, natural shadows and imperfect phone grain. Doodles frame rather than cover the subject; no clutter or watermark.
+```
+**Source:** [@im_shahid7 on X](https://x.com/im_shahid7/status/2065099049938878503)
+
+### Pastel jellyfish room-goods poster
+**Prompt:**
+```
+Design a pastel jellyfish room-goods poster with translucent lamps, cushions and stationery floating on a lavender-aqua gradient. Use glossy rounded forms, gentle shadows, bubbles, a clean headline and a compact product row. Cute Japanese catalog aesthetic, high detail, generous negative space and no watermark.
+```
+**Source:** [@Ayu_AI_0912 on X](https://x.com/Ayu_AI_0912/status/2048309565817766139)
+
+### Albuquerque crime collage
+**Prompt:**
+```
+Create an original Albuquerque open-world crime-game-style collage without existing logos or characters. Combine desert highway, neon motel, lowrider, city skyline and adult protagonists in layered panels. Saturated sunset orange, teal and black, bold outlines, cinematic lighting and one original title treatment, with no copyrighted marks.
+```
+**Source:** [@resc863 on X](https://x.com/resc863/status/2097184707947696573)
+
 ## GPT Image 1.5
 
 ### Flat-Style Virtual Conference Ad
@@ -271,3 +362,175 @@ Minimalist bold red background, dramatic cinematic lighting, high contrast shado
 Create a vibrant and artistic watercolor painting of a smiling person, using the uploaded photo as the facial reference without altering their facial features or appearance. The background is clean white, filled with dynamic and expressive watercolor paint splashes in {argument name="splash colors" default="blue, orange, and purple"} spreading organically across the scene. In the foreground, a realistic human hand holds a paintbrush as if actively painting the sleeve of the man's hoodie, creating the illusion that the portrait is being painted at that exact moment. The visual style combines detailed ink line art with loose watercolor textures, including paint drips, fine splatters, soft pigment diffusion, watercolor blooming effects, and natural paper texture. The image features strong contrast, an expressive and dynamic artistic look, a clear hand-painted aesthetic, centered composition, soft lighting, high level of detail, and a modern illustration style. Aspecto vertical 9:16.
 ```
 **Source:** [nanobanana.org](https://nanobanana.org/banana-prompts)
+
+---
+
+## Qwen-Image-3.0 / 3.0-Pro
+
+### Soft Korean watercolor romance illustration
+**Prompt:**
+```
+Watercolor line-art illustration of [SUBJECTS] sharing a [ROMANTIC ACTION], Korean illustration aesthetic, light summer outfits, loose delicate linework, vague flowing strokes, soft pastel colors, subtle watercolor washes, tender mood, minimal details, airy composition, clean white background.
+```
+**Source:** [Independent-Date393 on Reddit](https://www.reddit.com/r/Qwen_AI/comments/1w33xsh/a_soft_korean_watercolor_romance_prompt_with_qwen/)
+
+### Photo-to-editorial illustration split poster
+**Prompt:**
+```
+Turn the uploaded photo into a separate high-end 3:4 design poster, not a collage. Divide the canvas into two equal vertical sections: preserve the original photograph in the top half with its subject, realistic texture, natural lighting, and subtle editorial color grading; reinterpret the recognizable subject, silhouette, pose, and relationships in the bottom half as a naïve retro hand-drawn editorial illustration with simplified forms, delicate imperfect lines, Bauhaus and picture-book influences, a limited palette derived from the photo, watercolor and gouache paper grain, rough edges, exposed paper, and restrained hand-drawn typography. Keep the result airy, nostalgic, stylish, and non-photorealistic; avoid smooth vectors, 3D rendering, plastic surfaces, and template-like design.
+```
+**Source:** [Tricky_Algae2625 on Reddit](https://www.reddit.com/r/aiArt/comments/1vsftl8/turned_my_old_poster_prompt_into_a_soft/)
+
+---
+
+## Qwen Image 2.1
+
+### Glitched archival garden-party photograph
+**Prompt:**
+```
+Create a heavily damaged sepia-toned archival photograph from the 1920s showing formally dressed people at a garden party. Make the central figure catastrophically glitched: the body dissolves into a chaotic explosion of datamoshed pixels and vivid RGB color streaks that tear through the monochrome photograph. Add cracked, peeling emulsion around the glitch as if reality is breaking apart, while the rest of the photo retains authentic aged-film texture.
+```
+**Source:** [Qwen image prompt adherence test on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1mibnmz/qwen_image_prompt_adherence_is_amazing/)
+
+---
+
+## Midjourney V8.1
+
+### Sci-fi engineer repairing a giant robot
+**Prompt:**
+```
+A stunningly beautiful female engineer in a worn leather jacket and safety goggles, carefully repairing the opened chest cavity of a colossal humanoid robot, intricate glowing mechanical internals with thousands of wires, hydraulic pistons, quantum processors and pulsing energy cores exposed, sparks flying, dramatic blue and orange volumetric light spilling from the robot's interior, industrial sci-fi hangar environment, cinematic lens flare, IMAX movie still quality, Blade Runner 2049 meets Pacific Rim aesthetic --v 8.1
+```
+**Source:** [MidJourney V8.1 Alpha comparison on Reddit](https://www.reddit.com/r/midjourney/comments/1smlk07/midjourney_v81_alpha_has_just_been_released_how/)
+
+---
+
+## Midjourney V8.2
+
+### Dark winged figure beneath swirling clouds
+**Prompt:**
+```
+a vertical painting of a dark winged male figure looking forward with an intense gaze. he is cloaked in heavy black robes that cover his body, with his knees pulled up toward his chest. his curly, dark red hair is framed by his large black wings, which are spread wide behind his shoulders. his hands are clasped together, held up near his face. he is set against a bright, stylized sky filled with wispy, swirling white and cream clouds. the lower sky near the horizon transitions into soft pink and light orange tones. --ar 9:16 --v 8.2 --s 50
+```
+**Source:** [War Angel 182 on Reddit](https://www.reddit.com/r/midjourney/comments/1wcfzx1/would_be_able_to_create_something_like_this_with/)
+
+---
+
+## Grok Imagine Image 2.0
+
+### Parisian Art Nouveau flower cart at dusk
+**Prompt:**
+```
+9:16 stereoscopic cinematic portrait of a Parisian cobblestone street at dusk transformed into a sprawling Art Nouveau vision, two elegant women beside a flower cart overflowing with yellow roses, pink peonies, blue hydrangeas, and orange tulips, metallic gold leaf edges, turquoise and cobalt highlights, a regal Siberian husky in the foreground, Victorian clothing, stained-glass street lamps, volumetric mist, floating gold dust, Klimt-inspired mosaics and Mucha-inspired floral motifs, museum-quality decorative rendering, hyper-detailed tactile textures, layered depth, magical dreamlike atmosphere.
+```
+**Source:** [Pamela Mary Westmore](https://x.com/PamWestmor85243/status/2089522364878889064)
+
+## Seedream 5.0 Pro
+
+### 1980s-90s anime OVA industrial corridor
+**Prompt:**
+```
+A rugged man in his 50s in a wet industrial corridor, three-quarter left, tense, beard stubble, damp hair. EVERYTHING is 100% anime: character, corridor, lights, rain, reflections, textures. 1980s-90s anime OVA, hand-drawn cel animation, painted background, inked outlines, cel shading, muted noir colors, cold rim light back-right, cinematic anime frame, 16:9. Avoid photorealistic, avoid live-action, avoid 3D render.
+```
+**Source:** [Practical_Low29 on Reddit](https://www.reddit.com/r/generativeAI/comments/1usbkf5/seedream_50_pro_across_four_completely_different/)
+
+---
+
+## Nano Banana 2
+
+### Artistic woodpunk university campus
+**Prompt:**
+```
+Illustrate a functional university campus built in an artistic woodpunk style: monumental timber lecture halls, bridges, stairs, carved structural joints, glass greenhouse roofs, students moving through courtyards, warm afternoon light and believable architecture. Keep every mechanism structurally plausible while using handcrafted wood textures, botanical details and a richly designed storybook environment.
+```
+**Source:** [artingent](https://x.com/artingent/status/2081368381870223425)
+
+### Civilization on a colossal bridge
+**Prompt:**
+```
+Create a cinematic environment illustration of a civilization built across a colossal bridge spanning an immense oceanic chasm. Integrate a central city into the largest support structure, with residential districts, markets, roads, gardens and layered transportation. Establish believable scale, atmospheric depth, coherent engineering, dramatic light and tiny human activity for visual storytelling.
+```
+**Source:** [artingent](https://x.com/artingent/status/2081367610957176987)
+
+### Three-panel traditional beauty study
+**Prompt:**
+```
+Create a three-panel vertical composite on lightly textured paper showing the same adult Indian woman in three traditional settings: an ornate temple courtyard, a quiet domestic interior and a garden at dusk. Keep her identity and facial features consistent, vary the clothing and environment respectfully, and use warm natural light, elegant styling, realistic fabric texture and a cohesive editorial color palette.
+```
+**Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2082038544730612074)
+
+### Korean couple on Washington Street
+**Prompt:**
+```
+Sketchbook-page illustration on textured cold-press watercolor paper: a Korean couple laughs face-to-face after a failed selfie on Washington Street, cream trench coat and beige hoodie with a black crossbody bag, her hand resting on his forearm. Ink-first linework survives a high-key watercolor wash, with loose city details, soft summer light and an intimate candid mood.
+```
+**Source:** [Goodmanprotocol](https://x.com/Goodmanprotocol/status/2082415604758384775)
+
+### Futuristic creator milestone celebration
+**Prompt:**
+```
+Futuristic social-media milestone celebration for an AI creator reaching 5,000 followers: a confident digital creator stands on a glowing neon platform surrounded by floating holographic numbers, abstract interface cards, celebratory particles and a sleek cyberpunk studio. Use a legible central "5K" only, electric cyan and magenta lighting, cinematic depth and clean poster hierarchy.
+```
+**Source:** [Madhuribhai](https://x.com/Madhuribhai/status/2082512352872927605)
+
+### Stylized collectible toy with premium packaging
+**Prompt:**
+```
+Design a stylized collectible character toy inside premium retail packaging. Show the figure in a clear molded blister with a bold title card, three small accessories in separate compartments, restrained brand-neutral typography, soft studio reflections and a coordinated color palette. Front-facing product composition, clean die-cut silhouette, realistic cardboard and plastic textures, no logos.
+```
+**Source:** [Madhuribhai](https://x.com/Madhuribhai/status/2082989921024049622)
+
+### Red-haired traveler in a historic European town
+**Prompt:**
+```
+Editorial travel illustration of an adult red-haired traveler walking through a historic European town, warm stone facades, narrow winding street, flower boxes and distant hills. Give the scene a gentle storybook finish with textured brushwork, natural afternoon light, believable perspective, a small travel-brochure caption area and an inviting sense of discovery.
+```
+**Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2083177697493086525)
+
+### New York flat-vector travel poster
+**Prompt:**
+```
+Create a clean flat-vector travel poster for New York with a bold simplified skyline, one recognizable landmark silhouette, geometric sun and water shapes, limited navy, cream and vermilion palette, generous negative space and a large readable "NEW YORK" title. Use crisp vector edges, screen-print texture and no extra logos or stray text.
+```
+**Source:** [Goodmanprotocol](https://x.com/Goodmanprotocol/status/2083393222098010169)
+
+## GPT Image 2.6
+
+### Top of the Rock watercolor urban sketch
+**Prompt:**
+```
+3:4 minimalist watercolor-and-ink urban sketch on handmade cold-press paper: a couple seen from behind at the Top of the Rock parapet, with the Empire State Building off-center in the distance. Resolve the couple and nearby architecture clearly, then let distant buildings dissolve into graphite and untouched paper. Cool slate-blue washes, warm stone accents, one deep navy shadow, loose searching linework, visible granulation and generous unpainted space.
+```
+**Source:** [Goodmanprotocol](https://x.com/Goodmanprotocol/status/2080966563256222070)
+
+### Hand-drawn travel journal poster
+**Prompt:**
+```
+Refined hand-drawn travel-journal illustration on textured cream paper, cobalt fineliner with ochre, olive and terracotta watercolor washes, loose architectural sketches and a stylish traveler in a relaxed pose. Add a destination title and small cursive subtitle, subtle cross-hatching, natural ink bleed, clean negative space, vintage postcard warmth and an imperfect premium sketchbook finish.
+```
+**Source:** [Taaruk_](https://x.com/Taaruk_/status/2081232385895764440)
+
+## Midjourney V8.2
+
+### Korean city-hall library watercolor
+**Prompt:**
+```
+Minimalist pastel watercolor-and-ink illustration on textured paper: a contemporary Korean city-hall library with curved wooden bookshelves, tiered reading steps, a white mezzanine, glass rails and small groups of readers. Use broken ink contours, translucent uneven washes, pigment granulation, incomplete edges and generous untouched paper. Warm ivory, pale oak, mint, powder blue and muted mustard create a quiet airy summer refuge.
+```
+**Source:** [Goodmanprotocol](https://x.com/Goodmanprotocol/status/2082171043020767734)
+
+## GPT Image 2.6
+
+### Flat clay typography character
+**Prompt:**
+```
+Minimalist 3D clay illustration on white: giant readable chunky matte letters spelling "[TEXT]" stand behind a cute original clay character. Keep the character full-body and clearly separate from the letters, with contrasting colors, rounded handmade proportions, tiny motion marks and one small doodled accent. Use soft diffused studio light, subtle fingerprint texture, gentle ambient occlusion, vertical 3:4 framing and no extra text or logos.
+```
+**Source:** [Goodmanprotocol](https://x.com/Goodmanprotocol/status/2082831844350087258)
+
+### Decade time-travel image series
+**Prompt:**
+```
+Create a visual time-travel series showing the same person or location in several decades. Keep the camera position and main subject fixed while changing only era-specific clothing, furniture, vehicles, signage, architecture details and film grain. Match each decade precisely, remove modern devices and logos, and make every panel feel like an authentic photograph from its period.
+```
+**Source:** [Madhuribhai](https://x.com/Madhuribhai/status/2083107044790571431)

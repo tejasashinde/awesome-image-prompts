@@ -5,6 +5,7 @@
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
 - [Nano Banana 2](#nano-banana-2)
+- [GPT Image 2.6](#gpt-image-26)
 
 ---
 
@@ -294,7 +295,33 @@ A relaxed three-quarter portrait of a 55-year-old fisherman with weathered tan s
 
 ---
 
+
+## GPT Image 2.5 (Flare and Sunburst)
+
+### Cinematography analysis fashion frame
+**Prompt:**
+```
+Create a 16:9 fashion editorial photograph in a bright bedroom. Place a young adult model at the left third on a white bed facing a glowing window at right. Overlay a film-school analysis frame with rule-of-thirds lines, alignment line, colored focus circles, eye-trace arrows, leading-line arrows and clean labels. Warm morning light, 35mm lens, soft realism.
+```
+**Source:** [@bmx_ai13 on X](https://x.com/bmx_ai13/status/2064109968203362408)
+
+### Futuristic martial-arts heroine portrait
+**Prompt:**
+```
+Create an ultra-photorealistic portrait of a futuristic martial-arts heroine in crimson-black couture combat clothing with silk, carbon fiber and metal details. Dynamic low stance, realistic pores, freckles, detailed hazel eyes and flowing hair. 110mm lens, shallow depth, diffused key and rim light, bright minimalist mixed-media fashion backdrop.
+```
+**Source:** [@vireonixx on X](https://x.com/vireonixx/status/2062352968364818576)
+
 ## Nano Banana 2
+
+## Grok Imagine Image 2.0
+
+### Low-angle hijab selfie portrait beneath a blue sky
+**Prompt:**
+```
+Vertical 9:16, 2K, medium close-up, photorealistic low-angle selfie portrait of a young Southeast Asian woman in a light beige hijab and clear rectangular glasses, playful pout, expressive dark brown eyes, glossy pink lips, raised right-hand peace sign with short white nails, light gray textured top and layered silver necklaces, bright blue sky with fluffy white clouds, soft natural daylight, realistic skin texture and fabric folds, cheerful casual mood.
+```
+**Source:** [woleswoosh](https://x.com/woleswoosh/status/2092220453079101785)
 
 ### Couture Pearl Bridal Editorial
 **Prompt:**
@@ -523,3 +550,134 @@ Elegant studio portrait of a confident woman wearing a monochromatic {argument n
 A stunning, candid night-time street style photo of a radiant young woman in a chic beige oversized trench coat. She is walking away from a luxury restaurant, holding a massive, overflowing armful of long-stemmed red roses and a small designer shopping bag. She is partially turned back toward the camera with a brilliant, genuine laugh. The background is a beautifully blurred metropolitan street at night, with a bokeh effect of city lights, glowing shop windows, and wet pavement reflecting the neon signs. The lighting is cinematic: warm golden light from a nearby window hits her face, while cool street-light accents her hair. High-quality smartphone photography with realistic skin textures, subtle motion blur to capture the movement, and a shallow depth of field. Every detail of the roses and the trench coat fabric is crisp. Intense "main character energy" and high-end lifestyle aesthetic-ar 4:5
 ```
 **Source:** [nanobanana.org](https://nanobanana.org/banana-prompts)
+
+---
+
+## GPT Image 2.6
+
+### Retro dance-pop portrait GIF
+**Prompt:**
+```
+Create a seamless looping GIF of a stylish young woman with a glossy retro pompadour fading from pastel mint to silver tips, freckles, rosy cheeks, a confident smile, and red cat-eye glasses whose printed cartoon pupils glance left and right and blink. She wears a red velvet Christmas coat with white fur trim and a black belt with a jeweled gold buckle. Animate only a soft shoulder shimmy, gentle side-to-side sway and small hand circles; keep the bright blue background, floating ornaments, candy canes, gifts and snowflakes in a playful 1990s dance-pop studio style.
+```
+**Source:** [useapi_net on Reddit](https://www.reddit.com/r/PixVerse_AI/comments/1y42wvq/gpt_image_26_on_pixverse_now_makes_animated_gifs/)
+
+---
+
+## Nano Banana 2
+
+### Mirrored elevator fashion portrait
+**Prompt:**
+```
+Photorealistic medium full-body fashion portrait of a confident adult woman with long dark hair and natural skin texture, standing in a modern mirrored elevator and looking toward her reflection while holding sunglasses. Black tailored outfit, subtle jewelry, bright indoor lighting, crisp reflections on metal and mirrors, edgy editorial mood, no logos or extra text.
+```
+**Source:** [KeorUnreal](https://x.com/KeorUnreal/status/2080943223808094686)
+
+### Sunlit kitchen editorial portrait
+**Prompt:**
+```
+Editorial iPhone portrait of [NAME] smiling naturally in a contemporary kitchen, wearing a light-blue cotton apron over a complete outfit. Bright morning sunlight from the left creates sharp but natural shadows across off-white walls, backsplash tiles and dark blue-grey cabinets. Preserve realistic skin texture, fabric weave and relaxed expression, vertical 9:16, shallow background blur.
+```
+**Source:** [Giulia_4i](https://x.com/Giulia_4i/status/2080986316477452535)
+
+### Italian lakeside villa balcony portrait
+**Prompt:**
+```
+Luxury fashion editorial portrait of an adult woman in a deep navy jacquard dress standing on a stone balcony of an Italian lakeside villa. Classical columns and ornate balustrade frame a calm alpine lake, village and green mountains beneath dramatic overcast clouds. Soft diffused daylight, 50mm lens, realistic fabric and skin texture, vertical 4:5, elegant cool palette.
+```
+**Source:** [Ankit_patel211](https://x.com/Ankit_patel211/status/2081038163494236378)
+
+### Hibiscus beach portrait at golden hour
+**Prompt:**
+```
+Ultra-realistic vertical 9:16 close-up portrait of an adult woman beside a tropical beach at golden-hour sunset, long naturally wavy copper-red hair, a hibiscus flower tucked near one ear, warm rim light on individual hair strands, realistic skin texture, softly blurred ocean and palms, cinematic but natural color grading, no text or watermark.
+```
+**Source:** [NattyWindstorm](https://x.com/NattyWindstorm/status/2081480206267920515)
+
+### Studio portrait with circular cutout
+**Prompt:**
+```
+High-end studio portrait of [CHARACTER DESCRIPTION] interacting with a large circular cutout centered in a thick matte [OUTER WALL COLOR] wall. Show convincing 3D depth in the opening, soft rounded inner edges, controlled studio light, clean modern styling, realistic skin and clothing texture, balanced negative space, and a premium editorial composition.
+```
+**Source:** [Arminn_Ai](https://x.com/Arminn_Ai/status/2081438772709781579)
+
+### Dramatic woman in warm gold light
+**Prompt:**
+```
+Painterly portrait of an adult woman with dark hair tied in an updo, loose face-framing strands, striking eyes, defined brows and bold red lips. Warm directional golden light crosses her face against a dark neutral background, emphasizing expressive eyes, skin texture and soft brushwork. Refined editorial composition, rich shadows, no text.
+```
+**Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2081798501936345587)
+
+### South Asian portrait with golden rim light
+**Prompt:**
+```
+Dramatic profile studio portrait of a South Asian woman with voluminous layered hair featuring burgundy and mahogany highlights, head tilted slightly upward and eyes gently closed. Use a dark background, warm golden rim light, soft frontal fill, realistic hair strands and skin texture, cinematic editorial contrast, and a calm contemplative mood.
+```
+**Source:** [Zyrellix](https://x.com/Zyrellix/status/2081972630413029635)
+
+### Impasto oil portrait with expressive eyes
+**Prompt:**
+```
+Expressive impasto oil portrait of an adult woman with long dark wavy hair and green-hazel eyes, wearing a light textured shirt. Use thick visible brushstrokes, layered pale-blue and warm-cream paint, a softly abstract background, strong eye focus, tactile canvas texture and museum-style portrait lighting.
+```
+**Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2082014994892501341)
+
+### Korean studio fashion portrait
+**Prompt:**
+```
+Ultra-realistic high-end fashion editorial studio portrait of an adult Korean woman standing confidently against a nearly black background. Use a controlled minimal lighting setup with a soft key light, subtle rim light, realistic skin texture, crisp hair strands, refined wardrobe details, restrained color grading and strong negative space.
+```
+**Source:** [j_smeaton99](https://x.com/j_smeaton99/status/2081995967944081816)
+
+### Retro diner fashion portrait
+**Prompt:**
+```
+Editorial fashion portrait of [NAME] in a retro diner, wearing a glossy vintage-inspired uniform with a polished but tasteful silhouette. Include a checkerboard counter, chrome details, warm neon reflections and a small plate of donuts as props. Photorealistic skin and fabric texture, direct flash, saturated 1990s color palette, vertical composition, no brand logos.
+```
+**Source:** [Giulia_4i](https://x.com/Giulia_4i/status/2082875740643602570)
+
+## GPT Image 2.6
+
+### Bright kitchen natural-light portrait
+**Prompt:**
+```
+Photorealistic half-body portrait of an adult East Asian woman seated beside a wooden kitchen table, leaning slightly forward and looking into the camera with a gentle natural smile. Bright window light, white cabinetry, a glass fruit bowl and small kitchen objects softly receding behind her, realistic skin pores and loose hair strands, 85mm lens, shallow depth of field, warm low-contrast color, candid lifestyle photography, no text or logos.
+```
+**Source:** [ToroJushiAi](https://x.com/ToroJushiAi/status/2080956222526935311)
+
+### Rainy vintage-car over-the-shoulder portrait
+**Prompt:**
+```
+Photorealistic close-up over-the-shoulder portrait of an adult woman seated in the back seat of a vintage car, one arm resting on worn leather upholstery while she looks toward the camera. Rain-streaked side window, soft ambient daylight, natural skin texture, cinematic 85mm perspective, shallow depth of field, muted film color and quiet editorial mood.
+```
+**Source:** [Kashberg_0](https://x.com/Kashberg_0/status/2081954681648242774)
+
+### Hot-air-balloon festival travel portrait
+**Prompt:**
+```
+Ultra-realistic travel portrait of an adult East Asian woman smiling naturally at a hot-air-balloon festival during golden hour. Chestnut hair moves gently in the breeze, casual light-blue denim outfit, distant balloons and festival tents softened by lens compression, warm sunlight, realistic skin and fabric, 85mm lens, shallow depth of field, joyful travel-magazine composition.
+```
+**Source:** [john_my07](https://x.com/john_my07/status/2083076046673383837)
+
+## Nano Banana 2
+
+### Purple velvet studio portrait
+**Prompt:**
+```
+Vertical moody studio portrait of an adult woman with dark hair and loose face-framing strands, wearing a deep purple velvet high-neck dress with hoop earrings. Use smoky violet makeup, dark lipstick, a textured charcoal backdrop, controlled directional light, rich velvet detail, realistic skin texture and dramatic but elegant editorial contrast.
+```
+**Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2083148188219802020)
+
+### Smartphone city-street candid portrait
+**Prompt:**
+```
+RAW smartphone photograph of an adult East Asian woman standing casually on a quiet tree-lined city street, making a subtle playful expression toward the camera. Low side ponytail, beige T-shirt, small shoulder bag, residential buildings and parked scooters in the background, late-afternoon daylight, natural skin texture, slight mobile-lens perspective, tiny sensor noise, imperfect candid framing, no beauty filter or watermark.
+```
+**Source:** [saniaspeaks_](https://x.com/saniaspeaks_/status/2083403260719722975)
+
+### Mediterranean suitcase fashion portrait
+**Prompt:**
+```
+Use the uploaded image as the identity reference and preserve the adult subject's facial features, hairstyle and proportions. Place her seated on a vintage leather suitcase on a white Mediterranean beach, wearing an elegant off-the-shoulder cotton dress, woven handbag and minimal gold jewelry. Turquoise sea, powder-white sand, soft sea haze and golden-hour light, authentic skin texture, 85mm lens, quiet-luxury editorial photography, no logos or watermark.
+```
+**Source:** [codewithhajra](https://x.com/codewithhajra/status/2083231042949787879)

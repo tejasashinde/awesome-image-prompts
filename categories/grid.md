@@ -3,6 +3,7 @@
 ## Table of Contents
 - [GPT Image 2](#gpt-image-2)
 - [Nano Banana 2](#nano-banana-2)
+- [Nano Banana 2 Lite](#nano-banana-2-lite)
 
 ---
 
@@ -179,3 +180,14 @@ Create a four-image test set for text, realism, and character rendering:
 一个九宫格图片，展现九位当代知名设计师设计的同一组物体：机械键盘，包括设计师头像，设计师对于设计的中文文字解读和作品呈现。排版统一规则
 ```
 **Source:** [@TanShilong](https://x.com/TanShilong/status/2045148649869692982)
+
+---
+
+## Nano Banana 2 Lite
+
+### 32-bit RPG pixel-art shopkeeper
+**Prompt:**
+```
+A pixel-art shopkeeper at his market stall, 32-bit RPG era. The model invents the character, the stall, the wares, the layout. Authentic 32-bit console pixel art: a strict pixel grid and a limited palette, crisp hard-edged pixels the way a real Super Nintendo or Sega Mega Drive era RPG looked. Not modern indie vector art with a pixel filter, and not smooth anti-aliased or sub-pixel shading.
+```
+**Source:** [spobin on Reddit](https://www.reddit.com/r/GoogleGemini/comments/1uo0iq7/blind_test_googles_new_nano_banana_2_lite_vs/)
