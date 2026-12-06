@@ -6,6 +6,16 @@
 - [GPT Image 2.5 (Flare and Sunburst)](#gpt-image-25-flare-and-sunburst)
 - [GPT Image 2.6](#gpt-image-26)
 - [Qwen Image 2.1](#qwen-image-21)
+- [FLUX.2 [dev]](#flux2-dev)
+- [Z-Image](#z-image)
+- [Seedream 5.0 Pro](#seedream-50-pro)
+- [Seedream 5.5](#seedream-55)
+- [Z-Image Base](#z-image-base)
+- [Chroma](#chroma)
+- [Nano Banana 2](#nano-banana-2)
+- [H3 Image Edit](#h3-image-edit)
+- [Qwen-Image-Edit](#qwen-image-edit)
+- [Midjourney V4](#midjourney-v4)
 
 ---
 
@@ -193,9 +203,187 @@ Create a vertical character-design sheet for an original fantasy mermaid. Show a
 
 ## Nano Banana 2
 
+### French bulldog defense attorney in a law office
+**Prompt:**
+```
+A photorealistic studio portrait of a red fawn french bulldog in a sharp navy blue courtroom suit, white dress shirt, and striped tie — dressed as a defense attorney. The dog sits at a law office desk with legal briefs, a gavel, and a framed law degree on the wall behind reading 'Harvard Law School.' Expression: focused and professionally authoritative. Three-point studio lighting: key softbox left, fill right, rim light behind. Shot on Hasselblad X2D, 135mm f/4.
+The humor is entirely in the absolute seriousness of the composition. 3:4, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
+
+### Velvety sloth enjoying coffee at Brew and Co
+**Prompt:**
+```
+A 3D-rendered cartoon sloth with soft, velvety brown fur and large, expressive eyes is seated at a wooden café desk, wearing a green polo shirt with a navy and white striped tie, and a small silver name tag on the chest reading 'Flash' in bold, blocky font.
+The sloth's hands rest gently on the desk, one holding a ceramic coffee cup with a white handle and a subtle steam trail rising upward, indicating a hot beverage, while the other hand rests lightly beside it, fingers slightly curled in relaxed posture. The cup features a simple black 'C' logo on the side, and a small, cream-colored foam swirl sits perfectly atop the dark liquid.
+The background is a warm, inviting café interior with soft ambient lighting, beige walls adorned with framed vintage botanical illustrations, a tiled floor with a subtle pattern of geometric lines, and shelves stocked with ceramic mugs, small potted plants, and a sign above the counter that reads 'Brew & Co.' in retro-style lettering. A single sunbeam slices through the window to the left, casting a gentle spotlight on the sloth and the cup, with volumetric light rays emphasizing the rising steam.
+The sloth's face displays a serene, dreamy expression with a tiny smile, its eyes half-lidded in contentment, and a faint blush on its cheeks, exuding a playful sense of quiet indulgence. The camera angle is a moderate low-angle shot, 60mm lens, capturing the sloth in full torso view, with shallow depth of field blurring the background slightly, enhancing the cozy, humorous atmosphere.
+The style blends cartoonish exaggeration with subtle textural detail, including fine fur strands, the slight sheen on the cup’s glaze, and the soft diffused lighting that envelops the scene in a whimsical, relatable mood.
+```
+**Source:** [StarlitMochi9680 on Reddit](https://www.reddit.com/r/GeminiAI/comments/1rg3y6h/nano_banana_2_vs_nano_banana_the_biggest_change_i/)
+
 ### Literary garden character scene
 **Prompt:**
 ```
 Illustrate an original adult book lover seated beneath an ivy-covered stone archway in a blooming garden ruin, reading a rustic journal and classic novel. Add short dark hair, a floral vintage dress, brown boots, pink roses, lush foliage and whimsical illustrated thought bubbles. Use warm golden-hour light, storybook brushwork, cobblestone texture and a calm literary atmosphere.
 ```
 **Source:** [Minahil42298354](https://x.com/Minahil42298354/status/2082748798162387379)
+
+---
+
+## FLUX.2 [dev]
+
+### Neon-Valkyrie comic-book shockwave
+**Prompt:**
+```
+Style: Modern superhero comic book panel. Character: "Neon-Valkyrie" (a tall woman with platinum blonde braided hair, wearing silver armor with glowing blue runes #00BFFF). Action: She is slamming a glowing energy hammer into the ground, creating a shockwave that cracks the pavement. Debris is flying towards the viewer. Sound effect text "KRA-KOOM!" in jagged yellow letters floats in the air. Dynamic angle, low perspective looking up at the hero. High contrast heavy inking.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+---
+
+## Z-Image
+
+### Deer-antler portrait beside a woodland road sign
+**Prompt:**
+```
+A young woman with long, dark hair and a frustrated expression stands in front of a dark, blurred forest background. She is wearing a short, white, loose-fitting shirt and a white skirt, revealing some skin. She has a large set of realistic deer antlers attached to her head, and her arms are crossed.
+Directly behind her is a triangular red and white road sign depicting a silhouette of a deer, with a smaller sign below it reading 'For 3 miles'. The scene is lit with a harsh, direct flash, creating strong shadows and a slightly grainy, low-light aesthetic. The overall mood is quirky, slightly disturbing, and darkly humorous. Focus on capturing the contrast between the woman's expression and the absurdity of the situation.
+```
+**Source:** [FotografoVirtual on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppcsa3/okay_lets_share_the_prompt_list_because_we_zimage/)
+
+### Skeleton in oversized Y2K denim
+**Prompt:**
+```
+A full-body photograph of a human skeleton standing outdoors. The skeleton is wearing oversized, wide-leg blue denim jeans and white sneakers. The jeans are low-rise and appear to be from the late 1990s or early 2000s fashion. The skeleton is posed facing forward, with arms relaxed at its sides. The background is a weathered wooden fence and a beige stucco wall. There are bare tree branches visible above the skeleton. The ground is covered in dry leaves and dirt. The lighting is natural, slightly overcast.
+The overall style is slightly humorous and quirky. Realistic rendering, detailed textures.
+```
+**Source:** [FotografoVirtual on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppcsa3/okay_lets_share_the_prompt_list_because_we_zimage/)
+
+---
+
+## Seedream 5.0 Pro
+
+### Gentle fluffy monster hiding in a closet
+**Prompt:**
+```
+A 3D animated family-film scene, a large gentle ORIGINAL fluffy monster hiding awkwardly in a child's closet, oversized, colorful, huge expressive eyes, small horns, nervous smile. A child on the bed with a flashlight, surprised not scared. Toys, star stickers, warm night lamp, moonlight. Rounded design, soft fur simulation, warm cinematic lighting, polished animated feature look. Fully original characters, no studio likeness.
+```
+**Source:** [Practical_Low29 on Reddit](https://www.reddit.com/r/generativeAI/comments/1usbkf5/seedream_50_pro_across_four_completely_different/)
+
+---
+
+## Seedream 5.5
+
+### Reference dog as a chibi sticker character
+**Prompt:**
+```
+turn the dog into a chibi sticker character, keep the markings, ears and red collar, flat vector style, thick white die-cut outline, plain background.
+```
+**Source:** [Practical_Low29 on Reddit](https://www.reddit.com/r/generativeAI/comments/1xvrizm/how_to_turn_one_pet_photo_into_a_16_sticker_pack/)
+
+---
+
+## Z-Image Base
+
+### Magical girl twirling through floating tarot cards
+**Prompt:**
+```
+A vibrant masterpiece anime illustration featuring a petite and adorable magical girl archetype with sparkling sapphire eyes and an expression of pure, ecstatic joy. She is captured in a dynamic mid-air twirl, her movements bursting with kinetic energy as she triumphantly brandishes a glowing crystal wand.
+She wears a meticulously detailed ruffled magician's outfit made of shimmering silk and iridescent lace, complete with a star-patterned cape that flows with chaotic physics, surrounded by a kaleidoscopic dreamscape of floating tarot cards, neon stars, and exploding glitter. The scene is drenched in high-dopamine saturated colors and prismatic volumetric light rays that create a fierce sense of euphoria and divine clarity.
+This high-fidelity digital art is rendered in a polished, sharp modern anime style with pristine linework and symmetrical composition typical of top-tier studio production.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+### Quartz dragon discovered in an abandoned mine
+**Prompt:**
+```
+A raw and haunting analogue photograph capturing a legendary celestial crystal dragon coiled within the jagged depths of an abandoned underground mine. The creature is an ancient, hulking mass of translucent quartz and fractured obsidian scales, its micro-expressions suggesting a silent, primordial wisdom as it breathes a faint, luminous mist.
+It shifts with a heavy, tectonic slowness amidst rusted iron beams and shattered timber supports, its crystalline body leaking faint prismatic light that catches on the thick subterranean dust. The environment is a claustrophobic damp cavern of dark rock and forgotten industrial debris, illuminated only by the dragon’s internal glow and distant, flickering emergency lanterns that create a moody, underexposed atmosphere.
+This gritty, low-fidelity shot is defined by heavy film grain, light leaks, and the authentic, unpolished texture of a 35mm documentary photograph, prioritizing a sense of eerie, grounded discovery over perfection.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+### Celestial angel of interlocking golden rings
+**Prompt:**
+```
+A pristine and terrifying masterpiece of a divine biblical angel, manifesting as an incomprehensible lattice of golden fractals and interlocking rings adorned with a thousand unblinking, symmetrical eyes. The entity possesses a massive, reality-warping presence that fills the entire frame, its core a blinding source of overexposed light that bleeds into the surrounding void with divine intensity.
+Every geometric feather and crystalline shard is arranged in perfect, uncanny symmetry, radiating a sense of absolute order and cosmic weight. The central gaze is haunting and piercing, instilling an eerie, visceral feeling of being watched by an apex consciousness from a higher dimension. The atmosphere is thick with a sense of sacred dread and silent, overwhelming power, painted in a palette of searing whites, brilliant golds, and deep ethereal shadows.
+This high-signal technical artifact emulates a high-production cinematic capture, utilizing sharp focus, pristine clarity, and symmetrical composition to emphasize a terrifyingly beautiful and polished celestial perfection.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+### Fisheye Pikachu with pixel sunglasses
+**Prompt:**
+```
+A high-fidelity fisheye style illustration featuring a radiant, swaggering Pikachu centered in a distorted wide-angle perspective, wearing iconic black "deal with it" pixelated sunglasses. The subject exudes a fierce, energetic aura, with tiny sparks of electricity dancing off its cheeks as it maintains a smug, polished expression.
+The background is a fractured dopamine dreamscape, a chaotic explosion of neon-saturated laser beams, geometric shards, and aggressive Katakana typography that slashes through the frame with high-production intensity. Every element is rendered with pristine clarity and symmetrical weight, utilizing a vibrant palette of electric yellows, hot pinks, and cyan streaks.
+The scene is drenched in sharp, volumetric light and divine prismatic effects, emulating the polished, high-signal aesthetic of a modern masterpiece digital poster, with the fisheye distortion pulling the viewer into a high-velocity, hyperbolic sense of space.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+### Cheerful Void Warlock in the Dreaming City
+**Prompt:**
+```
+A pristine and high-fidelity portrait of a Destiny 2 Void Warlock, standing amidst the ethereal, crystalline architecture of the Dreaming City. The Warlock wears a masterwork set of ornate, polished robes featuring iridescent amethyst fabrics and sharp obsidian plating, with a faint, swirling vortex of violet void energy pulsing gently from their fingertips.
+In a rare break from the stoic guardian archetype, the subject possesses a bright and genuinely cheerful expression, their eyes crinkling with warmth as they look toward the horizon. The environment is a breathtaking expanse of pearlescent towers and swirling nebulas of starlight, bathed in a divine, high-production glow of soft lavender and shimmering silver.
+This technical artifact utilizes sharp volumetric light and pristine rim highlights to emphasize the polished, high-signal aesthetic of a cinematic character reveal, radiating a sense of serene victory and divine clarity within the majestic Awoken stronghold.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+---
+
+## Chroma
+
+### Zulu warrior formed from ember-flecked smoke
+**Prompt:**
+```
+A lone Zulu warrior, sculpted from dark curling streams of ember-flecked smoke, stands in solemn silence upon the arid plains rendered in bold, abstract brush strokes resembling tribal charcoal murals. His spear leans against his shoulder, barely solid, while his cowhide shield flickers in and out of form. His traditional regalia—feathers, beads, and furs—rise and fade like a chant in the wind. His head is crowned with a smoke-plume headdress that curls upward into the shape of ancestral spirits.
+The savanna stretches wide behind him in ochre and shadow, dotted with baobab silhouettes. Dull embers pulse at his feet, like coals from a ceremonial fire long extinguished.
+```
+**Source:** [tppiel on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1lirua3/some_recent_chroma_renders/)
+
+---
+
+## H3 Image Edit
+
+### CGI dog replacement preserving a seated speaker's outfit
+**Prompt:**
+```
+The man seated in a wooden chair in <Picture 1>, wearing a brown crew-neck sweater and dark jeans with his hands resting on his lap, his head turned to his left and his mouth open mid-speech, surrounded by a warm home interior with illuminated bookshelves, a bookshelf of volumes, a dark mug on a small table to the left, a potted plant on a side table to the right, and a chair with a cushioned seat, is <Subject 1>.
+The light cream-and-tan furry CGI dog with a broad black nose, soft plush fur, and a stout canine body shown against a black background in <Picture 2> is <Subject 2>. The target image shows <Subject 2> occupying the seat in <Subject 1>'s place, rendered as highly photorealistic CGI that keeps the dog's own body type and fur while adopting <Subject 1>'s seated pose, open-mouthed talking expression, and full outfit, all within the unchanged home setting.
+<Subject 1> is partially preserved; his seated pose, head orientation, open-mouth expression, brown sweater, dark jeans, and the entire surrounding room with its bookshelves, mug, plant, side table, and lighting are retained, while his human head, hands, and body are replaced by the dog. <Subject 2> is partially preserved; its cream-tan plush fur, black nose, canine facial structure, and dog body proportions are retained, while its pose, expression, clothing, and background change to match <Subject 1>.
+The dog sits upright in the wooden chair exactly as the man did, its front paws resting on its lap in place of the man's hands, its lower body and hindquarters enclosed in the dark jeans and its torso and shoulders covered by the brown crew-neck sweater, the fabric draping realistically over the dog's furry form.
+Its head is turned to its left with the mouth open in the same mid-speech expression, the fur around the muzzle and cheeks showing fine photorealistic detail, soft studio-like highlights on the plush coat, and subtle contact shadows where the dog's body meets the chair and the sweater gathers over its paws, all lit by the same warm interior light that falls on the bookshelves and tables behind it so the dog reads as a believable CGI figure present in the room.
+```
+**Source:** [Producing_It on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1y0csoc/h3_image_edit_vs_qwen_image_21_edit/)
+
+---
+
+## Qwen-Image-Edit
+
+### Brass mechanical fish with ruby eyes and amber glass fins
+**Prompt:**
+```
+A steampunk-style mechanical fish with a brass body and clearly visible gear mechanisms. Its mechanical teeth can be slightly seen. The tail fin has a metal wire mesh structure, while other fins are made of semi-transparent amber-colored glass. The eyes are multi-faceted rubies. The fish has "f-is-h" text clearly visible on its body. The image is square, showing the entire fish in the center, with its head pointing to the right. The background has subtle steampunk-style gear patterns.
+This is a high-definition image with extremely rich details and unique texture and aesthetics.
+```
+**Source:** [@f-is-h (prompt); BoostPixels (Reddit test)](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+### Chibi character stepping out of a hand-held Polaroid
+**Prompt:**
+```
+Convert the character in the scene into a 3D chibi-style figure, placed inside a Polaroid photo. The photo paper is being held by a human hand. The character is stepping out of the Polaroid frame, creating a visual effect of breaking through the two-dimensional photo border and entering the real-world 3D space.
+```
+**Source:** [BoostPixels on Reddit](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+---
+
+## Midjourney V4
+
+### Cute two-dimensional fire hydrant character
+**Prompt:**
+```
+character design of a fire hydrant character, 2d, cute --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)

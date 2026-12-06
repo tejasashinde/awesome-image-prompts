@@ -6,6 +6,17 @@
 - [GPT Image 1.5](#gpt-image-15)
 - [Nano Banana 2](#nano-banana-2)
 - [GPT Image 2.6](#gpt-image-26)
+- [Z-Image](#z-image)
+- [Seedream 5.0 Pro](#seedream-50-pro)
+- [Z-Image Base](#z-image-base)
+- [Chroma](#chroma)
+- [HiDream-I1 Dev / Full](#hidream-i1-dev--full)
+- [FLUX.2 [dev]](#flux2-dev)
+- [SenseNova U1.5 Lite](#sensenova-u15-lite)
+- [H3 Image Edit](#h3-image-edit)
+- [Z-Image Turbo](#z-image-turbo)
+- [Qwen-Image-Edit](#qwen-image-edit)
+- [Midjourney V4](#midjourney-v4)
 
 ---
 
@@ -313,6 +324,25 @@ Create an ultra-photorealistic portrait of a futuristic martial-arts heroine in 
 **Source:** [@vireonixx on X](https://x.com/vireonixx/status/2062352968364818576)
 
 ## Nano Banana 2
+
+### Einstein surfing in the style of 1960s beach photography
+**Prompt:**
+```
+A fun, respectful photorealistic image of Albert Einstein — recognizable trademark white hair and mustache — in 1950s surf shorts, successfully riding a perfect breaking wave in California. His expression shows genuine delight and concentration. The surfboard has 'E=mc²' written in chalk on its deck. A few other surfers are visible in the background. The wave and ocean are completely photorealistic, as is Einstein's physical form. Shot in the style of 1960s surf photography.
+Natural California beach light at midday. 16:9, 2K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
+
+### Window-lit portrait embracing a curly-haired poodle
+**Prompt:**
+```
+High-fidelity, photorealistic vertical portrait resembling a high-quality social media capture. The image is crisp with low noise, shot with a shallow depth of field that keeps the subject and the immediate foreground sharp while blurring the background. The primary subject is a young woman with fair skin and an oval face shape. She has long, straight blonde hair with visible dark roots, parted precisely in the center and draped down over her shoulders.
+Her facial features are distinct: high, groomed eyebrows, almond-shaped light eyes accentuated with black winged eyeliner and mascara, a straight nose, and full lips coated in a soft matte pink lipstick. Her complexion is smooth, featuring a warm, rosy blush on the cheeks and subtle highlighting on the bridge of the nose and forehead. Her torso is oriented front-facing towards the camera. Her shoulders are positioned naturally, leaning in to press her cheek directly against the head of a dog.
+Her gaze is direct, with eyes looking straight into the lens. Her facial muscles are engaged in a soft, closed-mouth smile, with the corners of the lips turned upward and the jaw relaxed. She is wearing a textured black top, likely a knit or tweed material, characterized by contrasting white trim. Held firmly against her upper chest is a small to medium-sized dog with a coat of dense, tightly curled reddish-brown fur, resembling a toy poodle or doodle breed.
+The dog's body orientation is frontal, while its head is slightly angled, revealing one dark eye and a dark nose amidst the thick curls. The texture of the dog's fur is intricate and volumetric. The woman's left hand is visible in the foreground, clutching the dog's fur to support it; her fingers are slightly spread and curved into the animal's coat. The lighting is soft, diffuse, and cool-toned, seemingly from a large frontal source like a window, casting gentle illumination on the subject's face.
+The background is an out-of-focus domestic interior.
+```
+**Source:** [StarlitMochi9680 on Reddit](https://www.reddit.com/r/GeminiAI/comments/1rg3y6h/nano_banana_2_vs_nano_banana_the_biggest_change_i/)
 
 ## Grok Imagine Image 2.0
 
@@ -681,3 +711,202 @@ RAW smartphone photograph of an adult East Asian woman standing casually on a qu
 Use the uploaded image as the identity reference and preserve the adult subject's facial features, hairstyle and proportions. Place her seated on a vintage leather suitcase on a white Mediterranean beach, wearing an elegant off-the-shoulder cotton dress, woven handbag and minimal gold jewelry. Turquoise sea, powder-white sand, soft sea haze and golden-hour light, authentic skin texture, 85mm lens, quiet-luxury editorial photography, no logos or watermark.
 ```
 **Source:** [codewithhajra](https://x.com/codewithhajra/status/2083231042949787879)
+
+---
+
+## Z-Image
+
+### Candid mascara application reflected in a cluttered vanity
+**Prompt:**
+```
+A candid, slightly grainy, indoor photograph of a young woman applying mascara in front of a mirror. She has blonde hair loosely piled on top of her head, with strands falling around her face. She's wearing a light grey tank top. Her expression is focused and slightly wide-eyed, looking directly at the mirror.
+The mirror reflects her face and the back of her head. A cluttered vanity is visible in front of the mirror, covered with various makeup products: eyeshadow palettes, brushes, lipsticks, and bottles. The background is a slightly messy bedroom with a dark wardrobe and other personal items. The lighting is somewhat harsh and uneven, creating shadows.
+```
+**Source:** [FotografoVirtual on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppcsa3/okay_lets_share_the_prompt_list_because_we_zimage/)
+
+### Silver-haired iPod listener in an autumn park
+**Prompt:**
+```
+A young woman with blue eyes and short, silver-grey hair is holding up a silver iPod Classic. She's looking directly at the viewer with a slight, playful smile. She's wearing a white, long-sleeved blouse with a ruffled collar, a black vest with buttons, and shiny black leather pants. She has small white earbuds in her ear and a black cord is visible.
+The background is a park with green grass, scattered brown leaves, and bare trees. A wooden fence and distant figures are visible in the background. The lighting is natural, suggesting a slightly overcast day. The iPod screen displays the song 'Ashbury Heights - Spiders'
+```
+**Source:** [FotografoVirtual on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppcsa3/okay_lets_share_the_prompt_list_because_we_zimage/)
+
+---
+
+## Seedream 5.0 Pro
+
+### 1970s corner-store documentary portrait
+**Prompt:**
+```
+A photorealistic 1970s 35mm color film documentary portrait, an older man on a folding chair outside a corner store in the morning reading a newspaper, weathered hands, worn jacket, calm eyes. Softly blurred neighbors and brownstones behind. Candid, quiet, observational, no posing. 1970s photojournalism, analog grain, faded palette, soft natural light, realistic imperfections, no glamour, no illustration.
+```
+**Source:** [Practical_Low29 on Reddit](https://www.reddit.com/r/generativeAI/comments/1usbkf5/seedream_50_pro_across_four_completely_different/)
+
+---
+
+## Z-Image Base
+
+### Sapphire eye behind prismatic silk drapery
+**Prompt:**
+```
+A pristine and breathtaking close-up portrait of an extremely beautiful, radiant blonde woman, her features partially veiled by layers of ethereal, light-breaking drapery. The fabric is a technical marvel of iridescent silk and semi-translucent gossamer that fractures the light into prismatic shards, cascading across her skin like liquid diamonds.
+Only one piercing, sapphire-blue eye is visible through a deliberate gap in the flowing material, possessing a divine and fierce clarity that holds the viewer in a state of absolute, serene captivation. The lighting is a high-fidelity display of soft volumetric glows and sharp rim highlights, emphasizing the pristine textures of her golden hair and the polished, porcelain quality of her complexion.
+The composition is a masterclass in symmetrical balance and high-production elegance, rendered with the sharp focus and crystalline detail of an 8k masterpiece, radiating a sense of quiet, massive presence and otherworldly perfection.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+---
+
+## Chroma
+
+### Seoul midnight food-market portrait on 1970s film
+**Prompt:**
+```
+70s analog photograph of a 42-year-old Korean-American woman at a midnight street food market in Seoul. Her sleek ponytail glistens under the neon signage overhead. She smiles with subtle amusement, steam from a bowl of hot tteokbokki rising around her. The camera captures her deep brown eyes and warm-toned skin illuminated by a patchwork of reds, greens, and oranges reflected from food carts. She wears a long trench and red scarf, blending tradition with modern urban flair.
+Behind her, the market thrums with sizzling sounds and flashes of skewers, dumplings, and frying oil. Her calm expression suggests she’s fully present in the sensory swirl.
+```
+**Source:** [tppiel on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1lirua3/some_recent_chroma_renders/)
+
+---
+
+## HiDream-I1 Dev / Full
+
+### Samurai in lacquered armor at a misty bamboo grove
+**Prompt:**
+```
+Portrait of a traditional Japanese samurai warrior with deep, almond‐shaped onyx eyes that glimmer under the soft, diffused glow of early dawn as mist drifts through a bamboo grove, his finely arched eyebrows emphasizing a resolute, weathered face adorned with subtle scars that speak of many battles, while his firm, pressed lips hint at silent honor; his jet‐black hair, meticulously gathered into a classic chonmage, exhibits a glossy, uniform texture contrasting against his porcelain skin, and every strand is captured with lifelike clarity; he wears intricately detailed lacquered armor decorated with delicate cherry blossom and dragon motifs in deep crimson and indigo hues, where each layer of metal and silk reveals meticulously etched textures under shifting shadows and radiant highlights; in the blurred background, ancient temple silhouettes and a misty landscape evoke a timeless atmosphere, uniting traditional elegance with the raw intensity of a seasoned warrior, every element rendered in hyper‐realistic detail to celebrate the enduring spirit of Bushidō and the storied legacy of honor and valor.
+```
+**Source:** [LatentSpacer on Reddit](https://www.reddit.com/r/comfyui/comments/1m8j6p0/hidream_i1_portraits_dev_vs_full_comparisson_can/)
+
+### Auburn-haired portrait with a misty-forest double exposure
+**Prompt:**
+```
+A luminous portrait of a young woman with almond-shaped hazel eyes that sparkle with flecks of amber and soft brown, her slender eyebrows delicately arched above expressive eyes that reflect quiet determination and a touch of mystery, her naturally blushed, full lips slightly parted in a thoughtful smile that conveys both warmth and gentle introspection, her auburn hair cascading in soft, loose waves that gracefully frame her porcelain skin and accentuate her high cheekbones and refined jawline; illuminated by a warm, golden sunlight that bathes her features in a tender glow and highlights the fine, delicate texture of her skin, every subtle nuance is rendered in meticulous clarity as her expression seamlessly merges with an intricately overlaid image of an ancient, mist-laden forest at dawn—slender, gnarled tree trunks and dew-kissed emerald leaves interweave with her visage to create a harmonious tapestry of natural wonder and human emotion, where each reflected spark in her eyes and every soft, escaping strand of hair joins with the filtered, dappled light to form a mesmerizing double exposure that celebrates the serene beauty of nature intertwined with timeless human grace.
+```
+**Source:** [LatentSpacer on Reddit](https://www.reddit.com/r/comfyui/comments/1m8j6p0/hidream_i1_portraits_dev_vs_full_comparisson_can/)
+
+### Persephone between spring blossoms and shadowed groves
+**Prompt:**
+```
+Compose a portrait of Persephone, the Greek goddess of spring and the underworld, set in an enigmatic interplay of light and shadow that reflects her dual nature; her large, expressive eyes, a mesmerizing mix of soft violet and gentle green, sparkle with both the innocence of new spring blossoms and the profound mystery of shadowed depths, framed by delicately arched, dark brows that lend an air of ethereal vulnerability and strength; her silky, flowing hair, a rich cascade of deep mahogany streaked with hints of crimson and auburn, tumbles gracefully over her shoulders and is partially entwined with clusters of small, vibrant flowers and subtle, withering leaves that echo her dual reign over life and death; her porcelain skin, smooth and imbued with a cool luminescence, catches the gentle interplay of dappled sunlight and the soft glow of ambient twilight, highlighting every nuanced contour of her serene yet wistful face; her full lips, painted in a soft, natural berry tone, are set in a thoughtful, slightly melancholic smile that hints at hidden depths and secret passages between worlds; in the background, a subtle juxtaposition of blossoming spring gardens merging into shadowed, ancient groves creates a vivid narrative that fuses both renewal and mystery in a breathtaking, highly detailed visual symphony.
+```
+**Source:** [LatentSpacer on Reddit](https://www.reddit.com/r/comfyui/comments/1m8j6p0/hidream_i1_portraits_dev_vs_full_comparisson_can/)
+
+---
+
+## FLUX.2 [dev]
+
+### Tokyo karaoke party photographed on a 2000s digicam
+**Prompt:**
+```
+Late-night chaotic party scene inside a cramped Tokyo karaoke bar, captured in 2000s digicam style. Flash photography, red-eye reduction off, slight motion blur. A group of friends laughing hysterically, holding microphones. The lighting is low, illuminated only by the harsh camera flash and the blue glow of the karaoke screen. The image has a raw, candid, grainy aesthetic typical of early digital cameras.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+### Reverse-gravity water gown on a black-sand Mars fashion set
+**Prompt:**
+```
+{
+  "project": "Vogue Mars Editorial",
+  "style": "High-fashion surrealism, Salvador Dali meets Balenciaga",
+  "composition": "Wide shot, low angle looking up at the subject",
+  "color_palette": {
+    "sky": "#FF7F50 (Coral)",
+    "sand": "#000000 (Black Volcanic Sand)",
+    "dress": "#40E0D0 (Turquoise)"
+  },
+  "subject": {
+    "model": "Androgynous high-fashion model with bleached eyebrows and pale skin",
+    "pose": "Floating 3 feet off the ground, body arched backward in a dynamic curve",
+    "clothing": "An avant-garde gown made entirely of flowing water. The water retains the shape of a dress but splashes and drips towards the sky (reverse gravity). The dress reflects the coral sky."
+  },
+  "surroundings": {
+    "background": "A vast, empty desert with black sand dunes.",
+    "props": [
+      "A giant baroque gold mirror frame standing vertically in the sand behind the model.",
+      "Inside the mirror frame, the reflection shows a lush green forest instead of the desert."
+    ],
+    "elements": "Three giant chrome spheres floating in the background at different heights."
+  },
+  "technical_details": "Photorealistic, ray-traced reflections, hard sunlight casting long sharp shadows, 8k resolution, sharp focus on the water droplets."
+}
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+---
+
+## SenseNova U1.5 Lite
+
+### Six-reference family portrait at a sixtieth birthday
+**Prompt:**
+```
+Using the six people in <image1>, <image2>, <image3>, <image4>, <image5> and <image6> as identity references, generate a brand-new vertical group portrait in the style of a warm, candid-yet-posed family birthday party photo, with all six gathered around a dining table in a cozy home dining room in the evening.
+Scene and background: on a warm cream-colored wall, a hand-strung paper garland reads "HAPPY 60TH" in gold letters; clusters of champagne-gold, cream and dusty-blue balloons float in the upper right corner with curling ribbons; on the left, a wooden sideboard holds framed family photos, a vase of white and yellow flowers and a few wrapped gifts with satin bows; a string of warm fairy lights runs across the top of the frame; in the foreground, a wooden dining table with a linen tablecloth holds a round two-tier chocolate cake with glowing candles, champagne glasses, scattered gold confetti and small plates.
+The scene is lit mainly by the warm candlelight and fairy lights with soft fill light, a gentle film-like color tone, and an eye-level medium-full group composition.
+Arrangement and new states: the rugged older man with short graying hair and stubble from <image3> is the birthday guest of honor, seated at center front directly behind the cake, keeping his face, hairline and stubble exactly unchanged, now wearing a soft olive-green knit sweater over a collared shirt, leaning forward with a warm, crinkle-eyed smile about to blow out the candles; the woman with shoulder-length wavy dark-brown hair from <image6> stands directly behind him, keeping her hairstyle exactly unchanged, now in a cream silk blouse with small gold earrings, both hands resting affectionately on his shoulders, smiling softly; the man with short dark hair and blue-gray eyes from <image5> stands at the far left of the back row, now in a navy blazer over a light-blue open-collar shirt, raising a champagne glass in a toast; the woman with long, sleek black hair from <image4> stands beside him at center-left, keeping her long flowing hair exactly unchanged, now in an elegant deep-burgundy wrap dress, one hand on his arm, laughing; the young man with messy dark tousled hair from <image1> stands at the far right of the back row, keeping his messy, textured hairstyle exactly unchanged, now in a black crewneck T-shirt under an open dark-gray overshirt, holding a phone up as if filming the moment, grinning; the young woman with a loose messy updo, wispy bangs and freckles from <image2> sits at front right beside the older man, keeping her updo and bangs exactly unchanged, now in a pale-blue linen shirt and a thin silver necklace, clapping her hands with a bright smile.
+The six are arranged in two rows around the table, some standing and some seated, with warm, joyful, natural expressions and a close-knit family celebration mood. Keep each person's face, age, hairstyle and skin tone exactly as in the references — do not merge, swap, age or restyle faces. No text other than the "HAPPY 60TH" garland, no logos, no watermarks.
+```
+**Source:** [Wild_Artichoke7648 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1wp38sw/qwenimage21_vs_sensenova_u15_lite_5_edit_tests/)
+
+---
+
+## H3 Image Edit
+
+### Jensen Huang reimagined on a pink pop-album cover
+**Prompt:**
+```
+The square composition, softly lit pink studio backdrop, and pink floor in <Picture 1> are <Subject 1>. The seated figure’s placement, folded-leg pose, head tilt, direct gaze, and broad toothy smile in <Picture 1> are <Subject 2>. The dark teal handwritten name 'Britney Spears' in the upper right of <Picture 1> is <Subject 3>. The small red subtitle '...baby one more time' beneath it is <Subject 4>. Jensen Huang in <Picture 2> and <Picture 3> is <Subject 5>.
+<Picture 2> supplies his black leather zip-front jacket, black shirt, black pants, and black shoes with white soles. The close-up in <Picture 3> supplies his facial features, swept silver hair, thin dark glasses, and natural skin texture. The target image shows <Subject 5> replacing the seated figure on the original album cover, with a new name in the upper right. <Subject 1> retains its framing, pink tones, and studio lighting, with contact shadows adjusted around the seated figure.
+<Subject 2> supplies the exact pose, facial expression, and head angle for <Subject 5>. <Subject 3> retains its handwritten style, dark teal color, size, and upper-right placement as the wording changes. <Subject 4> is fully preserved. <Subject 5> retains his recognizable features and the outfit from <Picture 2> as he moves from standing to the seated pose and smiles up at the camera.
+His knees sit close together in the foreground, his lower legs fold outward behind him, and both empty palms rest flat on the floor beside his hips with fingers spread. He leans forward with the top of his head tilted toward the upper left and his chin angled toward the lower right, looking up into the camera with lifted cheeks and visible teeth. The jacket and pants crease naturally around his bent arms and knees.
+The upper-right name reads 'Jensen Huang', with the same flowing strokes, letter height, and baseline as the original.
+```
+**Source:** [Producing_It on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1y0csoc/h3_image_edit_vs_qwen_image_21_edit/)
+
+---
+
+## Z-Image Turbo
+
+### RGB-lit streamer at a detailed broadcasting desk
+**Prompt:**
+```
+A beautiful young woman with smooth caramel-toned skin and expressive dark eyes sits at her sleek gaming desk in a modern, high-end streaming room designed for Twitch broadcasting. She wears premium over-ear RGB headphones pushed slightly back on her long curly black hair. Her face is softly illuminated by the glow of dual curved monitors displaying a live chat feed, OBS overlays, and colorful gameplay elements.
+A professional broadcast microphone on a boom arm is positioned near her, with a subtle reflection of her face visible on its polished metal surface. Behind her, customizable LED light strips shift between soft blue, violet, and cyan tones, casting vibrant gradients across sound-dampening panels and a neatly arranged shelf of collectible figures.
+High-detail surroundings include: a mechanical keyboard with translucent keycaps glowing rainbow hues, a mouse with a braided cable curling naturally across the desk, a small steaming cup of herbal tea next to a notepad with quickly scribbled stream ideas, and a DSLR camera mounted on a mini tripod with a softbox light giving her a flattering, studio-quality key light.
+Ultra-realistic rendering: crisp reflections on glass displays, subtle fabric texture on her hoodie, smooth skin lighting transitions, detailed shadows on equipment, and gentle warm highlights from the tea steam. Cozy, immersive, late-night streaming atmosphere.
+```
+**Source:** [iknowu_r_butwatami on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7xzx0/zimages_prompt_adherence_is_crazy_good/)
+
+### Smartphone-lit bedroom portrait with warm Edison light
+**Prompt:**
+```
+A beautiful young woman in her early 20s lying comfortably on her bed in a softly lit modern bedroom. She has gentle, relaxed features, medium-length dark hair loosely tousled, and warm brown eyes illuminated by the soft glow of her smartphone screen as she scrolls through it. She is partially propped up against a pair of large, textured throw pillows in muted earth tones — terracotta, charcoal, and cream.
+The bedroom has a warm, intimate atmosphere: deep walnut furniture, matte black accents, and dim ambient lighting from a modern bedside lamp with a warm Edison bulb. The walls are painted a calming slate-gray with a few framed minimalist art prints. A narrow shelf above the bed holds small potted plants, a candle in a smoked-glass holder, and a ceramic dish with jewelry.
+Her bedding consists of a dark, cozy duvet in a muted olive green and a soft knitted blanket draped casually across her legs. A half-open novel rests beside her along with a pair of wireless earbuds. The wooden nightstand holds a glass of water, a charging dock with a smartwatch, and a subtle amber-glow nightlight casting gentle shadows across the room.
+Soft, realistic nighttime lighting dominates: the warm lamp on one side mixes with the cool, faint blue light from the smartphone, creating natural dual-tone shadows on her face. The window in the background shows blurred city lights and faint reflections in the glass. Ultra-detailed textures — the knit blanket fibers, matte ceramic surfaces, the grain of the wood furniture, faint wrinkles in the bedding — enhance the realism and atmosphere. The environment feels calm, private, mature, and lived-in.
+```
+**Source:** [iknowu_r_butwatami on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7xzx0/zimages_prompt_adherence_is_crazy_good/)
+
+---
+
+## Qwen-Image-Edit
+
+### Forced-perspective fashion model standing on a smartphone
+**Prompt:**
+```
+Hyperrealistic, top-down bird's-eye view shot, a beautiful Instagram model [Anne Hathaway], with exquisite and beautiful makeup and fashionable styling, standing on the screen of a smartphone held up by someone. The image creates a strong perspective illusion. Emphasize the 3D effect of the girl standing out from the phone. She wears black-rimmed glasses, high-street fashion, and strikes a cute, playful pose. The phone screen is treated as a dark floor, like a small stage.
+The scene uses strong forced perspective to show the proportional difference between the hand, the phone, and the girl. The background is clean gray, using soft indoor light, shallow depth of field, and the overall style is surrealistic photorealistic compositing. Very strong perspective.
+```
+**Source:** [BoostPixels on Reddit](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+---
+
+## Midjourney V4
+
+### Solitaire at a desk in a 1999 Polaroid
+**Prompt:**
+```
+woman playing solitaire at a desk, fuji color film, polaroid, 1999 --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)

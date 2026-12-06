@@ -4,10 +4,26 @@
 - [GPT Image 2](#gpt-image-2)
 - [Nano Banana 2](#nano-banana-2)
 - [Nano Banana 2 Lite](#nano-banana-2-lite)
+- [ERNIE-Image-Turbo](#ernie-image-turbo)
 
 ---
 
 ## GPT Image 2
+
+### Five-panel floating-city sci-fi chase
+**Prompt:**
+```
+A full comic-book page with 5 dynamic panels telling a short sci-fi chase sequence through a floating city. include caption boxes and speech bubbles with readable text. opening caption says “sector 9, twelve minutes until blackout”. a character shouts “go go go”. another panel includes a holographic sign reading “transit gate”. bold graphic composition, dramatic motion, cel-shaded comic style, consistent character design across panels, crisp lettering, polished professional comic layout
+```
+**Source:** [Jamal_the_3rd on Reddit](https://www.reddit.com/r/generativeAI/comments/1ss4vpj/gpt2_image_vs_nano_banana_2_comparison/)
+
+### Boutique hotel lobby renovation comparison board
+**Prompt:**
+```
+An architectural before-and-after presentation board showing the renovation of a boutique hotel lobby. left side shows “before” with dated carpet, dim lighting, old furniture, and cluttered reception. right side shows “after” with elegant stone floors, warm wood paneling, modern furniture, large plants, and sculptural lighting. include clean editorial labels “before”, “after”, “material palette”, and “guest flow”. add small swatches and a caption block in the corner.
+presentation board style, realistic rendering, crisp text, premium interior design studio aesthetic
+```
+**Source:** [Jamal_the_3rd on Reddit](https://www.reddit.com/r/generativeAI/comments/1ss4vpj/gpt2_image_vs_nano_banana_2_comparison/)
 
 ### Korean Idol 3x3 Collage Portrait
 **Prompt:**
@@ -62,6 +78,14 @@ Style & Finish: Matte textures, clean silhouettes, and sharp edges. Leave design
 ---
 
 ## Nano Banana 2
+
+### One cityscape transitioning from sunrise to midnight
+**Prompt:**
+```
+A stunning impossible composite photograph that captures an entire day's passage from sunrise to midnight in a single image. The sky is divided into vertical bands that transition from left to right: dawn pale pink, early morning cool blue, midday bright white-blue, golden hour amber, sunset magenta-orange, deep blue dusk, and full night with stars and moon. The cityscape below is identical throughout, lit consistently from its own lit windows at night. Shot on Canon R5, 24mm f/8.
+The bands fade seamlessly into each other. 16:9, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
 
 ### 4-Part Story of Fluffy Creatures
 **Prompt:**
@@ -191,3 +215,86 @@ Create a four-image test set for text, realism, and character rendering:
 A pixel-art shopkeeper at his market stall, 32-bit RPG era. The model invents the character, the stall, the wares, the layout. Authentic 32-bit console pixel art: a strict pixel grid and a limited palette, crisp hard-edged pixels the way a real Super Nintendo or Sega Mega Drive era RPG looked. Not modern indie vector art with a pixel filter, and not smooth anti-aliased or sub-pixel shading.
 ```
 **Source:** [spobin on Reddit](https://www.reddit.com/r/GoogleGemini/comments/1uo0iq7/blind_test_googles_new_nano_banana_2_lite_vs/)
+
+---
+
+## ERNIE-Image-Turbo
+
+### Six-panel astronaut search for a habitable world
+**Prompt:**
+```
+A 6-panel cinematic sci-fi comic page, retro-futuristic space exploration art, dramatic lighting, starfields, glowing planets, vintage pulp sci-fi comic style with halftone texture.
+
+Main character: a lone astronaut explorer in a worn space suit.
+Narration boxes in reflective sci-fi tone.
+# Panel Layout
+
+# Panel 1 (Wide Top Panel)
+
+A damaged spaceship drifting through deep space.
+
+Warning lights flash.
+
+Narration box:
+
+“I had searched the galaxy for habitable worlds.”
+
+# Panel 2
+
+Inside the cockpit.
+
+Oxygen gauges blinking red.
+
+Fuel and supplies nearly gone.
+
+Narration box:
+
+“Oxygen running low… resources critical.”
+
+# Panel 3
+
+The ship approaches a distant planet glowing with atmosphere.
+
+Narration box:
+
+“And then… I found it.”
+# Panel 4
+
+Orbiting the planet is a massive glowing space billboard.
+
+The billboard reads:
+
+GET GOING FAST
+
+Stars shine behind it.
+
+Narration box:
+
+“A signal.”
+
+# Panel 5
+
+The astronaut lands on the planet.
+
+A futuristic city thrives below.
+
+People working, building, creating.
+
+Narration box:
+
+“A place where everything was moving forward.”
+# Panel 6 (Wide Bottom Panel)
+
+The astronaut stands looking at a towering glowing structure.
+
+Huge letters across it:
+
+GET GOING FAST
+
+Narration box:
+
+“I wasn’t searching for a planet.”
+
+“I was searching for this.”
+```
+**Source:** [FitContribution2946 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1sncmv8/ernieimage_comics_w_sample_prompt_great_ability/)

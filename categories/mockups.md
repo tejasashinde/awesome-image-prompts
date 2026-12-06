@@ -10,6 +10,12 @@
 - [Qwen Image 2.1](#qwen-image-21)
 - [FLUX 3](#flux-3)
 - [Grok Imagine Image 2.0](#grok-imagine-image-20)
+- [FLUX.2 [dev]](#flux2-dev)
+- [Nano Banana 2.1](#nano-banana-21)
+- [H3 Image Edit](#h3-image-edit)
+- [Qwen-Image-Edit](#qwen-image-edit)
+- [Z-Image](#z-image)
+- [Midjourney V4](#midjourney-v4)
 
 ---
 
@@ -161,6 +167,22 @@ White-background product shot of matte ceramic mug: front and three-quarter view
 **Source:** [Filmora](https://filmora.wondershare.com/ai-prompt/chatgpt-image-1-5-prompt.html)
 
 ## Nano Banana 2
+
+### Luxury apartment with a pepperoni-pizza floor
+**Prompt:**
+```
+A luxury apartment interior design concept where the open-plan living room floor is an impossibly large, perfectly formed New York-style pepperoni pizza — the cheese stretching slightly in the foreground as if freshly arrived. The rest of the apartment is perfectly normal and expensive: a white sectional sofa floats on the pizza floor, a marble kitchen counter runs along the back wall, a gallery-quality painting hangs. Pizza steam rises gently. Warm apartment window light.
+Interior design photography lighting and composition. 16:9, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
+
+### Nighttime miniature city sealed inside a glass bottle
+**Prompt:**
+```
+A photorealistic image of a large clear glass bottle — sealed, sitting on a wooden table — that contains a complete miniature city inside. Through the glass, you can see tiny lit skyscrapers with actual windows, a river with bridges, parks with tiny trees, and streets with cars the size of pinheads. The city inside appears to be nighttime with all its lights on; the room outside is daytime. The bottle glass curves and distorts the view slightly, adding to the believability.
+Shot on Canon R5, 85mm macro f/2.8. 1:1, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
 
 ### 4-Part Story of Fluffy Creatures
 **Prompt:**
@@ -454,6 +476,20 @@ E-commerce product photograph on seamless pale-grey paper: an unbranded compact 
 
 ## GPT Image 2.6
 
+### Exploded mechanical wristwatch in gold rim light
+**Prompt:**
+```
+Create a premium landscape image: /revealparts - parts floating apart. A high-end mechanical wristwatch is shown as an exploded view, its crystal, dial, hands, gears and case suspended in a convincing orderly layered alignment above each other. Deep midnight blue studio background with a soft gold rim light, meticulous engineered detail, elegant luxury editorial photography. Generous breathing room, no labels, no text, no logos.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1xrc0pk/199_chatgpt_image_prompts_to_try_with_the_new/)
+
+### Cobalt bottle wrapped in a frozen water spiral
+**Prompt:**
+```
+Create a premium landscape product photograph: /splashfreeze - liquid splash in midair. A plain unbranded cobalt-blue glass beverage bottle, centered with a spectacular frozen spiral of clear sparkling water wrapping around it and separate crisp suspended droplets, against a clean cobalt gradient studio background. Sharp high-speed flash, premium advertising art direction, polished reflections. No writing, no logos.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1xrc0pk/199_chatgpt_image_prompts_to_try_with_the_new/)
+
 ### Product turntable spin GIF
 **Prompt:**
 ```
@@ -542,3 +578,138 @@ Create a minimal luxury product-style showcase for a monumental sculptural objec
 Surreal but photorealistic food architecture: a colossal stack of fluffy matcha pancakes rises like a skyscraper above a modern city, with visible layers, syrup highlights, tiny balconies and miniature pedestrians for scale. Golden-hour haze, realistic food texture, cinematic low angle, playful advertising-art direction, no brand logos or text.
 ```
 **Source:** [wiliam_web3](https://x.com/wiliam_web3/status/2084951678726341076)
+
+---
+
+## FLUX.2 [dev]
+
+### Manhattan penthouse interior at blue hour
+**Prompt:**
+```
+{
+  "scene": "Luxury penthouse living room at dusk",
+  "composition": "Wide angle, one-point perspective",
+  "elements": [
+    {
+      "object": "Sectional sofa",
+      "material": "Cream bouclé fabric",
+      "position": "Center"
+    },
+    {
+      "object": "Coffee table",
+      "material": "Travertine stone",
+      "position": "In front of sofa"
+    },
+    {
+      "object": "Floor-to-ceiling windows",
+      "view": "Manhattan skyline with city lights turning on"
+    }
+  ],
+  "lighting": "Interior warm ambient cove lighting mixing with cool blue hour light from outside",
+  "style": "Architectural Digest feature, sharp focus, volumetric interior atmosphere"
+}
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+### Floating sneaker with exact violet-to-cyan colors
+**Prompt:**
+```
+A futuristic sneaker floating in mid-air against a solid matte black background. The sneaker features a sleek, aerodynamic design. The main body of the shoe is a color gradient starting with deep violet #4B0082 at the heel and transitioning smoothly to neon cyan #00FFFF at the toe. The laces are a vibrant magenta #FF00FF. The sole is translucent white with glowing internal lights. Professional product photography, studio lighting, 8k resolution, high contrast.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+---
+
+## Nano Banana 2.1
+
+### Coral SOLA water bottle on a turquoise acrylic block
+**Prompt:**
+```
+E-commerce hero product photo of a matte coral pink stainless steel water bottle with a natural bamboo lid, the small embossed word "SOLA" on the bottle. It stands on a pastel turquoise acrylic block, fresh water droplets on the bottle, a grapefruit slice and two mint leaves beside it. Soft bright studio lighting, clean gradient background from peach to light yellow, sharp focus, premium advertising look.
+```
+**Source:** [Fun_Walk_4965 on Reddit](https://www.reddit.com/r/GeminiAI/comments/1xnqtrf/nano_banana_21_vs_nano_banana_2_vs_nano_banana/)
+
+---
+
+## H3 Image Edit
+
+### Replace a Cybertruck with a Rivian while preserving the snowy scene
+**Prompt:**
+```
+The cloudy sky, distant dark ridgeline, and wide framing in <Picture 1> are <Subject 1>. The uneven snow and ice beneath the Cybertruck in <Picture 1> are <Subject 2>. The Cybertruck’s parked stance, position in the frame, and low, nearly side-on camera view in <Picture 1> are <Subject 3>. The cool daylight, bright upper surfaces, and deep shadows beneath the Cybertruck in <Picture 1> are <Subject 4>.
+The metallic gray Rivian R1T in <Picture 2>, with its four-door cab, short bed, black wheels, vertical oval headlights, horizontal light bar, and small 'RIVIAN' door badge, is <Subject 5>. The target image shows <Subject 5> occupying the Cybertruck’s place in <Picture 1>. <Subject 1> is fully preserved. <Subject 2> retains its terrain and texture, with local changes where the replacement truck meets the ground and casts its shadow.
+<Subject 3> supplies the stance, placement, apparent scale, and viewing angle for <Subject 5>. <Subject 4> supplies the lighting for <Subject 5>. <Subject 5> retains its original body shape, proportions, paint, wheels, and trim as its orientation, perspective, and lighting change. The Rivian’s nose points toward the left edge and its bed extends to the right.
+The camera sees mostly the truck’s side and just a narrow slice of its front, with the nearer front wheel appearing larger and sitting on the raised snow at left. The rear wheel rests lower at right, matching the original stance across the uneven ground. Cool sky reflections follow the Rivian’s windows and curved body panels, and the tires cast close contact shadows that follow the contours of the snow. Any areas exposed by the different body shape continue the surrounding scene naturally.
+```
+**Source:** [Producing_It on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1y0csoc/h3_image_edit_vs_qwen_image_21_edit/)
+
+---
+
+## Qwen-Image-Edit
+
+### Coffee bean transformed into a doodled rocket advertisement
+**Prompt:**
+```
+A minimalist and creative advertisement set on a clean white background. A real coffee bean is integrated into a hand-drawn black ink doodle, using loose, playful lines. The doodle depicts a rocket launching into space, with an astronaut walking through swirling smoke emerging from the coffee bean. Include bold black “EXPLORE BOLD FLAVOR” text at the top. Place the Starbucks logo clearly at the bottom. The visual should be clean, fun, high-contrast, and conceptually smart.
+```
+**Source:** [BoostPixels on Reddit](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+### Chrome emoji pin on a die-cut product card
+**Prompt:**
+```
+highly detailed 3D render of a single metallic {👍} emoji pin attached to a vertical product card, ultra-glossy chrome finish, smooth rounded 3D icon, stylized futuristic design, soft reflections, clean shadows, paper card has a die-cut euro hole at the top center, bold title “{Awesome}” above the pin, fun tagline “{Smash that ⭐ if you like it!}” below, soft gray background, soft studio lighting, minimal aesthetic
+```
+**Source:** [@egeberkina (prompt); BoostPixels (Reddit test)](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+### Golden-arches-inspired metal and wood bookshelf
+**Prompt:**
+```
+Create a photograph of a modern bookshelf inspired by the shape of McDonalds logo. The bookshelf features flowing, interconnected curves forming multiple sections of varying sizes. It is made of sleek matte black metal with wooden shelves inside the loops. Soft, warm LED lighting outlines the inner curves. The bookshelf is mounted on a neutral-toned wall and holds a mix of colorful books, small plants, and minimalistic art pieces. The overall vibe is creative, elegant, and slightly futuristic.
+```
+**Source:** [@umesh_ai (prompt); BoostPixels (Reddit test)](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+### Minimal low-poly toilet in matte warm neutrals
+**Prompt:**
+```
+Draw a Toilet
+## 🎨 Art Style: Minimalist 3D Illustration
+- **Shape:** Rounded edges and smooth, soft forms.
+- **Colors:** Primary palette of soft beige, light gray, warm orange.
+- **Lighting:** Soft, diffuse lighting from above. Subtle and diffused shadows.
+- **Materials:** Matte and smooth surface texture, no gloss.
+- **Composition:** Single, centered object with generous negative space. Flat color background.
+- **Rendering:** 3D rendering in a simplified low-poly style.
+## 🎯 Style Goal
+Create a clean and aesthetically pleasing visual that emphasizes simplicity, approachability, and modernity.
+```
+**Source:** [BoostPixels on Reddit](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+### PS2 game-case concept for Grand Theft Auto in Far Far Away
+**Prompt:**
+```
+Can you create a PS2 video game case of "Grand Theft Auto: Far Far Away" a GTA based in the Shrek Universe.
+```
+**Source:** [BoostPixels on Reddit](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+---
+
+## Z-Image
+
+### Weathered Dodge Charger performing a warehouse-lot burnout
+**Prompt:**
+```
+A side view of a heavily modified, vintage American muscle car performing a burnout. The car is a 1968-1970 Dodge Charger, but in a state of disrepair - showing significant rust, faded paint (a mix of teal/blue and white on the roof), and missing trim. The hood is open, revealing a large, powerful engine with multiple carburetors. Thick white tire smoke is billowing from the rear tires, obscuring the lower portion of the car.
+The driver is visible, wearing a helmet. The background is an industrial area with large, gray warehouse buildings, a chain-link fence, utility poles, and a cracked asphalt parking lot. The sky is overcast and gray, suggesting a cloudy day.
+```
+**Source:** [FotografoVirtual on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1ppcsa3/okay_lets_share_the_prompt_list_because_we_zimage/)
+
+---
+
+## Midjourney V4
+
+### Isometric kitchen in a Blender-style cutaway box
+**Prompt:**
+```
+cute isometric kitchen, cutaway box, made with blender --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)

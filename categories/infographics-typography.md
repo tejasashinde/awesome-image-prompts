@@ -7,6 +7,12 @@
 - [Nano Banana 2](#nano-banana-2)
 - [Qwen-Image-3.0 / 3.0-Pro](#qwen-image-30--30-pro)
 - [GPT Image 2.5 (Flare and Sunburst)](#gpt-image-25-flare-and-sunburst)
+- [FLUX.2 [dev]](#flux2-dev)
+- [Nano Banana 2.1](#nano-banana-21)
+- [ERNIE-Image-Turbo](#ernie-image-turbo)
+- [Qwen Image 2.1](#qwen-image-21)
+- [SenseNova U1.5 Lite](#sensenova-u15-lite)
+- [Midjourney V4](#midjourney-v4)
 
 ---
 
@@ -22,6 +28,14 @@ vintage dictionary art print, engraving-style illustration of a stag's head with
 ---
 
 ## GPT Image 2
+
+### Reusable rocket landing explainer
+**Prompt:**
+```
+Create a clean high-end infographic poster explaining how a reusable rocket lands. white background, editorial swiss design style, with labeled diagrams of rocket ascent, stage separation, boostback burn, reentry burn, and landing burn. include arrows, simplified technical callouts, and readable labels such as “payload fairing”, “grid fins”, “first stage”, “engine relight”, and “landing zone”. add a bold title at the top: “how reusable rockets return to earth”.
+layout should feel like a museum science poster, elegant, minimal, technically convincing, balanced spacing, crisp vector-like lines, highly legible text
+```
+**Source:** [Jamal_the_3rd on Reddit](https://www.reddit.com/r/generativeAI/comments/1ss4vpj/gpt2_image_vs_nano_banana_2_comparison/)
 
 ### Giant Panda Infographic Illustration
 **Prompt:**
@@ -536,3 +550,124 @@ Design a premium 16:9 storyboard infographic for an instant-ramen ASMR commercia
 Create a minimalist Tokyo travel poster with a bold simplified skyline, one recognizable landmark silhouette, geometric sun and water shapes, a limited indigo, cream and vermilion palette, crisp vector edges and subtle screen-print grain. Use generous negative space and one large readable "TOKYO" title; remove stray text, logos and watermarks.
 ```
 **Source:** [Ciri_ai](https://x.com/Ciri_ai/status/2082323788969255156)
+
+---
+
+## FLUX.2 [dev]
+
+### FUTURE TECH magazine cover with a translucent cyborg
+**Prompt:**
+```
+A magazine cover for "FUTURE TECH" issue April 2050. The main headline "THE AI ERA" is written in bold, metallic silver sans-serif font at the top. Below it, a sub-headline reads "Neural Networks & You". The central image is a cyborg woman with transparent skin revealing glowing circuitry. Bottom left text: "Exclusive Interview". Bottom right text: "Top 10 Gadgets". The layout is clean, modern, and editorial. High-quality print resolution.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+### Three-column coffee brewing methods infographic
+**Prompt:**
+```
+{
+  "type": "Infographic",
+  "topic": "Coffee Brewing Methods",
+  "style": "Minimalist vector art, flat design",
+  "background_color": "#F5E6D3",
+  "layout": "Three vertical columns",
+  "sections": [
+    {
+      "title": "French Press",
+      "icon": "Illustration of a French Press plunger",
+      "text": "Coarse Grind - 4 Minutes"
+    },
+    {
+      "title": "Pour Over",
+      "icon": "Illustration of a V60 cone",
+      "text": "Medium Grind - 3 Minutes"
+    },
+    {
+      "title": "Espresso",
+      "icon": "Illustration of a Portafilter",
+      "text": "Fine Grind - 30 Seconds"
+    }
+  ],
+  "palette": ["#4A2C2A", "#6F4E37", "#9C6F44"]
+}
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+---
+
+## Nano Banana 2.1
+
+### Lemon Cove festival screen-print poster
+**Prompt:**
+```
+Vintage screen-print style travel poster for a fictional seaside festival, portrait layout. Big bold headline text "LEMON COVE SUMMER FESTIVAL". Under it a subtitle "Live music, night market and fireworks". At the bottom a small line of text "July 18 to 20 at Harbor Park. Free entry. Kids under 12 ride the ferry free." Bright sunny palette: lemon yellow, turquoise sea, white sailboats, coral sun, a lighthouse, lemons in the corners. Clean flat illustration, crisp lettering.
+```
+**Source:** [Fun_Walk_4965 on Reddit](https://www.reddit.com/r/GeminiAI/comments/1xnqtrf/nano_banana_21_vs_nano_banana_2_vs_nano_banana/)
+
+---
+
+## ERNIE-Image-Turbo
+
+### Two-line Times lettering in wool, cloud, rock and water
+**Prompt:**
+```
+text "Ernie Image\nTurbo Example" with alternate coloring of each letter from set of: red, golden and blueish, with alternate materials chosen from: wool, cloud, rock and water. the font is Times. text is glowing wide. superimposed by hexagonal grid with narrow glowing lines. background cozy home. a ghost shadow of text in the background.
+```
+**Source:** [ZerOne82 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1sojsvz/ernie_image_turbo_artistic_text_rendering/)
+
+---
+
+## Qwen Image 2.1
+
+### Replace English and Chinese landmark-poster text precisely
+**Prompt:**
+```
+In the extra-large brick-red main title at the center of the image, replace "PEARL" with "HORIZON". If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement.
+In the English location title at the top left, replace "ORIENTAL PEARL TOWER" with "SHANGHAI LANDMARK". If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement.
+In the English location subtitle at the top left, replace "SHANGHAI, CHINA" with "CITY OF HARMONY". If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement.
+In the Chinese location title at the top right, replace "东方明珠" with "CITY OF LIGHT". Switching from Chinese to English here is intended. If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement.
+In the first line of the city slogan on the left, replace "A SYMBOL OF SHANGHAI." with "A BEACON OF VISION.". If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement.
+In the first line of the city slogan on the right, replace "DESIGNED FOR HARMONY." with "BUILT FOR TOMORROW.". If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement.
+In the large Chinese slogan at the base of the building, replace "时代的瞭望 · 城市的明珠" with "RHYTHM OF THE CITY · LANDMARK OF THE FUTURE". Switching from Chinese to English here is intended.
+If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement. In the English slogan at the bottom, replace "A LANDMARK OF VISION. A BEACON OF SHANGHAI." with "A LANDMARK OF TOMORROW. A BEACON OF THE CITY.".
+If this area is prominent, clear and has simple boundaries, render the text exactly as given, with no characters added, removed or rewritten; if the text is too small, occluded, heavily distorted by perspective or sits on a complex texture, keep the original text and do not redraw the background just to complete the replacement. All replaced text must be in English only. The final image should contain no Chinese characters in the replaced areas.
+```
+**Source:** [Wild_Artichoke7648 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1wp38sw/qwenimage21_vs_sensenova_u15_lite_5_edit_tests/)
+
+### Radiohead poster rebuilt from band and text references
+**Prompt:**
+```
+Edit Image 1 using Images 2 and 3 as content references rather than pasted rectangular images. Replace the framed band silhouettes with all five Radiohead members from Image 2, transformed into the poster’s distressed monochrome halftone style. Reflow the four lower feature blocks into a compact left column and add an ESSENTIAL LISTENING list on the right using Image 3 only for wording and hierarchy.
+Render the new list directly on the same continuous black distressed background with matching off-white type; do not retain any white or cream card background. Preserve all original text and all other poster elements.
+```
+**Source:** [Wild_Artichoke7648 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1wp38sw/qwenimage21_vs_sensenova_u15_lite_5_edit_tests/)
+
+---
+
+## SenseNova U1.5 Lite
+
+### Combine four meal references into an annotated dinner scene
+**Prompt:**
+```
+Combine the dishes from <image1>, <image2>, <image3> and <image4> into one top-down dinner table photo. Keep each dish and its plate exactly as in the references. Warm wooden table, cozy evening light from a pleated table lamp in the upper left, a potted plant in the background, a lace napkin and chopsticks in the lower right.
+Place the drinks from <image1> and <image2> upper left, the salad from <image2> upper right, the brunch plate from <image1> center left, the curry udon from <image4> center right, and the waffles from <image3> lower left. Add short white handwritten English labels with curved arrows pointing to each dish: "Iced Latte", "Burrata Salad", "Brunch Plate", "Curry Udon", "Mini Waffles".No Chinese text, no logos, no watermarks.
+```
+**Source:** [Wild_Artichoke7648 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1wp38sw/qwenimage21_vs_sensenova_u15_lite_5_edit_tests/)
+
+---
+
+## Midjourney V4
+
+### Flat Cat Cafe logo inspired by Paul Rand
+**Prompt:**
+```
+logo for a Cat Cafe, by Paul Rand, simple, flat --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)
+
+### Vintage buttermilk and dairy company logo
+**Prompt:**
+```
+buttermilk & dairy company logo, old time, graphic, vintage --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)

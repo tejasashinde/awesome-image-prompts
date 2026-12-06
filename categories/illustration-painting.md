@@ -10,6 +10,16 @@
 - [Midjourney V8.1](#midjourney-v81)
 - [Midjourney V8.2](#midjourney-v82)
 - [Seedream 5.0 Pro](#seedream-50-pro)
+- [FLUX.2 [dev]](#flux2-dev)
+- [GPT Image 2.6](#gpt-image-26)
+- [Nano Banana 2.1](#nano-banana-21)
+- [Z-Image Base](#z-image-base)
+- [Chroma](#chroma)
+- [Midjourney V7](#midjourney-v7)
+- [GPT Image 2.5 (Flare and Sunburst)](#gpt-image-25-flare-and-sunburst)
+- [Qwen-Image-Edit](#qwen-image-edit)
+- [Midjourney V4](#midjourney-v4)
+- [Midjourney V5.2](#midjourney-v52)
 
 ---
 
@@ -81,6 +91,58 @@ a brush and hillside painting of various random curved shapes and humanoid asymm
 ---
 
 ## GPT Image 2
+
+### Photo textures translated into a natural silhouette
+**Prompt:**
+```
+Use the uploaded photo as the only visual source and create an artistic, graphic-design-oriented “shape translation” image.
+
+Do not simply apply a filter to the photo, and do not fully redraw the original image.
+First, extract the 2–4 most representative visual features from the original photo, such as texture, tonal variation, color gradient, light spots, ripples, edge flow, grain, natural rhythm, spatial direction, or repeating structure.
+
+Do not preserve everything evenly. Actively remove secondary information and simplify the image to avoid visual clutter.
+
+Then reorganize those visual elements and fill them into a clear silhouette of a biological or natural object.
+The target silhouette should match the mood of the original photo as naturally as possible. For example:
+ocean or water scenes → fish / whale / jellyfish
+sky scenes → bird / cloud / butterfly
+tree shadows or forest scenes → deer / tree / leaf
+
+The final result should make the original photo still feel perceptible, while the overall image has clearly transformed into a new silhouette-based visual identity.
+
+Style requirements:
+artistic, restrained, quiet, with a modern graphic design feel.
+Place the main subject on a large negative-space background in white, warm white, or very light grey.
+
+Do not make it a plain silhouette or a realistic illustration.
+
+Do not simply force the photo inside a shape. Preserve the internal flow of natural textures and layered visual structure.
+Moderate slicing, repetition, misalignment, stepped edges, or frame-stacking effects are allowed to introduce a stronger graphic-design language.
+
+Keep the composition clean and minimal, with the subject centered or near-center.
+
+A slight grain, film texture, or subtle print texture is allowed.
+
+The final result should feel like an art poster combining photography, graphic design, and visual translation.
+The priority is not to copy the original photo, but to extract its most compelling structures and textures, then complete a visual transformation through a new silhouette.
+```
+**Source:** [RealJamesOfficial on Reddit](https://www.reddit.com/r/ChatGPT/comments/1vymxz7/i_threw_some_everyday_photos_into_gpt_image_2_and/)
+
+### Mountain-carved fantasy library with labeled archival maps
+**Prompt:**
+```
+An enormous fantasy library carved into a mountain interior, with towering shelves, suspended bridges, hanging lanterns, spiral staircases, reading desks, celestial instruments, parchment maps, and robed scholars. on the nearest table, include an open map labeled “kingdoms of the western reach” and several catalog cards with readable headings like “restricted archive”, “navigation”, and “astronomy”.
+warm golden light with shafts of dust in the air, epic but grounded fantasy realism, very dense scene, strong sense of scale, readable text on close objects
+```
+**Source:** [Jamal_the_3rd on Reddit](https://www.reddit.com/r/generativeAI/comments/1ss4vpj/gpt2_image_vs_nano_banana_2_comparison/)
+
+### Isometric research facility with labeled rooms
+**Prompt:**
+```
+An ultra-detailed isometric cutaway illustration of a futuristic research facility with multiple floors and rooms visible at once. include robotics lab, server room, greenhouse, dorm room, cafeteria, security office, and prototype workshop. every room should have unique props and clear signage. add readable room labels like “botany lab”, “thermal systems”, “cafeteria”, “access control”, and “testing bay 03”.
+visual style should feel like a premium editorial explainer mixed with a simulation game poster. extremely dense, clean perspective, coherent architecture, small but readable labels throughout
+```
+**Source:** [Jamal_the_3rd on Reddit](https://www.reddit.com/r/generativeAI/comments/1ss4vpj/gpt2_image_vs_nano_banana_2_comparison/)
 
 ### Forest Helper Children's Book Character Illustration
 **Prompt:**
@@ -217,6 +279,25 @@ Create an epic fantasy city floating high above the clouds at dusk. Show glowing
 
 ## GPT Image 2.5 (Flare and Sunburst)
 
+### Photo and symbolic office-supplies editorial collage
+**Prompt:**
+```
+Turn each photo I upload into its own standalone high end design poster. No multi image stitching, one output per photo. Use a 3:4 vertical composition split into two regions of strictly equal height, each taking 50% of the canvas.
+The upper half keeps the original photo: subject identity, structure, pose, real texture, natural light and shadow and the original color mood, with only a light, high end color grade, so it reads like an art magazine, an independent publication or an exhibition image. To fit the frame you may extend the environment naturally, but never stretch, distort or alter the subject.
+The lower half does not repaint the photo. First distill the source image's meaning, emotion, symbolism, cultural associations, psychological tension and deeper metaphor, then rebuild it as a hand drawn, collage style mixed media illustration. It does not depend on the source being beautiful; through understanding and translation it turns an ordinary picture into a moment worth lingering on. Do not copy object by object.
+Keep only the subject relationships, structural flow, gesture cues and visual memory points that best carry the spirit of the source.
+The image follows an object based visual storytelling logic, using common office items as its main language: sticky notes, folders, paperclips, tape, rulers, staples, receipts, envelopes, labels, pens, stamps, paper corners, fragments of forms, memos and so on, reorganized as narrative elements. They are not simple decoration. Through metonymy, symbolism and association they take part in the composition and together carry the theme and emotion of the source.
+Where needed, mix in a little hand drawn subject, partial line work, paper scraps, notes and handwritten marks so the page reads like a considered visual diary or editorial collage rather than a pile of scattered assets.
+The composition relies on large areas of deliberate whitespace. Whitespace is not empty background. Together with the objects, paper pieces, lines and the subject it forms an active part of the image, creating breathing room and depth through positive and negative shape, density, grouping, rhythm and asymmetric balance. The subject and objects may sit off center, hug an edge, hang suspended, stagger or be partly cropped, while keeping a clear hierarchy and reading path.
+Cut rather than fill, so the image stays light, restrained and rewarding to look at.
+
+Render in a mixed media language of paper collage, hand drawing, watercolor, colored pencil, fine line work and a little handwritten text. Elements may keep slightly cut edges, paper grain, hand drawn outlines and a not quite regular feel, so the piece has real editorial illustration character and handmade warmth rather than a photo filter or a templated design.
+Take the most memorable and emotionally charged colors from the photo above and reorganize them into a light, coordinated palette with a lived in feel. Brighten, purify and remove grayness where appropriate, on a light paper base with a few clear, restrained theme colors. Avoid muddy grays, heavy retro, cheap high saturation and cluttered color.
+Text appears only as a minimal editorial touch, with no preset title, numbering or language. A few words, short phrases or notes may be drawn from the location, action, emotion, metaphor or life cues of the source photo and embedded naturally in the whitespace, on paper edges or between objects, completing the composition together with the graphics.
+The whole should carry a refined visual character of selective memory, object storytelling, everyday office life, hand drawn collage and generous whitespace: restrained, sharp, poetic, contemporary, with a clear editorial design sense. Avoid object by object copying, filled canvases, asset listing, over decoration, commercial journal template feel, cartoon feel, 3D feel and cheap collage.
+```
+**Source:** [Fresh-Resolution182 on Reddit](https://www.reddit.com/r/ChatGPT/comments/1wl94w7/photo_above_the_same_scene_retold_in_office/)
+
 ### Alan and T-Rex cinematic character bible sheet
 **Prompt:**
 ```
@@ -311,6 +392,22 @@ Design a Facebook ad for a virtual conference, modern flat-style illustration of
 **Source:** [Imagine Art](https://www.imagine.art/blogs/gpt-image-1-5-prompt-guide)
 
 ## Nano Banana 2
+
+### Miniature hikers exploring a salad bowl
+**Prompt:**
+```
+A humorous but photorealistic macro image of tiny 3-inch-tall people living and adventuring inside a large salad bowl. A group of miniature hikers in proper hiking gear treks across a lettuce leaf landscape, another figure rock-climbs the face of a cherry tomato, a tiny couple picnics on a crouton. Everything in the salad bowl is at normal salad scale; the people are simply very small within it. Real macro food photography lighting: soft top-down diffusion, product-quality crispness.
+Shot on Sony A7R V, 100mm macro f/5.6. 1:1, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
+
+### Fifteen-story rubber duck in San Francisco Bay
+**Prompt:**
+```
+A photorealistic image of an absolutely enormous rubber duck — 15 stories tall — floating serenely in San Francisco Bay with the Bay Bridge and city skyline behind it. The duck is perfectly yellow and clean, its proportions exactly those of a normal bath toy, simply scaled to building height. It creates a significant wake around it. Morning fog rolls around its base. A few news helicopters orbit it. Shot from a ferry-level angle, 200mm telephoto bringing the bridge and duck together.
+Search for accurate San Francisco Bay bridge reference. 16:9, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
 
 ### Urban Portrait with Orange Streetwear and Tattoos
 **Prompt:**
@@ -496,6 +593,20 @@ Create a clean flat-vector travel poster for New York with a bold simplified sky
 
 ## GPT Image 2.6
 
+### Hollow oak treehouse cutaway
+**Prompt:**
+```
+Create a landscape illustration: /sidecut - clean middle cross section. A giant hollow oak treehouse is cut perfectly through the middle, revealing four warmly lit miniature rooms, tiny winding stairs, books, plants and a kitchen. Richly detailed, sophisticated architectural model, magical autumn forest, early evening, an educational cutaway brought to life. No typography, no labels.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1xrc0pk/199_chatgpt_image_prompts_to_try_with_the_new/)
+
+### Folded-paper fox in an origami forest
+**Prompt:**
+```
+Create a landscape artwork: /origami - folded paper geometry. A majestic fox constructed entirely of crisply folded sheets of rust-orange, cream and black paper, standing in an abstract folded-paper forest. Visible genuine paper folds, layered dimensional construction, carefully lit shadows, restrained Japanese-inspired editorial aesthetic. No text, no logos.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1xrc0pk/199_chatgpt_image_prompts_to_try_with_the_new/)
+
 ### Top of the Rock watercolor urban sketch
 **Prompt:**
 ```
@@ -534,3 +645,206 @@ Minimalist 3D clay illustration on white: giant readable chunky matte letters sp
 Create a visual time-travel series showing the same person or location in several decades. Keep the camera position and main subject fixed while changing only era-specific clothing, furniture, vehicles, signage, architecture details and film grain. Match each decade precisely, remove modern devices and logos, and make every panel feel like an authentic photograph from its period.
 ```
 **Source:** [Madhuribhai](https://x.com/Madhuribhai/status/2083107044790571431)
+
+---
+
+## FLUX.2 [dev]
+
+### Neo-Seoul robotic noodle vendor under a holographic umbrella
+**Prompt:**
+```
+{
+  "scene_context": "A crowded, claustrophobic futuristic night market in Neo-Seoul, 2088. Heavy rain is falling.",
+  "camera_settings": {
+    "view": "Eye-level street photography",
+    "lens": "35mm anamorphic lens",
+    "effect": "Cinematic lens flares, chromatic aberration on the edges, high ISO grain"
+  },
+  "lighting": "Mixed lighting: Cool blue moonlight from above, harsh neon signs reflecting on wet asphalt, warm steam rising from food stalls.",
+  "elements": [
+    {
+      "subject": "The Vendor",
+      "location": "Foreground Left",
+      "visuals": "An elderly robotic chef with transparent synthetic skin revealing gold internal gears. He is wearing a grease-stained white apron."
+    },
+    {
+      "subject": "The Customer",
+      "location": "Foreground Right",
+      "visuals": "A young cyberpunk woman with a chrome prosthetic arm. She is holding a glowing holographic umbrella. Her hair is a gradient of #FF00FF (Magenta) to #FFFFFF (White)."
+    },
+    {
+      "object": "Food Stall",
+      "location": "Center",
+      "visuals": "A rusted metal counter. On the counter is a bowl of noodles emitting glowing green steam."
+    }
+  ],
+  "text_elements": [
+    {
+      "content": "NOODLES 24/7",
+      "style": "Bright red neon sign hanging above the stall, slightly flickering",
+      "location": "Top Center"
+    },
+    {
+      "content": "SYSTEM FAILURE",
+      "style": "Yellow scrolling LED text on the robot's chest display",
+      "location": "On the robot chef"
+    },
+    {
+      "content": "ZONE A",
+      "style": "White stenciled paint on the wet pavement",
+      "location": "Bottom Right"
+    }
+  ],
+  "atmosphere": "Dystopian, wet, crowded, vibrant neon contrasting with dark shadows."
+}
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+### Wizard workbench with a ship inside a purple potion
+**Prompt:**
+```
+An extreme close-up, top-down isometric view of a chaotic wizard’s workbench. The lighting is low-key, illuminated only by a magical glowing crystal and a candle.
+
+  1. The Book: In the center is a massive, ancient leather-bound spellbook open to page 42. The pages are yellowed parchment with tattered edges. The text on the page is legible black ink in a gothic font reading "THE ETERNAL FLAME". There is a detailed illustration of a dragon on the right page.
+  2. The Potion: To the left of the book is a spherical glass flask containing a bubbling liquid. The liquid is a viscous purple #800080. Inside the liquid, a tiny, fully detailed ship is floating. The glass has condensation droplets on the outside.
+
+  3. The Artifacts: To the right of the book lies a solid gold pocket watch with a cracked face, gears spilling out. Beside it is a raven’s skull with a ruby gem set in the eye socket.
+  4. The Environment: The desk surface is dark oak wood with deep scratches and burn marks. Cobwebs connect the flask to the book. Dust motes are dancing in the light beams.
+
+  5. Technical: Shot on Phase One IQ4 150MP, Macro 120mm lens. f/11 for deep depth of field ensuring everything on the desk is in sharp focus. 8k resolution, texture-heavy rendering.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+### Melting gold Möbius strip with upward drips
+**Prompt:**
+```
+A surreal composition of impossible geometry. A Möbius strip made of melting gold liquid floating in a void. The gold is dripping upwards against gravity. The background is a deep matte velvet blue #0F0F2D. The lighting is studio softbox, creating specular highlights on the liquid gold. High fidelity, ray-tracing style rendering, 8k resolution.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+---
+
+## Nano Banana 2.1
+
+### Reference street scene restyled as true 16-bit pixel art
+**Prompt:**
+```
+Completely restyle this image as true 16-bit pixel art sprite scene: chunky square pixels clearly visible, about 160 pixels wide upscaled with hard edges, 32 color palette, no smooth gradients, no photographic detail. Keep the same girl in the yellow raincoat with the red umbrella and red boots, the same corgi on the blue leash, the zebra crossing, the teal tram and the colorful shopfronts, same composition. Bright and cheerful, no text.
+```
+**Source:** [Fresh-Resolution182 on Reddit](https://www.reddit.com/r/GeminiAI/comments/1xllk18/nano_banana_21_restyled_one_photo_eleven_ways_six/)
+
+---
+
+## Z-Image Base
+
+### Cyberpunk radio-tower holographic graffiti
+**Prompt:**
+```
+A gritty and defiant wide-angle shot of a rebellious cyberpunk teenager with a sneering, bratty expression perched precariously atop the rusted, jagged spire of a skeletal abandoned radiotower. She is captured in a mid-action lean, aggressively spraying shimmering light from a high-tech canister to manifest a flickering, glitchy holographic graffiti tag in the smoggy night air.
+The hologram depicts a melancholic, emo-styled Hatsune Miku with smeared mascara and dripping digital tears, accompanied by the bold, distorted glowing text "nothing even matters anymore." She wears a tactical fusion of oversized weathered techwear, frayed nylon straps, and scuffed heavy boots, her neon-dyed hair whipped into a chaotic frenzy by high-altitude winds.
+The background is a vast, suffocating sprawling megacity of distant neon blues and acidic greens, partially obscured by heavy atmospheric haze and industrial smog. The scene is bathed in a moody, low-fidelity palette of bruised purples and flickering holographic light, rendered with the heavy analog grain, chromatic aberration, and fractured textures of a vintage security feed or a leaked underground transmission.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+### Anime girl and colossal dragon above blue volcanic peaks
+**Prompt:**
+```
+A pristine cinematic masterpiece featuring a petite, magical anime girl standing in quiet contemplation against a breathtaking sunset, dwarfed by the impossible scale of her gargantuan draconic beast looming in the background. The creature is a colossus of jagged scales and ethereal wings, its massive presence filling the sky while its piercing eyes ignite with an intense, divine luminescence.
+They are situated within a surreal blue volcanic environment, where obsidian peaks bleed glowing azure magma and a towering, fierce blue flash of energy erupts vertically through the center of the scene, fracturing the horizon. A powerful, sharp rim light catches the girl’s silhouette and the dragon’s monumental features, creating a fierce emotional resonance between the delicate subject and the titan.
+The palette is a high-dopamine clash of fiery sunset oranges and electric sapphire blues, rendered with the polished linework and high-fidelity production value of a top-tier anime film, emphasizing perfect symmetry and majestic clarity.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+### Wuxia warrior facing a spectral bride
+**Prompt:**
+```
+A breathtaking high-fidelity movie poster illustration featuring a "swagged out" Wuxia warrior, draped in stylized, flowing silks and tech-fused traditional armor, standing in a defiant power stance as he prepares for his final boss encounter. He is adorned with a glowing spirit energy flow pendant that radiates fierce azure light, illuminating the air with sharp, floating Katakana characters that pulse with ancient power.
+Facing him with terrifying grace is the Horror Bride, an entity of impossible scale and haunting elegance, her tattered bridal veil morphing into ghostly, spectral hands that grip the environment. The scene is a kinetic explosion of swirling cherry blossom petals and sharp autumnal leaves, caught in a high-velocity wind that underscores the climactic final fight.
+The environment is an epic mountain peak bathed in a fierce, divine sunset, utilizing high-production rim lighting and deep cinematic shadows to create a sense of monumental presence. This technical artifact is a polished masterpiece of modern Wuxia aesthetics, prioritizing pristine linework, symmetrical tension, and a high-dopamine color palette of burning gold and electric spirit blue.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+---
+
+## Chroma
+
+### Renaissance atelier reclaimed by painted wildflowers
+**Prompt:**
+```
+High detail photo showing an abandoned Renaissance painter’s studio in the midst of transformation, where the wooden floors sag and the oil-painted walls appear to melt like candle wax into the grass outside. Broken canvases lean against open windows, their images spilling out into a field of wildflowers blooming in brushstroke patterns. Easels twist into vines, palettes become leaves, and the air is thick with the scent of turpentine and lavender as nature reclaims every inch of the crumbling atelier.
+with light seeping at golden hour illuminating from various angles
+```
+**Source:** [tppiel on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1lirua3/some_recent_chroma_renders/)
+
+### Silhouetted sailing ship beneath an inferno sky
+**Prompt:**
+```
+Create a dramatic, highly stylized illustration depicting a heavily damaged, black-hulled sailing ship engulfed in a raging inferno. The scene is dominated by a vibrant, almost hallucinatory, red and orange sky – an apocalyptic sunset fueling the flames. Waves churn violently beneath the ship, reflecting the inferno's light. The ship itself is rendered in stark black silhouette, emphasizing its decaying grandeur and the scale of the devastation.
+The rigging is partially collapsed, entangled in the flames, conveying a sense of chaos and imminent collapse. Several shadowy figures – likely sailors – are visible on deck, desperately trying to control the situation or escape the blaze. Employ a painterly, gritty art style, reminiscent of Gustave Doré or Frank Frazetta
+```
+**Source:** [tppiel on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1lirua3/some_recent_chroma_renders/)
+
+---
+
+## Midjourney V7
+
+### Red-haired herbalist gathering glowing-forest mushrooms
+**Prompt:**
+```
+a red-haired herbalist gathering mushrooms in an enchanted forest at dusk, soft bioluminescent light, Pre-Raphaelite painting style --ar 3:4 --v 7
+```
+**Source:** [El_Kasual on Reddit](https://www.reddit.com/r/midjourney/comments/1ukigl0/5_techniques_that_transformed_my_midjourney/)
+
+### Medieval alchemist laboratory in candlelight and moonlight
+**Prompt:**
+```
+medieval alchemist laboratory, candlelight and moonlight through arched window, bubbling potions, ancient books, dust motes, by Greg Rutkowski, cinematic composition, ultra detailed --ar 16:9 --v 7 --stylize 300 --no modern furniture, electricity, plastic
+```
+**Source:** [El_Kasual on Reddit](https://www.reddit.com/r/midjourney/comments/1ukigl0/5_techniques_that_transformed_my_midjourney/)
+
+---
+
+## Qwen-Image-Edit
+
+### Layered papercraft flame emoji on white
+**Prompt:**
+```
+A paper craft-style "🔥" floating on a pure white background. The emoji is handcrafted from colorful cut paper with visible textures, creases, and layered shapes. It casts a soft drop shadow beneath, giving a sense of lightness and depth. The design is minimal, playful, and clean, centered in the frame with lots of negative space. Use soft studio lighting to highlight the paper texture and edges.
+```
+**Source:** [@egeberkina (prompt); BoostPixels (Reddit test)](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
+
+---
+
+## Midjourney V4
+
+### Rainy pixel-art coffee shop with glowing windows
+**Prompt:**
+```
+16 bit pixel art, outside of a coffeeshop on a rainy day, light coming from windows, cinematic still, hdr --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)
+
+### Cozy isometric pixel-art tavern with small characters
+**Prompt:**
+```
+16 bit pixel art, isometric, cozy tavern interior with cute characters, cinematic still, hdr --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)
+
+### Simple geometric Celtic knot pattern
+**Prompt:**
+```
+Celtic knot pattern, simple, geometric --v 4
+```
+**Source:** [oldboygone on Reddit](https://www.reddit.com/r/midjourney/comments/yoobjj/super_cool_things_to_try_in_v4_incl_prompts/)
+
+---
+
+## Midjourney V5.2
+
+### Australian urban acrylic landscape in olive and yellow greens
+**Prompt:**
+```
+semi abstract Acrylic painting of Australian urban landscape with visible brash strokes, palette knife on textured paper using colours Dark Olive Green,Olive Drab,Olive,Yellow Green,Green Yellow --chaos 10 --ar 4:3 --stylize 750 --v 5.2
+```
+**Source:** [tladb on Reddit](https://www.reddit.com/r/midjourney/comments/1vmx2cv/australian_urban_landscape/)

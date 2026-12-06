@@ -7,6 +7,11 @@
 - [Nano Banana 2](#nano-banana-2)
 - [Nano Banana 2.1](#nano-banana-21)
 - [GPT Image 2.6](#gpt-image-26)
+- [FLUX.2 [dev]](#flux2-dev)
+- [Z-Image Base](#z-image-base)
+- [Chroma](#chroma)
+- [Qwen Image 2.1](#qwen-image-21)
+- [Qwen-Image-Edit](#qwen-image-edit)
 
 ---
 
@@ -65,6 +70,14 @@ Panoramic travel postcard of Santorini-style cliffside at golden hour: whitewash
 ---
 
 ## Nano Banana 2
+
+### Meadow doorway opening onto a sandstone desert
+**Prompt:**
+```
+A stunning surreal photograph of a single ornate wooden door — completely free-standing, no walls around it — in the middle of an English countryside meadow. The door is open, and through the doorway is a completely different reality: a desert landscape at golden hour with red sandstone mesas. The meadow with green grass and wildflowers surrounds the door; the desert interior light pours out across the grass, creating a believable interplay of two different lighting environments meeting at the threshold.
+Shot on Sony A7R V, 35mm f/8. 16:9, 4K.
+```
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1rjt2r9/the_ultimate_guide_to_nano_banana_2_how_to/)
 
 ### Aerial view of mist-wrapped highland valley
 **Prompt:**
@@ -173,3 +186,69 @@ Impressionist painting of an adult couple walking hand in hand along a winding d
 Painterly nature scene centered on one detailed sunflower in a field at sunrise, its petals and leaves illuminated by tiny magical lights. Add misty silhouettes of distant flowers and trees, a pastel sky, warm luminous color, realistic botanical detail and a whimsical dreamlike atmosphere without text or logos.
 ```
 **Source:** [churvikv](https://x.com/churvikv/status/2083113151365550462)
+
+---
+
+## FLUX.2 [dev]
+
+### Autumn ryokan veranda and maple garden
+**Prompt:**
+```
+A traditional "Ryokan" (Japanese inn) hallway during autumn. Sliding shoji doors on the left, polished wooden floor reflecting the garden outside. The garden is visible through the open veranda, showing "Momiji" (red maple leaves) falling into a stone water basin ("Tsukubai"). Atmosphere is "Wabi-sabi"—quiet, rustic, and impermanent. Soft, natural light filtering through paper screens.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+### Sunflower field refracted inside a dew drop
+**Prompt:**
+```
+Macro shot of a single dew drop resting on the vein of a green leaf. Inside the dew drop, a refracted, inverted image of a field of sunflowers is visible. Shot on a Canon MP-E 65mm f/2.8 1-5x Macro Photo lens. Extreme close-up, focus stacking used to ensure the entire water droplet and the leaf texture beneath it are razor sharp. The background is a creamy green bokeh.
+```
+**Source:** [Psi-Clone on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1p7gq7w/flux2dev_tests_prompts_review/)
+
+---
+
+## Z-Image Base
+
+### Golden celestial whale in a primeval forest sanctuary
+**Prompt:**
+```
+A pristine and breathtaking cinematic masterpiece capturing an ancient, primeval forest sanctuary dominated by titanic elder trees that rival mountains in girth. The central subject is a colossal celestial gold entity shaped as a leviathan whale, a massive flying construct of oxidized gold, deep jewel-toned enamel, and embedded glowing gems that drifts with a slow, tectonic velocity through the monumental canopy.
+This celestial leviathan emits a soft, world-illuminating glow that interacts empathically with the environment, catching glints on its heavy filigreed plates while casting warm gleams onto the deep fissures of the colossal mossy bark. The atmosphere is thick with a serene, bioluminescent haze and massive shafts of filtered sunlight that sculpt the landscape into a state of awestruck quiet and mythic sophistication.
+The palette is a rich tapestry of deep primeval emeralds, aged architectural gold, and sapphire blues, rendered with the high-fidelity polish of a masterpiece production. Every texture holds a sense of heavy, ancient weight, prioritizing calm vertical geometry and a soft, massive breath of light that aligns with the slow atmospheric shimmer of this divine ecosystem.
+```
+**Source:** [BeyondRealityFW on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1qpdq6r/zimage_pushing_the_edges_all_day_prompts_included/)
+
+---
+
+## Chroma
+
+### Alien desert rider approaching a skull fortress
+**Prompt:**
+```
+A surreal, otherworldly landscape rendered in the clean-line, pastel-hued style of moebius, a lone rider on horseback travels across a vast alien desert, the terrain composed of smooth, wind-eroded stone in shades of rose, ochre, and pale violet, bizarre crystalline formations and twisted mineral spires jut from the sand, casting long shadows in the low amber light, ahead in the distance looms an immense alien fortress carved in the shape of a skull, its surface weathered and luminous, built from ivory-colored stone streaked with veins of glowing orange and blue, the eye sockets serve as massive entrance gates, and intricate alien architecture is embedded into the skull's crown like a crown of machinery, the rider wears a flowing cloak and lightweight armor, their horse lean and slightly biomechanical, its hooves leaving faint glowing impressions in the sand, the sky above swirls with pale stars and softly colored cloud bands, evoking the timeless, mythic calm of a dream planet, the atmosphere is quiet, sacred, and strange, blending ancient quest with cosmic surrealism
+```
+**Source:** [tppiel on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1lirua3/some_recent_chroma_renders/)
+
+---
+
+## Qwen Image 2.1
+
+### Annotation-guided courtyard renovation into a Chinese garden
+**Prompt:**
+```
+Transform this construction-site courtyard into a finished Chinese-style garden, following the hand-drawn annotations: plant trees in the two blue-circled areas, a red maple tree in the yellow outlined area in front of the glass wall, bamboo in the green-circled area, turn the yellow outlined area at the bottom into a koi pond with clear water and koi fish, and plant flowers in the red-boxed area. Keep the buildings, rockery stones, roof tiles, lighting and camera angle unchanged.
+Remove all hand-drawn lines and text labels. Photorealistic.
+```
+**Source:** [Wild_Artichoke7648 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1wp38sw/qwenimage21_vs_sensenova_u15_lite_5_edit_tests/)
+
+---
+
+## Qwen-Image-Edit
+
+### Shanghai Bund and Huangpu River built from toy bricks
+**Prompt:**
+```
+Create a highly detailed and vividly colored LEGO-style scene of the Shanghai Bund. The foreground features the iconic historical buildings of the Bund, meticulously recreated with LEGO bricks in Western and neoclassical architectural styles. In the background lies the spectacular Huangpu River, assembled with translucent blue LEGO bricks. Across the river stands the skyline of Lujiazui in Pudong, including the Oriental Pearl Tower and Shanghai Tower — all rendered as vibrant, lifelike LEGO skyscrapers.
+The sky is LEGO’s signature bright blue, creating a visual full of energy and modernity.
+```
+**Source:** [@dotey (prompt); BoostPixels (Reddit test)](https://www.reddit.com/r/QwenImageGen/comments/1ovgbq7/13_noncherrypicked_qwenimageedit_generations/)
