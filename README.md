@@ -134,8 +134,12 @@ A dramatic close-up portrait of a school-aged boy with soft features and neatly 
 ---
 
 ### 8. **[`Textures and Materials`](./categories/textures-materials.md)** – Surface texture and material-map prompts
-<!-- TODO: Replace this placeholder image path with the category preview. -->
 <img src="./assets/texture_material.png" alt="Textures and Materials category preview (placeholder)" style="border:2px solid #bbb; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+
+#### **Prompt:**
+```
+A high-resolution macro photograph of a coarse, weathered concrete and aggregate texture. The surface is a rugged mixture of light gray cementitious material embedded with numerous irregular, dark volcanic stones and reddish-brown earthen pebbles of varying sizes. The texture is highly detailed, showing fine cracks, porous pits, and granular sand particles throughout. The lighting is flat and even, simulating diffuse daylight to emphasize the three-dimensional tactile quality and rough relief of the material without harsh shadows. The color palette is earthy and neutral, consisting of shades of slate gray, charcoal, sandy beige, and terracotta. Shot with a macro lens at a top-down, perpendicular angle to create a seamless, repetitive surface pattern. Ultra-high definition, sharp focus across the entire plane, extreme close-up, 8k resolution, highly tactile, industrial material texture.
+```
 
 ---
 
