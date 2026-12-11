@@ -1,6 +1,7 @@
 # Mockups
 
 ## Table of Contents
+- [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
@@ -16,6 +17,31 @@
 - [Qwen-Image-Edit](#qwen-image-edit)
 - [Z-Image](#z-image)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Nano Banana 3
+
+### VERDANT BOTANICALS bottle on wet volcanic basalt
+**Prompt:**
+```
+Ultra-sharp commercial studio product photography in 16:9 widescreen of a frosted emerald glass sparkling botanical water bottle resting on dark wet volcanic basalt stones, featuring a crisp minimalist cream-and-gold foil label cleanly wrapped around the curved bottle reading "VERDANT BOTANICALS", sparkling condensation droplets catching golden morning sunlight with realistic glass refraction and soft caustics.
+```
+**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+
+### Matcha mille-crepe cake beneath falling ceremonial tea powder
+**Prompt:**
+```
+Moody Michelin-star editorial food photography in 16:9 widescreen of a delicate layered Japanese matcha mille-crepe cake resting on dark handmade charcoal ceramic stoneware, a fine cloud of vibrant emerald ceremonial matcha powder mid-fall from a brass sifter above, dramatic directional side window lighting, crisp micro-textures of thin crepes and cream, dark linen tabletop.
+```
+**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+
+### Exploded modular espresso machine in titanium, brass and walnut
+**Prompt:**
+```
+Ultra-clean studio industrial design render in 16:9 widescreen showing a sleek matte-titanium modular espresso machine in a precise horizontal exploded view floating against a soft neutral warm-gray cyclorama background, showcasing brushed brass precision portafilter, borosilicate glass bean hopper, copper boiler coil, and walnut wood handle aligned along an invisible central axis, crisp studio rim lighting.
+```
+**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ---
 

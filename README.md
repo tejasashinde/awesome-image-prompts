@@ -22,7 +22,8 @@ categories/
   ├── infographics-typography.md
   ├── mockups.md
   ├── nature-landscapes.md
-  └── portraits.md
+  ├── portraits.md
+  └── textures-materials.md
 ```
 
 Each file inside `categories/` contains prompts grouped by use case and model type.
@@ -129,6 +130,12 @@ No people, no modern buildings, no vehicles. Pure untouched nature. Immersive, r
 ```
 A dramatic close-up portrait of a school-aged boy with soft features and neatly combed hair, wearing a simple casual white t-shirt, gazing upward with an innocent expression and a sense of hope in his eyes. The image uses extreme Chiaroscuro lighting with a single harsh light source from the side, creating deep shadows and high-contrast highlights on the skin's texture. Dark, moody background, Caravaggio-inspired style, hyper-realistic, 8k, cinematic photography
 ```
+
+---
+
+### 8. **[`Textures and Materials`](./categories/textures-materials.md)** – Surface texture and material-map prompts
+<!-- TODO: Replace this placeholder image path with the category preview. -->
+<img src="./assets/texture_material.png" alt="Textures and Materials category preview (placeholder)" style="border:2px solid #bbb; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
 
 ---
 

@@ -1,6 +1,7 @@
 # Character
 
 ## Table of Contents
+- [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 2.5 (Flare and Sunburst)](#gpt-image-25-flare-and-sunburst)
@@ -16,6 +17,24 @@
 - [H3 Image Edit](#h3-image-edit)
 - [Qwen-Image-Edit](#qwen-image-edit)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Nano Banana 3
+
+### Marine biologist observing an abyssal bioluminescent jellyfish
+**Prompt:**
+```
+Cinematic 16:9 film still inside a futuristic deep-sea research submersible, a focused female marine biologist in a bright yellow technical jacket looking in wonder through a large curved acrylic observation dome at a massive glowing bioluminescent turquoise jellyfish drifting in the dark abyss, subtle cockpit instrument lights reflecting on the glass and her face, realistic documentary cinematography.
+```
+**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+
+### Six woodland coffee-shop characters as holographic vinyl stickers
+**Prompt:**
+```
+Clean 16:9 studio showcase of a charming die-cut holographic vinyl sticker sheet featuring six distinct whimsical woodland coffee-shop characters arranged neatly on a crisp off-white grid background: a fox barista pulling espresso, an owl holding a latte art mug, a hedgehog carrying a golden croissant, a bear pouring a V60 pour-over, a raccoon with iced matcha, and a red panda on a coffee bean bag, thick white sticker borders, vibrant vector illustration style.
+```
+**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ---
 

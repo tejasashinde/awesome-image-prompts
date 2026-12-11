@@ -1,6 +1,7 @@
 # Infographics and Typography
 
 ## Table of Contents
+- [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
@@ -13,6 +14,17 @@
 - [Qwen Image 2.1](#qwen-image-21)
 - [SenseNova U1.5 Lite](#sensenova-u15-lite)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Nano Banana 3
+
+### EUROPA ORBITAL EXPRESS retro-futuristic travel poster
+**Prompt:**
+```
+Bold mid-century modern Swiss retro-futuristic horizontal travel poster in 16:9 format featuring a sleek silver Art Deco spacecraft launching past a ringed gas giant above an icy blue moon, crisp geometric color blocking in deep navy #0B1F3A, burnt orange #E85D2A, and warm cream #F5ECD7, razor-sharp bold sans-serif headline typography at top left reading "EUROPA ORBITAL EXPRESS" and smaller subtitle "DEPARTING 2089", clean screenprint texture.
+```
+**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ---
 
