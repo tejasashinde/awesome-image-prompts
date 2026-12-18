@@ -23,14 +23,14 @@
 ```
 Cinematic wide 16:9 photograph of a rain-soaked traditional Kyoto alleyway at dusk blending warm paper lanterns with subtle cyan and magenta neon reflections on wet dark cobblestones, a lone figure with a clear umbrella walking into the misty distance, shot on 35mm lens, shallow depth of field, rich atmospheric haze, hyper-realistic textures and light refraction.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ### Nordic glass pavilion above misty Norwegian fjords
 **Prompt:**
 ```
 Architectural photography in 16:9 widescreen of a minimalist Nordic timber and floor-to-ceiling glass cliffside pavilion perched above dramatic misty Norwegian fjords at blue hour, warm amber interior fireplace light glowing through the glass and reflecting onto wet slate terraces, crisp pine trees, moody twilight clouds, photorealistic lighting and shadows.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ---
 

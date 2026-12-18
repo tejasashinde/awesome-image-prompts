@@ -27,21 +27,28 @@
 ```
 Ultra-sharp commercial studio product photography in 16:9 widescreen of a frosted emerald glass sparkling botanical water bottle resting on dark wet volcanic basalt stones, featuring a crisp minimalist cream-and-gold foil label cleanly wrapped around the curved bottle reading "VERDANT BOTANICALS", sparkling condensation droplets catching golden morning sunlight with realistic glass refraction and soft caustics.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ### Matcha mille-crepe cake beneath falling ceremonial tea powder
 **Prompt:**
 ```
 Moody Michelin-star editorial food photography in 16:9 widescreen of a delicate layered Japanese matcha mille-crepe cake resting on dark handmade charcoal ceramic stoneware, a fine cloud of vibrant emerald ceremonial matcha powder mid-fall from a brass sifter above, dramatic directional side window lighting, crisp micro-textures of thin crepes and cream, dark linen tabletop.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ### Exploded modular espresso machine in titanium, brass and walnut
 **Prompt:**
 ```
 Ultra-clean studio industrial design render in 16:9 widescreen showing a sleek matte-titanium modular espresso machine in a precise horizontal exploded view floating against a soft neutral warm-gray cyclorama background, showcasing brushed brass precision portafilter, borosilicate glass bean hopper, copper boiler coil, and walnut wood handle aligned along an invisible central axis, crisp studio rim lighting.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+
+### Corduroy overshirt fashion campaign with magenta backdrop
+**Prompt:**
+```
+Create a fashion campaign photo using the overshirt in Image 1: keep its colour, corduroy texture, horn buttons and the embroidered fox on the pocket exactly. A tall woman with very dark skin and a close-cropped haircut wears it open, collar up, one hand pulling the front wide like a cape, mid-stride. Shot from low on a 28 mm lens, close, so she towers over the frame. She stands in front of a paper backdrop blown out in hot magenta, lit from behind, so her body reads almost as a silhouette; a single hard electric-blue rim light from behind and to the left traces her jaw, shoulder and the ribs of the corduroy, and a small blue kick catches the embroidered fox. Deep shadow on her front, glitter on her eyelids catching the rim. Medium-format, crisp, no retouching softness.
+```
+**Source:** [dergachoff on Reddit (Nano Banana 3 vs Pro comparison)](https://www.reddit.com/r/GeminiAI/comments/1ymfo7o/nano_banana_3_ignored_the_lighting_in_my_prompt/)
 
 ---
 

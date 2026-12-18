@@ -33,14 +33,14 @@
 ```
 Hyper-detailed 16:9 tilt-shift isometric architectural cutaway diorama of a cozy two-story Tokyo ramen shop at night topped with a glowing glass rooftop greenhouse, tiny steaming ramen bowls at a wooden counter, warm red paper lanterns, potted bonsai trees, miniature glowing windows against a deep indigo night backdrop, handcrafted tactile miniature photography aesthetic.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ### Floating glass hourglass containing a forest and a nebula
 **Prompt:**
 ```
 Surreal fine-art photography in 16:9 widescreen of a monumental crystal-clear glass hourglass floating serenely above a mirror-still twilight salt flat, inside the upper glass chamber a miniature glowing golden pine forest and misty mountains, inside the lower chamber a swirling luminous violet and teal starry nebula, crisp light refraction through thick glass and flawless mirror reflection on the shallow water below.
 ```
-**Source:** [Beginning-Willow-801 on Reddit (10 December 2026)](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+**Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
 ---
 
@@ -53,7 +53,7 @@ A lavish pirate fantasy illustration dense, busy, highly detailed visual languag
 Around her is a chaotic treasure-filled pirate world packed with storytelling details: piles of gold coins, maps, pistols, ropes, bottles, spyglasses, compasses, cutlasses, gears, nautical instruments, trinkets, scattered papers, carved wood, and ship fittings. An eccentric older shipwright or pirate scholar appears beside her, partially in frame, adding personality and narrative texture. In the sky and background, parrots and seabirds wheel through the air, banners and rigging flutter, and distant ships, harbor structures, lookout towers, and layered coastal architecture fill the horizon. The composition should feel overflowing, lively, ornate, and visually crowded, with many small details everywhere the eye can explore.
 Use flowing organic shapes, rich painterly rendering, stylized realism, soft but defined facial beauty, dynamic fabric movement, whimsical clutter, layered depth, and intricate environmental storytelling. Keep the color atmosphere vibrant yet slightly weathered, with sea blues, warm golds, rose-magenta accents, aged brass, driftwood browns, and cloudy luminous sky tones. The overall mood should feel adventurous, fantastical, elegant, mischievous, and immersive, like a surreal storybook pirate world captured in a highly detailed painterly masterpiece. --ar 9:16 --v 9 --thinking
 ```
-**Source:** [CrookedtalePirates on Reddit (10 December 2026)](https://www.reddit.com/r/aiartcodex/comments/1yh7if1/midjourney_v9_increased_the_prompt_length/)
+**Source:** [CrookedtalePirates on Reddit](https://www.reddit.com/r/aiartcodex/comments/1yh7if1/midjourney_v9_increased_the_prompt_length/)
 
 ---
 
@@ -64,7 +64,7 @@ Use flowing organic shapes, rich painterly rendering, stylized realism, soft but
 ```
 Hyper-detailed photoreal image of the enormous baroque ornate Vestibule One where multiple giant grand doorways lead to great halls and vestibules with doorways to other great halls, multiple staircases lead up to more layers of great halls, and along the walls are multiple giant marble statues of people in strange poses. In the middle of the vast Vestibule One stands Piranesi, a small lonely figure, meeting Sarah Rafael for the first time. Sunlight filtering in through high windows Wide view. High creative weirdness. High resonance regeneration.
 ```
-**Source:** [onlyonecannoli on Reddit (9 December 2026)](https://www.reddit.com/r/midjourney/comments/1ygwjz7/piranesis_house/)
+**Source:** [onlyonecannoli on Reddit](https://www.reddit.com/r/midjourney/comments/1ygwjz7/piranesis_house/)
 
 ---
 
