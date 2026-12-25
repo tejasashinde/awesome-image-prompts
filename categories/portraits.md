@@ -1,6 +1,9 @@
 # Portraits
 
 ## Table of Contents
+- [Muse Image 2](#muse-image-2)
+- [Ideogram 4.6](#ideogram-46)
+- [Midjourney V9](#midjourney-v9)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
@@ -17,6 +20,140 @@
 - [Z-Image Turbo](#z-image-turbo)
 - [Qwen-Image-Edit](#qwen-image-edit)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Muse Image 2
+
+### Car selfie in Lagos traffic at golden hour
+**Prompt:**
+```
+Front-camera selfie, 9:16, slightly above eye level. A Nigerian woman in her early 30s in a parked car in Lagos traffic at golden hour, wearing a patterned head wrap and a simple black top, small gold earrings, a relaxed half-smile with one eyebrow raised. Natural deep brown skin with real texture and a little shine on the forehead, seatbelt across her shoulder, blurred yellow danfo buses and street vendors through the window. Warm sun flare, phone wide-angle distortion, slight noise.
+```
+**Source:** [muku archives on X](https://x.com/mukuarchives/status/2133779257885434358)
+
+### Morning coffee outside a London terraced house
+**Prompt:**
+```
+Casual iPhone photo, 9:16. A white British woman in her late 20s with freckles and messy strawberry-blonde hair in a clip, sitting on a step outside a London terraced house on an overcast morning, holding a takeaway coffee with both hands, wearing an oversized cream knit sweater and jeans, squinting slightly and smiling at the camera. Wet pavement, a bicycle against the railing, grey soft light. Natural skin with slight redness on the nose, no makeup, flat phone colors, a little grain, imperfect composition.
+```
+**Source:** [muku archives on X](https://x.com/mukuarchives/status/2133779257885434358)
+
+### Street-taco candid in Mexico City at night
+**Prompt:**
+```
+Candid phone photo taken by a friend, 9:16. A Mexican man in his early 30s at a street taco stand in Mexico City at night, mid-bite into a taco, laughing, sauce on his thumb, wearing a plain olive t-shirt and a cap turned backwards, short beard. Steam rising, string lights, a hand-painted menu board behind him (no readable text), other customers blurred. Real skin texture, flash slightly overexposed on his face, noisy dark background, slightly crooked framing.
+```
+**Source:** [muku archives on X](https://x.com/mukuarchives/status/2133779257885434358)
+
+### Mirror selfie in a cramped Seoul apartment hallway
+**Prompt:**
+```
+Mirror selfie on an older iPhone, 9:16. A Korean man in his late 20s in a cramped Seoul apartment hallway, wearing a black puffer jacket over a hoodie, a backpack on one shoulder, about to leave for work. Slightly tired eyes, light acne marks on his cheek, hair a bit flat. Shoe rack, umbrella, a smudge on the mirror, fluorescent overhead light. Phone covers part of his face, slight motion blur, flat phone colors, casual and unposed.
+```
+**Source:** [muku archives on X](https://x.com/mukuarchives/status/2133779257885434358)
+
+### Lived-in bedroom in Mumbai
+**Prompt:**
+```
+Candid iPhone photo, 9:16. A young Indian woman in her mid-20s sitting cross-legged on a bed in a small, lived-in Mumbai apartment bedroom, wearing an oversized faded grey t-shirt and cotton pyjamas, hair in a messy bun with loose strands, scrolling her phone and laughing at something on the screen. Ceiling fan, steel water bottle, clothes on a chair, afternoon window light. Real skin texture with pores and slight shine, no makeup. Slightly soft focus, phone HDR, mild noise, imperfect casual framing, like a photo a friend snapped.
+```
+**Source:** [muku archives on X](https://x.com/mukuarchives/status/2133779257885434358)
+
+### Candid beach-club UGC portrait with smartphone
+**Prompt:**
+```
+{
+  "image_type": "A candid beach club photo taken by a friend at midday",
+  "aspect_ratio": "2:3",
+  "resolution": { "width": 1024, "height": 1536 },
+  "reference_image_required": false,
+  "subject": {
+    "identity": "Use the adult in Image 1 if supplied. Otherwise create a fictional 20-year-old Korean woman with an oval face, a tapered chin and a light summer tan.",
+    "face": "Preserve the reference subject’s facial proportions, skin tone and natural asymmetry.",
+    "expression": "She reads her phone with relaxed lips, unaware of the camera.",
+    "hair": "Let slightly damp hair spill across the towel, with a few strands against her cheek. Default to long black hair."
+  },
+  "pose": {
+    "body": "Recline diagonally on a red lounger, head on a rolled white towel and elbows resting loosely.",
+    "action": "Hold a silver triple-camera phone upright in both hands. Show the clear case and hot-pink suction grip between pale pink nails."
+  },
+  "clothing": {
+    "top": "Black bikini top with one strap resting on the upper arm.",
+    "bottom": "Matching black tie-side bottoms."
+  },
+  "accessories": [
+    "Camouflage cap embroidered BAHAMAS in white",
+    "Black wraparound sunglasses",
+    "Small earrings, fine necklace and bracelets"
+  ],
+  "environment": {
+    "foreground": "A red chair cuts into the left edge. Crop a pink drink on a white table at lower right.",
+    "background": "Red-and-white umbrellas and scattered loungers on pale sand, a few guests, palms and beachfront hotels with balconies."
+  },
+  "composition": {
+    "framing": "Keep the whole cap in frame and the beach visible in the upper third.",
+    "placement": "Head at center right, phone left of her face, upper thighs cropped at lower left."
+  },
+  "camera": {
+    "device": "Smartphone rear camera",
+    "angle": "Shoot slightly downward from beside the chair",
+    "focus": "Keep the face and hands clear, with gentle softness in the distance",
+    "flash": false
+  },
+  "lighting": {
+    "face": "Hard sun from upper left casts a brim shadow across her face. The towel reflects light onto her jaw.",
+    "body": "Let the phone and fingers cast crisp shadows across her torso."
+  },
+  "color_grading": {
+    "style": "Warm skin, bright whites and deep reds in neutral daylight.",
+    "approximate_palette": ["#18161B", "#505248", "#AC2333", "#F54F89", "#D89B77", "#E7D5BF", "#F5F4FA"]
+  },
+  "image_quality": {
+    "skin": "Keep fine pores, tiny marks and a slight sunscreen sheen.",
+    "texture": "Retain towel loops, uneven sand and subtle phone noise in shadows."
+  },
+  "generation_priorities": ["Identity", "Relaxed pose", "Phone details", "Natural light"],
+  "negative_prompt": ["beauty filters", "waxy skin", "extra fingers", "warped phone", "studio fill", "fake bokeh", "captions", "watermarks"],
+  "final_instruction": "Return one vertical photograph without borders or a reference grid."
+}
+```
+**Source:** [Kevin on X](https://teapawt.org/heyitskevinai/status/2135427438977138794)
+
+### Red Christmas dress in the foggy Scottish Highlands
+**Prompt:**
+```
+a beautiful woman in a red Christmas dress in the Scottish Highlands, foggy and moody, mountain behind her and a few sheep
+```
+**Source:** [Jason Zada on X](https://www.teapaw.org/jasonzada/with_replies)
+
+---
+
+## Ideogram 4.6
+
+### Cyberpunk trio taking an augmented-reality smartphone selfie
+**Prompt:**
+```
+A hyper-detailed, cinematic close-up selfie shot in a cyberpunk megacity environment, framed as if taken with a futuristic augmented-reality smartphone. The composition is tight on three young adults—two women and one man—posing together at arm’s length, their faces illuminated by the neon chaos of the city. The photo should feel gritty, futuristic, and authentic, with ultra-sharp focus on the faces, intricate skin textures, reflections of neon lights, cybernetic implants, and the faint atmospheric haze of rain-damp air. The background should be blurred with bokeh from glowing neon billboards, holograms, and flickering advertisements in colors like electric blue, magenta, and acid green.
+
+The first girl, on the left, has warm bronze skin with micro-circuit tattoos faintly glowing along her jawline and temples, like embedded circuitry under the skin. Her eyes are hazel, enhanced with subtle digital overlays, tiny lines of data shimmering across her irises when the light catches them. Her hair is thick, black, and streaked with neon blue highlights, shaved at one side to reveal a chrome-plated neural jack. Her lips curve into a wide smile, showing a small gold tooth cap that reflects the neon light. The faint glint of augmented reality lenses sits over her pupils, giving her gaze a futuristic intensity.
+
+The second girl, on the right, has pale porcelain skin with freckles, though some are replaced with delicate clusters of glowing nano-LEDs arranged like constellations across her cheeks. Her face is angular, with sharp cheekbones accentuated by the high-contrast neon lighting. She has emerald-green cybernetic eyes, with a faint circular HUD visible inside, and a subtle lens flare effect in the pupils. Her lips are painted matte black, and a silver septum ring gleams under violet neon light. Her hair is platinum blonde with iridescent streaks, straight and flowing, with strands reflecting holographic advertisements around them. She tilts her head toward the lens with a half-smile that looks playful yet dangerous, her gaze almost predatory.
+
+The man, in the center and slightly behind them, has tan skin with a faint metallic sheen at the edges of his jaw where cybernetic plating meets flesh. His steel-gray eyes glow faintly with artificial enhancement, thin veins of light radiating outward like cracks of electricity. A faint scar cuts across his left eyebrow, but it is partially reinforced with a chrome implant. His lips form a confident smirk, a thin trail of smoke curling upward from the glowing tip of a cyber-cig between his fingers. His hair is short, spiked with streaks of neon purple, slightly wet from the drizzle. He wears a black jacket lined with faintly glowing circuitry that pulses like veins of light across his collar.
+```
+**Source:** [Mean_Ship4545 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yt1r8m/ideogram_46_a_good_model_hampered_by_magicprompt/)
+
+---
+
+## Midjourney V9
+
+### Funny, asymmetrical sci-fi portrait with a rebellious expression
+**Prompt:**
+```
+model making a funny and bizarre facial expression, asymmetrical eyes, contorted mouth, messy hair, spontaneous and rebellious energy. wearing scifi clothes with a dark blue background
+```
+**Source:** [_lull__ on Reddit](https://www.reddit.com/r/generativeAI/comments/1yriyfh/portrait_photography/)
 
 ---
 

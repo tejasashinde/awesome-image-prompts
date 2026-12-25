@@ -1,6 +1,7 @@
 # Mockups
 
 ## Table of Contents
+- [Muse Image 2](#muse-image-2)
 - [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
@@ -17,6 +18,17 @@
 - [Qwen-Image-Edit](#qwen-image-edit)
 - [Z-Image](#z-image)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Muse Image 2
+
+### Emerald dragon advertising a bottle of hot sauce
+**Prompt:**
+```
+Premium product advertising photo. A glass bottle of deep red hot sauce with a plain black label stands on wet black stone. A tiny emerald green dragon the size of a kitten is wrapped around the bottle neck breathing a real jet of fire across the frame, lighting three chili peppers on fire. Dark background, rim light, embers, macro detail, glossy reflections, no logos.
+```
+**Source:** [Pixel Dojo Muse Image 2 guide](https://pixeldojo.ai/guides/muse-image-2-prompting-guide)
 
 ---
 

@@ -1,6 +1,8 @@
 # Illustration and Painting
 
 ## Table of Contents
+- [Muse Image 2](#muse-image-2)
+- [Ideogram 4.6](#ideogram-46)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
 - [GPT Image 1.5](#gpt-image-15)
@@ -23,6 +25,56 @@
 - [Midjourney V9](#midjourney-v9)
 - [Midjourney (version unspecified)](#midjourney-version-unspecified)
 - [Nano Banana 3](#nano-banana-3)
+
+---
+
+## Muse Image 2
+
+### Orange tabby driving a fish-filled convertible in London
+**Prompt:**
+```
+A whimsical stop-motion animation style scene featuring a wide-eyed, grinning orange tabby cat driving a small, weathered red convertible down a cobblestone London street. The car is overflowing with a large pile of silver fish in the passenger seat. In the background, a shocked fishmonger in a flat cap leans out of his shop, "Harris' Fishmongers," with his hands raised in surprise. The setting includes a classic London street scene at dusk, complete with a glowing street lamp, a red double-decker bus in the distance, and the silhouette of Big Ben under a twilight sky. The aesthetic is textured and tactile, resembling felt or claymation, with warm, cinematic lighting.
+```
+**Source:** [Heather Green on X (archived)](https://teapawt.org/heathergreen)
+
+### Grotesque Christmas elf beneath northern lights
+**Prompt:**
+```
+grotesque yet endearing Christmas elf with exaggerated, expressive facial features, richly detailed high-fantasy illustration, standing beside a tall red-and-white candy-cane-striped pole topped with an ornate vintage lantern glowing warmly. Glittering, shimmering surfaces and magical points of light illuminate the elf and the surrounding snow; vivid northern lights ripple across the night sky as delicate snow falls over soft, wind-sculpted drifts. Enchanted winter atmosphere, whimsical yet eerie mood, polished storybook composition, luminous color, intricate textures, dramatic cinematic lighting.
+```
+**Source:** [Heather Green on X (archived)](https://teapawt.org/heathergreen)
+
+### Anime poster of a girl and a determined cycling goose
+**Prompt:**
+```
+anime poster, a girl bikes down a coast road at sunset, close behind her a white goose in a tiny yellow helmet pedals its own bike with grim determination.
+```
+**Source:** [dergachoff on Reddit](https://www.reddit.com/r/MuseAgent/comments/1yn9qd9/muse_image_2_vs_the_first_muse_image_on_10_of_my/)
+
+### Samurai woman slicing a falling piano in a suburban street
+**Prompt:**
+```
+Action photo frozen at 1/4000 s. A gorgeous samurai woman in black and gold armor, long dark hair whipping, has just sliced a falling grand piano clean in half with a katana in a quiet suburban street. The two halves hang in the air either side of her, keys and strings spraying, sparks off the blade. Neighbors on their lawns hold garden hoses and stare. Bright afternoon sun, low angle, 24mm lens, photoreal.
+```
+**Source:** [Pixel Dojo Muse Image 2 guide](https://pixeldojo.ai/guides/muse-image-2-prompting-guide)
+
+### Sumo wrestlers in freefall at twelve thousand feet
+**Prompt:**
+```
+Photoreal aerial action photo. Two huge sumo wrestlers locked in a full match grip in freefall at twelve thousand feet, cheeks rippling in the wind, mawashi belts flapping. A tiny referee in full traditional robes falls beside them holding his fan up, perfectly calm. Blue sky, curved horizon, patchwork fields far below, sharp focus, shot from another skydiver's helmet camera.
+```
+**Source:** [Pixel Dojo Muse Image 2 guide](https://pixeldojo.ai/guides/muse-image-2-prompting-guide)
+
+---
+
+## Ideogram 4.6
+
+### Skyward Citadel floating above a forest and waterfalls
+**Prompt:**
+```
+High above the clouds, the Skyward Citadel floats majestically, anchored to the earth by colossal chains stretching down into a verdant forest below. The castle, built from pristine white stone, glows with a faint, magical luminescence. Standing on a cliff’s edge, a group of adventurers—comprising a determined warrior, a wise mage, a nimble rogue, and a devout cleric—gaze upward, their faces a mix of awe and determination. The setting sun casts a golden hue across the scene, illuminating the misty waterfalls cascading into a crystal-clear lake beneath. Birds with brilliant plumage fly around the citadel, adding to the enchanting atmosphere.
+```
+**Source:** [Mean_Ship4545 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yt1r8m/ideogram_46_a_good_model_hampered_by_magicprompt/)
 
 ---
 
@@ -54,6 +106,13 @@ Around her is a chaotic treasure-filled pirate world packed with storytelling de
 Use flowing organic shapes, rich painterly rendering, stylized realism, soft but defined facial beauty, dynamic fabric movement, whimsical clutter, layered depth, and intricate environmental storytelling. Keep the color atmosphere vibrant yet slightly weathered, with sea blues, warm golds, rose-magenta accents, aged brass, driftwood browns, and cloudy luminous sky tones. The overall mood should feel adventurous, fantastical, elegant, mischievous, and immersive, like a surreal storybook pirate world captured in a highly detailed painterly masterpiece. --ar 9:16 --v 9 --thinking
 ```
 **Source:** [CrookedtalePirates on Reddit](https://www.reddit.com/r/aiartcodex/comments/1yh7if1/midjourney_v9_increased_the_prompt_length/)
+
+### Abstract moodboard with no faces, eyes, or teeth
+**Prompt:**
+```
+no faces, eyes, teeth
+```
+**Source:** [humblenations on Reddit](https://www.reddit.com/r/midjourney/comments/1yrq2qn/aesthetic_exploration_no_face_eyes_teeth/)
 
 ---
 

@@ -1,6 +1,7 @@
 # Nature and Landscapes
 
 ## Table of Contents
+- [Ideogram 4.6](#ideogram-46)
 - [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
@@ -13,6 +14,29 @@
 - [Chroma](#chroma)
 - [Qwen Image 2.1](#qwen-image-21)
 - [Qwen-Image-Edit](#qwen-image-edit)
+
+---
+
+## Ideogram 4.6
+
+### Orbital starbase with domes, spacecraft, and a hyperspace portal
+**Prompt:**
+```
+A massive metallic starbase orbiting the pale blue-cyan planet Uranus, with its thin white ring visible in the background. The starbase is shaped like a large rectangular metallic platform with rounded edges, topped by six transparent geodesic domes.
+
+Two domes contain illuminated apartment buildings with warm lights.
+Two domes contain heavy factories, with cranes, pipelines, ducts, and glowing orange furnaces.
+Two domes contain lush green gardens, with lawns, trees, small lakes, and walking paths.
+
+Between the domes are metallic surfaces with a few round protrusions and technical structures. On the right, three spacecraft approach the station in landing formation, spaced at increasing distances:
+
+Closest: a sleek silver interceptor, arrowhead-shaped, with smooth panels and glowing blue ion trails.
+Middle: a massive matte-grey cargo ship, with modular containers mounted on its sides and wide thrusters emitting bright orange flames.
+Farthest: an elegant white-and-gold cruiser with curved crescent-shaped wings, an elongated canopy, and shimmering turquoise exhaust.
+
+On the left, a hyperspace portal is opening: a huge segmented outer ring with rotating inner rings made of arcs of golden energy, and a swirling blue-white vortex at its core. Background: deep space with sharp stars and faint wisps of nebulae. Style: ultra-detailed, cinematic science fiction digital painting, realistic lighting, high contrast, epic composition.
+```
+**Source:** [Mean_Ship4545 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yt1r8m/ideogram_46_a_good_model_hampered_by_magicprompt/)
 
 ---
 

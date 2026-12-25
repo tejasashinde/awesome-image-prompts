@@ -1,6 +1,8 @@
 # Character
 
 ## Table of Contents
+- [Ideogram 4.6](#ideogram-46)
+- [Midjourney V9](#midjourney-v9)
 - [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
@@ -17,6 +19,36 @@
 - [H3 Image Edit](#h3-image-edit)
 - [Qwen-Image-Edit](#qwen-image-edit)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Ideogram 4.6
+
+### Wounded warrior brought before a wizard in a canvas tent
+**Prompt:**
+```
+A sharp-featured wizard sits on an ornate curule chair inside a dim canvas tent. He wears a dark robe covered in glowing arcane runes and metallic embroidery, with a wide hood resting on his shoulders and short messy white hair exposed. A metal staff leans against the chair. Warm lantern light hanging from a wooden pole casts deep golden reflections and long shadows across the tent.
+
+Two human guards stand at his sides. The male guard, with short brown hair and a trimmed beard, wears light leather armor with metal rivets and holds a spear angled toward the ground. The female guard wears similar armor with shoulder plates, a tight braid, and a small round shield strapped to her back. Both stare tensely at the kneeling warrior, spears slightly forward. Behind them hang faded heraldic banners on the tent walls.
+
+Before the wizard, a wounded warrior kneels on a red-and-brown woven carpet, wrists bound by heavy iron chains. His cracked steel breastplate, dusty leather boots, cut cheek, and bloodstained gloves reveal recent battle. His longsword lies on the floor at the wizard's feet, faintly reflecting lantern light.
+
+Behind the prisoner, two muscular green-skinned orcs in dark leather armor pull the chains tight. Both have upward-curving tusks and broad shoulders; one wears a single metal pauldron, the other bears tribal tattoos. Lantern light glows in their eyes as their boots grind into the dusty ground.
+
+At the back of the tent, a hooded assistant extends a leather coin purse toward the orcs while clutching a rolled parchment. Only a thin mouth and a lock of dark hair are visible beneath the hood. Nearby, a wooden table holds scrolls, a silver inkpot, and unlit candles. Scattered parchment sheets, a metal goblet, and a small open chest overflowing with coins lie on the floor.
+```
+**Source:** [Mean_Ship4545 on Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yt1r8m/ideogram_46_a_good_model_hampered_by_magicprompt/)
+
+---
+
+## Midjourney V9
+
+### Armored rider and white horse beneath a crescent moon
+**Prompt:**
+```
+a medium close up shot of a fair skinned young woman with long blonde hair, riding a white horse in the night. she is positioned on the right side of the image, looking back over her shoulder towards the viewer with a neutral expression. she wears dark grey, heavily detailed, and ornate steel plate armor including pauldrons on her shoulders and a gauntlet on her arm. she holds a circular, dark steel shield with a detailed relief pattern of celtic scrolls. the white horse, facing left, is visible from the neck up, showcasing its white mane and dark leather tack. in the background, a large crescent moon is visible in a dark, cloudy, and starry night sky.
+```
+**Source:** [Reddit user comment on r/midjourney](https://www.reddit.com/r/midjourney/comments/1yr82ar/v9_is_the_best_model_of_em_all_change_my_mind/)
 
 ---
 
