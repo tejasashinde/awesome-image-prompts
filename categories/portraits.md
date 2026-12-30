@@ -127,6 +127,13 @@ a beautiful woman in a red Christmas dress in the Scottish Highlands, foggy and 
 ```
 **Source:** [Jason Zada on X](https://www.teapaw.org/jasonzada/with_replies)
 
+### Potter in a sunlit pottery studio
+**Prompt:**
+```
+Portrait photo of a woman in her forties with short grey hair and a denim apron, standing in a pottery studio, shelves of unglazed bowls behind her, natural light, 50 mm lens.
+```
+**Source:** [Azurade Muse Image 2 review](https://azurade.com/blog/muse-image-2-review/)
+
 ---
 
 ## Ideogram 4.6
@@ -729,6 +736,83 @@ Create a seamless looping GIF of a stylish young woman with a glossy retro pompa
 ```
 **Source:** [useapi_net on Reddit](https://www.reddit.com/r/PixVerse_AI/comments/1y42wvq/gpt_image_26_on_pixverse_now_makes_animated_gifs/)
 
+### Midnight rooftop New Year toast
+**Prompt:**
+```
+Create a photorealistic New Year's Eve photo from the uploaded picture of two people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly two people. They raise [champagne] glasses on a city rooftop at midnight, in a [dark suit] and a [red dress], fireworks bursting behind. Warm rim light on both faces. No text. 4:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Black-tie gala staircase portrait
+**Prompt:**
+```
+Create an elegant black-tie portrait from the uploaded picture of two people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly two people. They pose on a curved ballroom staircase in a [tuxedo] and a [satin gown], gold balloons drifting overhead with no numbers on them. Soft chandelier light, full-length framing. 2:3 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Saree and kurta rooftop party portrait
+**Prompt:**
+```
+Create a photorealistic rooftop party photo from the uploaded picture of two people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly two people. One wears a [navy sequined saree], the other an [ivory kurta with a Nehru jacket]. String lights overhead, fireworks above the skyline behind them. Warm evening glow. No text. 4:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Cozy pajama countdown by a window
+**Prompt:**
+```
+Create a cozy photorealistic photo from the uploaded picture of two people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly two people. They sit on a sofa under one blanket in matching [striped] pajamas, watching fireworks through a big window. Lamp light inside, colored glow on their faces. No text. 3:2 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Beach sparklers at midnight
+**Prompt:**
+```
+Create a photorealistic night beach photo from the uploaded picture of two adults. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly two people. They hold lit sparklers that leave gold trails, barefoot at the water's edge, [linen] outfits moving in the breeze. Sparkler light on their faces, dark sea behind. 3:2 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Family asleep before midnight
+**Prompt:**
+```
+Create a gentle photorealistic photo from the uploaded picture of [three] people, one adult and [two] children. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly [three] people. All three are asleep on a sofa under a blanket, paper party hats tilted. Soft lamp light, a quiet room. No text. 4:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Child watching fireworks through a window
+**Prompt:**
+```
+Create a photorealistic photo from the uploaded picture of one child. Keep the face, skin tone and hairstyle exactly as in the photo, with exactly one person. The child, in [warm pajamas], watches fireworks from indoors with both hands on a closed window, colored reflections on the glass. Calm room behind. No text. 4:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### New Year's Day winter walk
+**Prompt:**
+```
+Create a photorealistic morning photo from the uploaded picture of [three] people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly [three] people. They walk along a park path on New Year's Day in winter coats and scarves, frost on the grass, low sun behind the trees. Relaxed and candid. 3:2 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Silver sequin party portrait
+**Prompt:**
+```
+Create a photorealistic waist-up party portrait from the uploaded photo of one woman. Keep her face, skin tone and hairstyle exactly as in the photo. Dress her in a [silver sequin dress] at a New Year's Eve party, blurred lights and guests behind. Soft key light on her face, sparkle on the fabric. No text. 4:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Burgundy velvet blazer portrait
+**Prompt:**
+```
+Create a photorealistic waist-up portrait from the uploaded photo of one man. Keep his face, skin tone, hairstyle and any beard exactly as in the photo. Dress him in a [burgundy velvet blazer] over a black shirt in a dim lounge, a glass in hand. Warm side light, shallow depth of field. No text. 4:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Person and unimpressed pet at fireworks
+**Prompt:**
+```
+Create a funny photorealistic photo that combines the two uploaded photos: one adult and one [dog]. Keep the person's face, skin tone and hairstyle and the pet's markings exactly as in their photos. Both wear party hats by a window full of fireworks; the person cheers while the [dog] stares flatly at the camera. No text. 1:1 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
 ---
 
 ## Nano Banana 2
@@ -781,6 +865,13 @@ Painterly portrait of an adult woman with dark hair tied in an updo, loose face-
 Dramatic profile studio portrait of a South Asian woman with voluminous layered hair featuring burgundy and mahogany highlights, head tilted slightly upward and eyes gently closed. Use a dark background, warm golden rim light, soft frontal fill, realistic hair strands and skin texture, cinematic editorial contrast, and a calm contemplative mood.
 ```
 **Source:** [Zyrellix](https://x.com/Zyrellix/status/2081972630413029635)
+
+### Two-person café portrait with assigned sides
+**Prompt:**
+```
+Create a natural, waist-up photograph of exactly two adults seated next to each other at a small cafe table. Put the adult from image 1 on the viewer's left in the original cream shirt, and the adult from image 2 on the viewer's right in the original blue shirt. Keep their distinct facial features, hairlines and hairstyles. Both look at the camera with relaxed expressions. Use soft daylight from the viewer's left. Show two plain white cups on the table. No other people, text or logos.
+```
+**Source:** [AI Photo Combiner model comparison](https://aiphotocombiner.org/blog/ai-photo-combiner-model-comparison)
 
 ### Impasto oil portrait with expressive eyes
 **Prompt:**

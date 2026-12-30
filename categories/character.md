@@ -1,6 +1,7 @@
 # Character
 
 ## Table of Contents
+- [Muse Image 2](#muse-image-2)
 - [Ideogram 4.6](#ideogram-46)
 - [Midjourney V9](#midjourney-v9)
 - [Nano Banana 3](#nano-banana-3)
@@ -19,6 +20,17 @@
 - [H3 Image Edit](#h3-image-edit)
 - [Qwen-Image-Edit](#qwen-image-edit)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Muse Image 2
+
+### Six-panel character sheet from one reference image
+**Prompt:**
+```
+Use @ image1 as the only reference. Create ONE square photographic character sheet of the person in that image. Show the same person six times, wearing the same outfit, photographed in one session. LAYOUT Exactly 2 rows and 3 equal-width columns. Give the full-body row slightly more height, about 57% of the canvas. Separate the six photos with thin, straight white lines. One person per panel. Do not add text, icons, logos, or watermarks.
+```
+**Source:** [Kevin on X (archived)](https://teapaw.org/heyitskevinai)
 
 ---
 
@@ -67,6 +79,13 @@ Cinematic 16:9 film still inside a futuristic deep-sea research submersible, a f
 Clean 16:9 studio showcase of a charming die-cut holographic vinyl sticker sheet featuring six distinct whimsical woodland coffee-shop characters arranged neatly on a crisp off-white grid background: a fox barista pulling espresso, an owl holding a latte art mug, a hedgehog carrying a golden croissant, a bear pouring a V60 pour-over, a raccoon with iced matcha, and a red panda on a coffee bean bag, thick white sticker borders, vibrant vector illustration style.
 ```
 **Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
+
+### Raccoon composited beneath a seated cat
+**Prompt:**
+```
+Use Nano Banana 3/Pro image model to edit this image, add a little raccoon under where the cat is sitting. Ensure low quality photo res to make it like it’s there.
+```
+**Source:** [GeminiAI user on Reddit](https://www.reddit.com/r/GeminiAI/comments/1yhvvp1/even_after_a_full_year_and_two_new_models_nano/)
 
 ---
 

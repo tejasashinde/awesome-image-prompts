@@ -65,6 +65,13 @@ Photoreal aerial action photo. Two huge sumo wrestlers locked in a full match gr
 ```
 **Source:** [Pixel Dojo Muse Image 2 guide](https://pixeldojo.ai/guides/muse-image-2-prompting-guide)
 
+### Flat vector lighthouse at sunrise
+**Prompt:**
+```
+A flat vector illustration of a white lighthouse on a cliff at sunrise, three colours, no text.
+```
+**Source:** [Azurade Muse Image 2 review](https://azurade.com/blog/muse-image-2-review/)
+
 ---
 
 ## Ideogram 4.6
@@ -79,6 +86,13 @@ High above the clouds, the Skyward Citadel floats majestically, anchored to the 
 ---
 
 ## Nano Banana 3
+
+### Deteriorated analog photograph of a lone Edo-street samurai
+**Prompt:**
+```
+Create an image of a lonely samurai in a crowded 17th-century Edo street, traditional Japanese architecture and clothing. Render this as a heavily cropped scan of a deteriorated, decades-old analog color print. Coarse, chunky film grain and heavy noise obscure fine details and textures. Nothing is in sharp focus, with soft missed focus, slight motion blur, and zero crisp edges. Contrast is flat and washed out with milky brownish-gray shadows, faded dusty earth tones, white dust specks, fine scratches, and aged haze.
+```
+**Source:** [lHastikk on Reddit](https://www.reddit.com/r/GeminiAI/comments/1ykytsp/i_refuse_to_believe_this_is_googles_best_image/)
 
 ### Isometric Tokyo ramen shop with a rooftop greenhouse
 **Prompt:**

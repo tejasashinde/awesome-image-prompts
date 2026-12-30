@@ -30,6 +30,20 @@ Premium product advertising photo. A glass bottle of deep red hot sauce with a p
 ```
 **Source:** [Pixel Dojo Muse Image 2 guide](https://pixeldojo.ai/guides/muse-image-2-prompting-guide)
 
+### Matte coffee bag with exact label text
+**Prompt:**
+```
+Product photo of a matte black coffee bag on a pale stone counter, a cream label that reads "MORNING SHIFT" with "Whole bean 250 g" under it, soft window light from the left, shallow depth of field. No other words.
+```
+**Source:** [Azurade Muse Image 2 review](https://azurade.com/blog/muse-image-2-review/)
+
+### Bakery storefront at blue hour
+**Prompt:**
+```
+Wide street photo of a corner bakery at blue hour, a hand-painted sign above the window that reads "FERN & FLOUR", warm light inside, wet cobblestones. No other words.
+```
+**Source:** [Azurade Muse Image 2 review](https://azurade.com/blog/muse-image-2-review/)
+
 ---
 
 ## Nano Banana 3

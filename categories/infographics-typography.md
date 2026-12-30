@@ -1,6 +1,7 @@
 # Infographics and Typography
 
 ## Table of Contents
+- [Muse Image 2](#muse-image-2)
 - [Nano Banana 3](#nano-banana-3)
 - [Midjourney V8 Alpha](#midjourney-v8-alpha)
 - [GPT Image 2](#gpt-image-2)
@@ -14,6 +15,17 @@
 - [Qwen Image 2.1](#qwen-image-21)
 - [SenseNova U1.5 Lite](#sensenova-u15-lite)
 - [Midjourney V4](#midjourney-v4)
+
+---
+
+## Muse Image 2
+
+### Two-colour risograph night-market poster
+**Prompt:**
+```
+A risograph poster for a night market: paper lanterns over food stalls, the words "NIGHT MARKET" in bold condensed type at the top and "Every Friday 6 pm" in small type at the bottom, two-colour print in red and navy with paper grain. No other words.
+```
+**Source:** [Azurade Muse Image 2 review](https://azurade.com/blog/muse-image-2-review/)
 
 ---
 
@@ -534,6 +546,34 @@ a photorealistic, taken by phone photo of a handwritten essay in pencil, albert 
 Top-down Japanese bento on a wooden table: black lacquer box with red compartments holding karaage, dumplings, white rice with furikake, tamagoyaki and pickles. Use warm natural light, detailed food texture and a playful scrapbook layout with white hand-drawn arrows, hearts, sparkles and short handwritten labels. Include gentle steam lines, cozy lifestyle photography and balanced negative space.
 ```
 **Source:** [iamsofiaijaz](https://x.com/iamsofiaijaz/status/2081228498082083323)
+
+### Fireworks couple New Year greeting card
+**Prompt:**
+```
+Create a New Year greeting card from the uploaded photo of two people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly two people. They stand in front of a night skyline with fireworks. Across the sky, add the exact text "Happy New Year 2027" in white script, and no other words. 5:7 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Minimal family New Year card
+**Prompt:**
+```
+Create a minimal New Year card from the uploaded photo of [three] people. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly [three] people, shown small and centered on a white background. Below them, add the exact text "Happy New Year 2027 from the [Sharma] Family" in thin black letters, and no other words. 5:7 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Four-photo New Year collage card
+**Prompt:**
+```
+Create a New Year collage card from the [four] uploaded photos, one photo per frame in a grid on a midnight blue background. Keep every face, skin tone and hairstyle exactly as in its photo, and do not merge or add people. Add the exact text "Happy New Year 2027" in gold across the center, and no other words. 7:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
+
+### Small-team New Year card
+**Prompt:**
+```
+Create a New Year card for a small team from the uploaded photo of [six] coworkers. Keep each face, skin tone and hairstyle exactly as in the photo, with exactly [six] people. They stand together in an office hung with streamers. Above them, add the exact text "Happy New Year 2027 from [Acme Studio]" in white, and no other words. 7:5 aspect ratio.
+```
+**Source:** [Macedona's New Year photo prompts](https://saascrmreview.com/new-year-photo-prompts/)
 
 ### Taiwanese meal annotated food illustration
 **Prompt:**

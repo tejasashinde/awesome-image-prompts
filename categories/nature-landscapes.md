@@ -56,6 +56,13 @@ Architectural photography in 16:9 widescreen of a minimalist Nordic timber and f
 ```
 **Source:** [Beginning-Willow-801 on Reddit](https://www.reddit.com/r/promptingmagic/comments/1yh668m/google_launches_nano_banana_3_image_creator/)
 
+### Palette-knife reflections on wet paving
+**Prompt:**
+```
+Drag orange lamplight into long broken reflections across wet paving stones with a palette knife.
+```
+**Source:** [promptingmagic user on Reddit](https://www.reddit.com/r/promptingmagic/comments/1ywgohw/i_tried_giving_nano_banana_3_a_palette_knife/)
+
 ---
 
 ## Midjourney V8 Alpha
